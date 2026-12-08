@@ -1,10 +1,10 @@
 extern crate std;
 
-use soroban_sdk::testutils::Address as _;
-use soroban_sdk::{Address, Env, String};
 use merkit_soroban_assert::assert_storage_tier_count;
 use merkit_soroban_core::budget::BudgetSnapshot;
 use merkit_soroban_core::storage::StorageSnapshot;
+use soroban_sdk::testutils::Address as _;
+use soroban_sdk::{Address, Env, String};
 use soroban_testkit_example_nft::{NftContract, NftContractClient};
 
 struct NftBudgetFixture {

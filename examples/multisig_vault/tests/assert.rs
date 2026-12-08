@@ -1,9 +1,9 @@
 mod common;
 
 use common::{Fixture, TIMELOCK};
-use multisig_vault::VaultError;
 use merkit_soroban_assert::auth::AuthMatcher;
 use merkit_soroban_assert::events::EventMatcher;
+use multisig_vault::VaultError;
 
 #[test]
 fn deposit_emits_event() {

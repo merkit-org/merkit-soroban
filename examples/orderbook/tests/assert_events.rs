@@ -1,16 +1,16 @@
 extern crate std;
 
-use soroban_sdk::token::StellarAssetClient;
-use soroban_sdk::Address;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use merkit_soroban_assert::{
     assert_auth_matches, assert_event_count_range, assert_event_topic_count,
 };
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::token::StellarAssetClient;
+use soroban_sdk::Address;
 use soroban_testkit_example_orderbook::{
     OrderBookContract, OrderBookContractClient, Side, PRICE_PRECISION,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 const ONE: i128 = 10_000_000;
 

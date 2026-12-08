@@ -37,12 +37,12 @@
 //! assert!(report.is_success(), "{}", report.diagnostic());
 //! ```
 
+use merkit_soroban_core::budget::BudgetSnapshot;
 use soroban_sdk::{
     testutils::{budget::Budget, Logs as _},
     xdr::{ScErrorCode, ScErrorType},
     Address, ConversionError, Env, Error, InvokeError, Symbol, Val, Vec,
 };
-use merkit_soroban_core::budget::BudgetSnapshot;
 use std::panic::{catch_unwind, AssertUnwindSafe};
 
 /// CPU and memory limits applied to one contract invocation.
@@ -304,11 +304,11 @@ fn exhausted_resource(metered: BudgetSnapshot, budget: ExecutionBudget) -> Exhau
 #[cfg(test)]
 mod tests {
     use super::{ExecutionStatus, ExhaustedResource, GasExhaustionHarness};
+    use merkit_soroban_core::storage::StorageSnapshot;
     use soroban_sdk::{
         contract, contracterror, contractimpl, symbol_short, xdr::ScErrorType, Bytes, Env, IntoVal,
         Val,
     };
-    use merkit_soroban_core::storage::StorageSnapshot;
 
     #[contracterror]
     #[derive(Clone, Copy, Debug, Eq, PartialEq)]

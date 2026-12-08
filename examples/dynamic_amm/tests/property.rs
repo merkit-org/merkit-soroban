@@ -1,5 +1,6 @@
 extern crate std;
 
+use merkit_soroban_generators::strategies::token_amount;
 use proptest::prelude::*;
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::token::StellarAssetClient;
@@ -9,7 +10,6 @@ use soroban_testkit_example_dynamic_amm::{
     DynamicAmmContractClient, DEFAULT_BASE_FEE_BPS, DEFAULT_MAX_FEE_BPS, DEFAULT_MIN_FEE_BPS,
     DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
 };
-use merkit_soroban_generators::strategies::token_amount;
 
 const ONE: i128 = 10_000_000;
 

@@ -8,6 +8,8 @@
 
 extern crate std;
 
+use merkit_soroban_generators::errors::host_error_code_coverage;
+use merkit_soroban_generators::strategies::{contract_address, token_amount};
 use proptest::prelude::*;
 use soroban_sdk::{
     testutils::{Address as _, Ledger as _},
@@ -18,8 +20,6 @@ use soroban_sdk::{
 use soroban_testkit_example_bounty_escrow::{
     BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
 };
-use merkit_soroban_generators::errors::host_error_code_coverage;
-use merkit_soroban_generators::strategies::{contract_address, token_amount};
 
 /// A deployed escrow, a funded token, and one identity per role.
 struct Fixture {

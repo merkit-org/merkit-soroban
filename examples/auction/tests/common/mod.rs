@@ -4,14 +4,14 @@
 //! `merkit-soroban-fixtures`, the auction contract, an asset token being
 //! sold, a payment token bids are escrowed in, and funded bidders.
 
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::{NetworkProfile, TestContext};
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::token::{StellarAssetClient, TokenClient};
 use soroban_sdk::Address;
 use soroban_testkit_example_auction::{
     AuctionHouse, AuctionHouseClient, BatchConfig, Bid, DutchConfig,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::{NetworkProfile, TestContext};
 
 /// The ledger clock every fixture starts at.
 pub const T0: u64 = 1_700_000_000;

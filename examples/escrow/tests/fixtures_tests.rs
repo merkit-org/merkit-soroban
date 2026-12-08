@@ -1,3 +1,5 @@
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::{
     token::{Client as TokenClient, StellarAssetClient},
     Address, Symbol,
@@ -5,8 +7,6 @@ use soroban_sdk::{
 use soroban_testkit_example_escrow::{
     EscrowContract, EscrowContractClient, EscrowError, EscrowStatus,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 struct EscrowFixture {
     ctx: TestContext,

@@ -1,5 +1,7 @@
 #![allow(dead_code)]
 
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::testutils::Ledger as _;
 use soroban_sdk::token::{StellarAssetClient, TokenClient};
 use soroban_sdk::Address;
@@ -7,8 +9,6 @@ use soroban_testkit_example_lending::{
     BorrowingPool, BorrowingPoolClient, CollateralVault, CollateralVaultClient, DebtToken,
     DebtTokenClient, LendingOracle, LendingOracleClient, PoolConfig, VaultConfig,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 pub const ONE: i128 = 10_000_000;
 pub const START: u64 = 1_700_000_000;

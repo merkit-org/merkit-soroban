@@ -5,9 +5,9 @@ mod common;
 
 use common::{Fixture, QUORUM_BPS, TIMELOCK, VOTING_PERIOD};
 use governance::{Action, GovernanceError, ProposalStatus, MAX_BPS};
+use merkit_soroban_generators::strategies::{account_address, AddressBytes};
 use proptest::prelude::*;
 use soroban_sdk::Address;
-use merkit_soroban_generators::strategies::{account_address, AddressBytes};
 
 /// One generated member: an account address, a weight and how they vote
 /// (`None` abstains).

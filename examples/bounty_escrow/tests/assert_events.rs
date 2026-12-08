@@ -6,15 +6,15 @@ extern crate std;
 
 use std::vec::Vec as StdVec;
 
-use soroban_sdk::{testutils::Ledger as _, token::StellarAssetClient, Address, Vec};
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::auth::AuthMatcher;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::{testutils::Ledger as _, token::StellarAssetClient, Address, Vec};
 use soroban_testkit_example_bounty_escrow::{
     BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 /// Registers the escrow and a funded Stellar asset contract.
 ///

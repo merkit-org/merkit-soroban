@@ -4,9 +4,9 @@ extern crate std;
 // hands a test, how the builder shapes them, and what the ledger helpers do to
 // a deadline. The other three files in this package each take one of the
 // remaining crates.
-use soroban_sdk::{token::StellarAssetClient, Address, Vec};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::{token::StellarAssetClient, Address, Vec};
 
 use crate::{BountyEscrowContract, BountyEscrowContractClient, BountyStatus};
 

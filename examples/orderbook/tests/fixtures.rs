@@ -1,12 +1,12 @@
 extern crate std;
 
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
 use soroban_testkit_example_orderbook::{
     OrderBookContract, OrderBookContractClient, Side, PRICE_PRECISION,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 const ONE: i128 = 10_000_000;
 

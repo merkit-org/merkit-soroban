@@ -308,9 +308,9 @@ fn live_entry(env: &Env, key: &LedgerKey) -> Option<(Rc<LedgerEntry>, Option<u32
 mod tests {
     use super::ArchivalSweepSimulator;
     use crate::builder::TestContextBuilder;
+    use merkit_soroban_core::storage::StorageSnapshot;
     use soroban_sdk::xdr::{LedgerKey, ScAddress};
     use soroban_sdk::{contract, contractimpl, symbol_short, Address, Env};
-    use merkit_soroban_core::storage::StorageSnapshot;
 
     #[contract]
     pub struct Registry;

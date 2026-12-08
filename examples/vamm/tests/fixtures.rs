@@ -1,8 +1,8 @@
 extern crate std;
 
+use merkit_soroban_fixtures::builder::TestContextBuilder;
 use soroban_sdk::Address;
 use soroban_testkit_example_vamm::{VammContract, VammContractClient};
-use merkit_soroban_fixtures::builder::TestContextBuilder;
 
 fn deploy(ctx: &merkit_soroban_fixtures::TestContext) -> (Address, VammContractClient<'_>) {
     let contract = ctx.env.register(VammContract, ());

@@ -1,13 +1,13 @@
 //! One crate per file: this suite drives `examples/vesting_escrow` through
 //! `merkit-soroban-assert`, verifying event payloads and authorizations.
 
+use merkit_soroban_assert::assert_auth_matches;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
-use merkit_soroban_assert::assert_auth_matches;
-use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
-use merkit_soroban_fixtures::builder::TestContextBuilder;
 
 struct Deployed<'a> {
     contract_id: Address,

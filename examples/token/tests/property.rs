@@ -7,6 +7,9 @@
 //! storage, and every generated address carries the crate's process-wide nonce,
 //! so two cases never hold the same holder.
 
+use merkit_soroban_generators::strategies::{
+    account_address, address, contract_address, ledger_sequence, timestamp, token_amount,
+};
 use proptest::prelude::*;
 use soroban_sdk::{
     testutils::{Address as _, Ledger as _},
@@ -14,9 +17,6 @@ use soroban_sdk::{
     Address, Env,
 };
 use soroban_testkit_example_token::{TokenContract, TokenContractClient};
-use merkit_soroban_generators::strategies::{
-    account_address, address, contract_address, ledger_sequence, timestamp, token_amount,
-};
 
 /// An initialized token in an environment of its own.
 fn deploy(env: &Env) -> TokenContractClient<'_> {

@@ -5,13 +5,13 @@
 mod common;
 
 use common::{Market, FEE_BPS, LIQUIDITY, RECEIVER_FLOAT};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::{vec, Address};
 use soroban_testkit_example_flash_loan::{
     FlashLoanError, FlashLoanProvider, FlashLoanProviderClient, MAX_FEE_BPS,
 };
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 #[test]
 fn a_market_built_on_a_test_context_offers_its_liquidity() {

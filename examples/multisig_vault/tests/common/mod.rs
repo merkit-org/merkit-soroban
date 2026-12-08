@@ -1,10 +1,10 @@
 #![allow(dead_code)]
 
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::{NetworkProfile, TestContext};
 use multisig_vault::{MultisigVault, MultisigVaultClient};
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::{Address, Vec};
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::{NetworkProfile, TestContext};
 
 pub const THRESHOLD: u32 = 2;
 pub const TIMELOCK: u64 = 3_600;

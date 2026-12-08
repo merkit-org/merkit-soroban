@@ -49,9 +49,9 @@ macro_rules! assert_call_success_with_value {
 
 #[cfg(test)]
 mod tests {
+    use merkit_soroban_core::error::ClientOutcome;
     use soroban_sdk::xdr::{ScErrorCode, ScErrorType};
     use soroban_sdk::{contract, contractimpl, Env};
-    use merkit_soroban_core::error::ClientOutcome;
 
     #[contract]
     pub struct OutcomeContract;

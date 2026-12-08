@@ -3,8 +3,8 @@
 mod common;
 
 use common::{Fixture, ONE};
-use soroban_sdk::testutils::Address as _;
 use merkit_soroban_assert::{AuthMatcher, EventMatcher};
+use soroban_sdk::testutils::Address as _;
 
 #[test]
 fn deposit_requires_user_auth() {

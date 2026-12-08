@@ -1,7 +1,7 @@
 mod common;
 use common::Fixture;
-use proptest::prelude::*;
 use merkit_soroban_generators::strategies::token_amount;
+use proptest::prelude::*;
 
 proptest! { #![proptest_config(ProptestConfig::with_cases(32))]
  #[test] fn redemption_value_monotonically_increases_with_yield(deposit in 2i128..=1_000_000, first in 0i128..=100_000, second in 1i128..=100_000) { let before=Fixture::new(deposit); before.client().deposit(&before.user,&deposit); before.client().accrue_yield(&before.admin,&first); let before_value=before.client().redeem(&before.user,&deposit); let after=Fixture::new(deposit); after.client().deposit(&after.user,&deposit); after.client().accrue_yield(&after.admin,&(first+second)); let after_value=after.client().redeem(&after.user,&deposit); prop_assert!(after_value>=before_value); }

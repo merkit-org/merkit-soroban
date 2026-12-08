@@ -1,7 +1,7 @@
-use soroban_sdk::{contract, contractimpl, testutils::Address as _, Address, Bytes, Env, Symbol};
-use soroban_testkit_example_flash_mint::*;
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::{CongestionSimulator, TestContext};
+use soroban_sdk::{contract, contractimpl, testutils::Address as _, Address, Bytes, Env, Symbol};
+use soroban_testkit_example_flash_mint::*;
 
 #[contract]
 pub struct FixtureSuccessBorrower;

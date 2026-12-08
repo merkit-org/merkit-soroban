@@ -3,10 +3,10 @@ extern crate std;
 // The fixture layer on its own: what `TestContext` hands a registry test, how
 // the builder shapes it, and what advancing the clock does to a term. The other
 // three files in this package each take one of the remaining crates.
-use soroban_sdk::Address;
-use soroban_sdk::String;
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::Address;
+use soroban_sdk::String;
 
 use crate::{DomainService, DomainServiceClient, SECONDS_PER_YEAR};
 

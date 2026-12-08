@@ -1,14 +1,14 @@
 // One crate per file, which is the point of splitting this suite up: this file
 // is `merkit-soroban-assert`. It asserts on the events the token publishes and
 // on the authorizations it requires — nothing about budgets or generated inputs.
-use soroban_sdk::testutils::{MockAuth, MockAuthInvoke};
-use soroban_sdk::{Address, IntoVal};
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::auth::AuthMatcher;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
-use soroban_testkit_example_token::{TokenContract, TokenContractClient};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::testutils::{MockAuth, MockAuthInvoke};
+use soroban_sdk::{Address, IntoVal};
+use soroban_testkit_example_token::{TokenContract, TokenContractClient};
 
 fn token(ctx: &TestContext) -> (Address, TokenContractClient<'_>) {
     let contract_id = ctx.env.register(TokenContract, ());

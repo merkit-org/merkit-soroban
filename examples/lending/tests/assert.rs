@@ -5,12 +5,12 @@
 mod common;
 
 use common::*;
-use soroban_sdk::Address;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use merkit_soroban_assert::{
     assert_auth_matches, assert_balance_conserved, assert_event_count_range,
     assert_event_topic_count,
 };
+use soroban_sdk::Address;
 use soroban_testkit_example_lending::PoolError;
 
 #[test]

@@ -7,11 +7,11 @@
 mod common;
 
 use common::*;
-use soroban_sdk::{Address, Error};
 use merkit_soroban_assert::events::EventMatcher;
 use merkit_soroban_assert::{
     assert_auth_matches, assert_balance_conserved, assert_contract_error, assert_host_error,
 };
+use soroban_sdk::{Address, Error};
 use soroban_testkit_example_auction::{AuctionError, MAX_BATCH_BIDS};
 
 // ------------------------------------------------------------- validation

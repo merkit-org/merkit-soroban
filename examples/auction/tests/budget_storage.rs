@@ -15,8 +15,8 @@ use std::path::{Path, PathBuf};
 use common::*;
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
-use soroban_testkit_example_auction::MAX_BATCH_BIDS;
 use merkit_soroban_fixtures::NetworkProfile;
+use soroban_testkit_example_auction::MAX_BATCH_BIDS;
 
 /// Testnet's per-transaction ceilings: 100M instructions and 40 MiB.
 const TX_CPU: u64 = 100_000_000;

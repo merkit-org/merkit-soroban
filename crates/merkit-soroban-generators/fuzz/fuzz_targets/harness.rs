@@ -6,13 +6,13 @@
 //! stable `tests/arbitrary_fuzz_harness.rs` integration test.
 
 use arbitrary::{Arbitrary, Unstructured};
-use soroban_sdk::xdr::ScAddress;
-use soroban_sdk::Env;
 use merkit_soroban_generators::arbitrary::{
     AddressBytes, AddressType, ArbitraryLedgerInfo, LedgerSequence, Timestamp, TokenAmount,
     LEDGER_SEQUENCE_MAX, LEDGER_SEQUENCE_MIN, PROTOCOL_VERSION, TIMESTAMP_MAX, TIMESTAMP_MIN,
     TOKEN_AMOUNT_MAX,
 };
+use soroban_sdk::xdr::ScAddress;
+use soroban_sdk::Env;
 
 /// Values one fuzz input decodes into.
 #[derive(Debug)]

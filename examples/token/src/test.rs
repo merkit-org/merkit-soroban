@@ -3,9 +3,9 @@ extern crate std;
 // This file is the fixture layer on its own: what `TestContext` hands a test,
 // how the builder shapes it, and what the ledger helpers do to it. The other
 // three files in this package each take one of the remaining crates.
-use soroban_sdk::Address;
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::Address;
 
 use crate::{TokenContract, TokenContractClient};
 

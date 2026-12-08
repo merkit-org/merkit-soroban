@@ -3,12 +3,12 @@ extern crate std;
 // The crate is `no_std`, so the baseline helpers name the std items they use.
 use std::{println, string::ToString, vec::Vec};
 
-use soroban_sdk::Address;
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::Address;
 
 use crate::{CounterContract, CounterContractClient};
 

@@ -266,11 +266,11 @@ mod tests {
         host_error_code_coverage, host_error_of_type, host_error_type, HostError, HOST_ERROR_CODES,
         HOST_ERROR_TYPES,
     };
+    use merkit_soroban_core::error::DecodedError;
     use proptest::prelude::*;
     use proptest::test_runner::{TestError, TestRunner};
     use soroban_sdk::xdr::{ScError, ScErrorCode, ScErrorType, ScVal};
     use soroban_sdk::Error;
-    use merkit_soroban_core::error::DecodedError;
     use std::collections::HashSet;
 
     /// A recovery decision, the shape a contract's `match` on an error produces.

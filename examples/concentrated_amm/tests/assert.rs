@@ -1,9 +1,9 @@
 extern crate std;
 
-use soroban_sdk::{testutils::Address as _, Address};
 use merkit_soroban_assert::assert_contract_error;
-use soroban_testkit_example_concentrated_amm::{AmmError, ConcentratedAmm, ConcentratedAmmClient};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
+use soroban_sdk::{testutils::Address as _, Address};
+use soroban_testkit_example_concentrated_amm::{AmmError, ConcentratedAmm, ConcentratedAmmClient};
 
 fn pool() -> (
     merkit_soroban_fixtures::TestContext,

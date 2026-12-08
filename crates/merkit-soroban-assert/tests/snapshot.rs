@@ -1,11 +1,11 @@
+use merkit_soroban_assert::{
+    assert_snapshot_matches, snapshot_json, snapshot_path, SnapshotOptions,
+};
 use soroban_sdk::{
     contracttype, symbol_short,
     testutils::Address as _,
     xdr::{ScBytes, ScVal},
     Address, Env, Map, Symbol, Val,
-};
-use merkit_soroban_assert::{
-    assert_snapshot_matches, snapshot_json, snapshot_path, SnapshotOptions,
 };
 use std::{
     any::Any,

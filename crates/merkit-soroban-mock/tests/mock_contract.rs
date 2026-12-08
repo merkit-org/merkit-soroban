@@ -1,11 +1,11 @@
 //! End-to-end tests for `#[mock_contract]`: a contract under test calls a
 //! dependency that is replaced by a generated mock.
 
+use merkit_soroban_mock::mock_contract;
 use soroban_sdk::{
     contract, contractclient, contracterror, contractimpl, testutils::Address as _, Address, Env,
     Symbol,
 };
-use merkit_soroban_mock::mock_contract;
 
 // ── The issue's example shape: no `env` parameter ──────────────────────────
 

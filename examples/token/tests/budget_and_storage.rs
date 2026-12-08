@@ -10,9 +10,9 @@ extern crate std;
 
 use std::{string::String, vec::Vec};
 
-use soroban_sdk::{testutils::Address as _, Address, Env};
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
 use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
+use soroban_sdk::{testutils::Address as _, Address, Env};
 use soroban_testkit_example_token::{TokenContract, TokenContractClient};
 
 fn deployed() -> (Env, Address) {
@@ -173,12 +173,7 @@ fn the_first_mint_opens_persistent_storage() {
     let after = StorageSnapshot::capture(&env, &contract);
 
     before.assert_entry_added(&after, "balances");
-    merkit_soroban_core::assert_storage_tier!(
-        &env,
-        &contract,
-        "balances",
-        StorageTier::Persistent
-    );
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "balances", StorageTier::Persistent);
 }
 
 #[test]

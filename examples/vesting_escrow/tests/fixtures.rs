@@ -2,12 +2,12 @@
 //! `merkit-soroban-fixtures`, verifying schedule creation, vesting curves,
 //! claims, and revocation.
 
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient, VestingSchedule};
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::TestContext;
 
 struct Deployed<'a> {
     contract_id: Address,

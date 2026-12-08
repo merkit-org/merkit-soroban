@@ -1,9 +1,9 @@
 mod common;
 
 use common::{Fixture, INITIAL_BALANCE, TIMELOCK};
+use merkit_soroban_generators::strategies;
 use multisig_vault::VaultError;
 use proptest::prelude::*;
-use merkit_soroban_generators::strategies;
 
 fn withdrawal_amount() -> impl Strategy<Value = i128> {
     1i128..=INITIAL_BALANCE

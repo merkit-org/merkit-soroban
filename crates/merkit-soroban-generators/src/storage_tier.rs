@@ -11,10 +11,10 @@
 //! key allocation plans. All strategies shrink towards [`StorageTier::Temporary`] so that
 //! failures simplify to the most ephemeral storage tier.
 
+use merkit_soroban_core::storage::StorageTier;
 use proptest::collection::vec;
 use proptest::prelude::*;
 use soroban_sdk::xdr::ContractDataDurability;
-use merkit_soroban_core::storage::StorageTier;
 
 use crate::ttl::{entry_ttl, EntryTtl, MAINNET_MAX_ENTRY_TTL};
 

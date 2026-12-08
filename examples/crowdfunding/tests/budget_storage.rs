@@ -1,10 +1,10 @@
 mod common;
 use common::Fixture;
-use soroban_sdk::testutils::{Address as _, Ledger as _};
-use soroban_sdk::Address;
 use merkit_soroban_core::budget::BudgetSnapshot;
 use merkit_soroban_core::storage::StorageSnapshot;
 use merkit_soroban_fixtures::TestContext;
+use soroban_sdk::testutils::{Address as _, Ledger as _};
+use soroban_sdk::Address;
 
 #[test]
 fn campaign_storage_snapshot_has_persistent_entry() {

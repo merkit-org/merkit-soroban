@@ -44,9 +44,9 @@
 use std::any::Any;
 use std::fmt::{self, Debug};
 
+use merkit_soroban_core::error::DecodedError;
 use soroban_sdk::xdr::{ScErrorCode, ScErrorType};
 use soroban_sdk::{Error, InvokeError};
-use merkit_soroban_core::error::DecodedError;
 
 /// The `Result` shape every generated `try_*` client method returns:
 /// `Ok(Ok(value))` on success, `Ok(Err(_))` when the value did not convert,

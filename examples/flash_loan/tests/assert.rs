@@ -5,12 +5,12 @@
 mod common;
 
 use common::{Market, LIQUIDITY, RECEIVER_FLOAT};
-use soroban_sdk::testutils::{Address as _, MockAuth, MockAuthInvoke};
-use soroban_sdk::{vec, Address, Error, IntoVal};
 use merkit_soroban_assert::events::EventMatcher;
 use merkit_soroban_assert::{
     assert_auth_matches, assert_contract_error, assert_event_topic_count, assert_host_error,
 };
+use soroban_sdk::testutils::{Address as _, MockAuth, MockAuthInvoke};
+use soroban_sdk::{vec, Address, Error, IntoVal};
 use soroban_testkit_example_flash_loan::{FlashLoanError, ReceiverError, RepayMode};
 
 /// Nothing a failed loan touched may survive it.

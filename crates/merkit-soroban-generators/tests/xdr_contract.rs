@@ -1,10 +1,10 @@
 //! Drives a contract that accepts nested XDR types with the `xdr` strategies.
 
-use proptest::prelude::*;
-use soroban_sdk::{contract, contractimpl, Bytes, Env, Map, String, Symbol, TryFromVal, Val, Vec};
 use merkit_soroban_generators::xdr::{
     xdr_bytes, xdr_map, xdr_string, xdr_symbol, xdr_val, xdr_vec, XdrBounds,
 };
+use proptest::prelude::*;
+use soroban_sdk::{contract, contractimpl, Bytes, Env, Map, String, Symbol, TryFromVal, Val, Vec};
 
 /// A registry that indexes tagged documents. Every argument is a complex XDR
 /// type, which is exactly the surface the strategies are meant to fuzz.

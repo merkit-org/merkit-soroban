@@ -10,8 +10,8 @@
 //! assert relative savings targets, and format an informative side-by-side comparative
 //! diff table whenever an assertion fails.
 
-use soroban_sdk::Env;
 use merkit_soroban_core::budget::BudgetSnapshot;
+use soroban_sdk::Env;
 use std::fmt;
 
 /// One rejection reason encountered during budget comparison.

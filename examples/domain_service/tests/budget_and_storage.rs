@@ -10,10 +10,10 @@ extern crate std;
 
 use std::{string::String as StdString, vec::Vec};
 
-use soroban_sdk::testutils::Address as _;
-use soroban_sdk::{Address, Env, String};
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
 use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
+use soroban_sdk::testutils::Address as _;
+use soroban_sdk::{Address, Env, String};
 use soroban_testkit_example_domain_service::{DomainService, DomainServiceClient, RecordKind};
 
 const GRACE: u64 = 604_800;
@@ -181,12 +181,7 @@ fn a_deposit_opens_the_balance_entry_and_nothing_else() {
     let after = StorageSnapshot::capture(&env, &contract);
 
     before.assert_entry_added(&after, "balances");
-    merkit_soroban_core::assert_storage_tier!(
-        &env,
-        &contract,
-        "balances",
-        StorageTier::Persistent
-    );
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "balances", StorageTier::Persistent);
 }
 
 #[test]

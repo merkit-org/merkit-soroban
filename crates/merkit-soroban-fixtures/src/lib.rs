@@ -37,6 +37,7 @@ pub use consensus::{
 };
 pub use deterministic_deployer::{DeterministicDeployer, SaltHierarchy};
 
+pub use merkit_soroban_fixtures_macros::mock_contract;
 pub use migration::{MigrationError, MigrationRecord, MigrationRunner};
 pub use mock::{MockContract, MockContractBuilder, MockContractType};
 pub use oracle::{
@@ -49,7 +50,6 @@ pub use protocol_registry::{
     ProtocolRegistryError, ProtocolRegistryHarness, ProtocolUpgradeLogEntry, ServiceRecord,
     ServiceRole, ServiceUpgradeRecord, UpgradeProxyContract, UpgradeProxyContractClient,
 };
-pub use merkit_soroban_fixtures_macros::mock_contract;
 pub use storage_compaction::{StorageCompactionReport, StorageCompactor};
 pub use topology::{
     AddressReference, ContractNode, DanglingReference, DependencyLink, InactiveContract,
@@ -61,12 +61,12 @@ pub use upgrade::{
 
 pub use failure_injector::{failure_point, FailureInjector, InjectedFailure};
 
+pub use merkit_soroban_core::ttl::{RentThresholds, TtlExtension, TtlInspector, TtlStatus};
+use merkit_soroban_core::StorageTier;
 use soroban_env_host::HostError;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::xdr::ScAddress;
 use soroban_sdk::{Address, Env, IntoVal, TryFromVal as _, Val};
-pub use merkit_soroban_core::ttl::{RentThresholds, TtlExtension, TtlInspector, TtlStatus};
-use merkit_soroban_core::StorageTier;
 
 pub use event_indexer::{
     EventIdentity, EventIndexerEmulator, EventIndexerError, EventPage, EventQuery, IndexedEvent,
@@ -574,10 +574,10 @@ fn migrated_to(env: &Env, address: &ScAddress) -> Address {
 mod tests {
     use super::{migrated_to, TestContext};
     use crate::builder::TestContextBuilder;
+    use merkit_soroban_core::storage::StorageSnapshot;
     use soroban_sdk::testutils::{Address as _, Events as _};
     use soroban_sdk::xdr::ScAddress;
     use soroban_sdk::{contract, contractimpl, symbol_short, Address, Env};
-    use merkit_soroban_core::storage::StorageSnapshot;
 
     #[test]
     fn user_accessor_returns_same_as_indexing_users() {

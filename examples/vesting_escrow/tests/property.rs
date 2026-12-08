@@ -1,12 +1,12 @@
 //! One crate per file: this suite drives `examples/vesting_escrow` through
 //! `merkit-soroban-generators` and `proptest`, verifying vesting invariants.
 
+use merkit_soroban_generators::strategies::timestamp;
 use proptest::prelude::*;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
-use merkit_soroban_generators::strategies::timestamp;
 
 proptest! {
     #![proptest_config(ProptestConfig::with_cases(64))]

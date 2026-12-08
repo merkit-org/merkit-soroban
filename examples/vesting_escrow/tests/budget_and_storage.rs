@@ -3,11 +3,11 @@
 
 use std::path::{Path, PathBuf};
 
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
-use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
-use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
 
 struct Proto {
