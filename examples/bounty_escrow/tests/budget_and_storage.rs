@@ -12,13 +12,13 @@ use std::vec::Vec as StdVec;
 
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_example_bounty_escrow::{
+    BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
+};
 use soroban_sdk::{
     testutils::{Address as _, Ledger as _},
     token::StellarAssetClient,
     Address, Env, Vec,
-};
-use soroban_testkit_example_bounty_escrow::{
-    BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
 };
 
 /// A deployed escrow, a funded token, and one identity per role.

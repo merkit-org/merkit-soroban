@@ -2,10 +2,10 @@
 //! owned by the pool, the pool, and a router.
 #![allow(dead_code)]
 
-use soroban_sdk::{Address, Env, String};
-use soroban_testkit_example_amm::{
+use merkit_soroban_example_amm::{
     AmmToken, AmmTokenClient, ConstantProductPool, ConstantProductPoolClient, Router, RouterClient,
 };
+use soroban_sdk::{Address, Env, String};
 
 /// One whole token at seven decimals.
 pub const ONE: i128 = 10_000_000;

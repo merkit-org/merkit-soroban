@@ -1,6 +1,6 @@
+use merkit_soroban_example_flash_mint::*;
 use proptest::prelude::*;
 use soroban_sdk::{contract, contractimpl, testutils::Address as _, Address, Bytes, Env, Symbol};
-use soroban_testkit_example_flash_mint::*;
 
 #[contract]
 pub struct PropBorrower;

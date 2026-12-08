@@ -1,9 +1,9 @@
 extern crate std;
 
+use merkit_soroban_example_nft::{NftContract, NftContractClient, BPS_DENOMINATOR};
 use proptest::prelude::*;
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::{Address, Env, String};
-use soroban_testkit_example_nft::{NftContract, NftContractClient, BPS_DENOMINATOR};
 
 proptest! {
     /// Acceptance Criterion: Proptest suite proving token uniqueness and

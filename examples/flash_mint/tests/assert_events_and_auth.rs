@@ -1,8 +1,8 @@
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_example_flash_mint::*;
 use soroban_sdk::{
     contract, contractimpl, symbol_short, testutils::Address as _, Address, Bytes, Env, Symbol,
 };
-use soroban_testkit_example_flash_mint::*;
 
 #[contract]
 pub struct AssertSuccessBorrower;

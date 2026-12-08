@@ -2,8 +2,8 @@ extern crate std;
 
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::auth::AuthMatcher;
+use merkit_soroban_example_vamm::{VammContract, VammContractClient};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
-use soroban_testkit_example_vamm::{VammContract, VammContractClient};
 
 fn deploy(ctx: &merkit_soroban_fixtures::TestContext) -> VammContractClient<'_> {
     let contract = ctx.env.register(VammContract, ());

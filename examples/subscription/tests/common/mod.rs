@@ -1,13 +1,13 @@
 #![allow(dead_code)]
 
+use merkit_soroban_example_subscription::{
+    Subscription, SubscriptionContract, SubscriptionContractClient, SubscriptionError,
+};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use merkit_soroban_generators::strategies::AddressBytes;
 use soroban_sdk::token::{Client as TokenClient, StellarAssetClient};
 use soroban_sdk::{Address, Env};
-use soroban_testkit_example_subscription::{
-    Subscription, SubscriptionContract, SubscriptionContractClient, SubscriptionError,
-};
 
 pub const FEE: i128 = 500;
 pub const INTERVAL: u64 = 86_400;

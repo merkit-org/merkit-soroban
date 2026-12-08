@@ -5,12 +5,12 @@
 mod common;
 
 use common::*;
+use merkit_soroban_example_lending::{
+    accrued_interest, health_factor_bps, is_healthy, max_borrow, PoolError, VaultError,
+};
 use merkit_soroban_generators::financial::{basis_points, stroop_amount};
 use merkit_soroban_generators::strategies::token_amount;
 use proptest::prelude::*;
-use soroban_testkit_example_lending::{
-    accrued_interest, health_factor_bps, is_healthy, max_borrow, PoolError, VaultError,
-};
 
 /// One stroop up to an actor's whole funding.
 fn collateral() -> impl Strategy<Value = i128> {

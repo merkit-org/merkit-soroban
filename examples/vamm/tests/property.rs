@@ -1,10 +1,10 @@
 extern crate std;
 
-use proptest::prelude::*;
-use soroban_sdk::{testutils::Address as _, Address, Env};
-use soroban_testkit_example_vamm::{
+use merkit_soroban_example_vamm::{
     liquidation_required, Position, VammContract, VammContractClient,
 };
+use proptest::prelude::*;
+use soroban_sdk::{testutils::Address as _, Address, Env};
 
 fn setup() -> (Env, Address, Address) {
     let env = Env::default();
@@ -54,7 +54,7 @@ proptest! {
         let client = VammContractClient::new(&env, &contract);
         let long = client.open_position(&trader, &1, &collateral, &leverage);
         client.move_mark(&10_000_000, &12_000_000);
-        let long_pnl = soroban_testkit_example_vamm::unrealized_pnl(&long, 12_000_000);
+        let long_pnl = merkit_soroban_example_vamm::unrealized_pnl(&long, 12_000_000);
         prop_assert!(long_pnl > 0);
 
         let env2 = Env::default();
@@ -64,7 +64,7 @@ proptest! {
         client2.initialize(&10_000_000, &10_000_000);
         let trader2 = Address::generate(&env2);
         let short = client2.open_position(&trader2, &-1, &collateral, &leverage);
-        let short_pnl = soroban_testkit_example_vamm::unrealized_pnl(&short, 12_000_000);
+        let short_pnl = merkit_soroban_example_vamm::unrealized_pnl(&short, 12_000_000);
         prop_assert!(short_pnl < 0);
     }
 

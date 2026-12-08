@@ -11,7 +11,7 @@ use std::path::{Path, PathBuf};
 use soroban_sdk::{testutils::Address as _, Address, Env, Symbol};
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
 use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
-use soroban_testkit_example_stablecoin::{
+use merkit_soroban_example_stablecoin::{
     PriceOracleContract, PriceOracleContractClient, StablecoinContract, StablecoinContractClient,
     DEFAULT_MCR_BPS, PRICE_SCALE,
 };

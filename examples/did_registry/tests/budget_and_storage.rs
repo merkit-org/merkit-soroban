@@ -15,7 +15,7 @@ use soroban_sdk::{Address, Env, String, Vec};
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
 use merkit_soroban_core::footprint::FootprintSnapshot;
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
-use soroban_testkit_example_did_registry::{DidRegistry, DidRegistryClient, ServiceEndpoint};
+use merkit_soroban_example_did_registry::{DidRegistry, DidRegistryClient, ServiceEndpoint};
 
 fn deployed() -> (Env, Address) {
     let env = Env::default();

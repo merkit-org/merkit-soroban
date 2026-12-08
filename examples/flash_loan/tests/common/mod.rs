@@ -2,13 +2,13 @@
 //! tokens, and a receiver that holds enough of each to pay fees.
 #![allow(dead_code)]
 
-use soroban_sdk::testutils::Address as _;
-use soroban_sdk::token::{StellarAssetClient, TokenClient};
-use soroban_sdk::{Address, Bytes, Env};
-use soroban_testkit_example_flash_loan::{
+use merkit_soroban_example_flash_loan::{
     FlashLoanProvider, FlashLoanProviderClient, FlashLoanReceiver, FlashLoanReceiverClient,
     RepayMode,
 };
+use soroban_sdk::testutils::Address as _;
+use soroban_sdk::token::{StellarAssetClient, TokenClient};
+use soroban_sdk::{Address, Bytes, Env};
 
 /// 0.09%, a common flash loan fee.
 pub const FEE_BPS: u32 = 9;

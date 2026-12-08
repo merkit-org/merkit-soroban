@@ -10,8 +10,8 @@ use merkit_soroban_assert::{
     assert_auth_matches, assert_balance_conserved, assert_event_count_range,
     assert_event_topic_count,
 };
+use merkit_soroban_example_lending::PoolError;
 use soroban_sdk::Address;
-use soroban_testkit_example_lending::PoolError;
 
 #[test]
 fn deposit_publishes_a_vault_event_and_a_collateral_transfer() {

@@ -1,8 +1,8 @@
 extern crate std;
 
+use merkit_soroban_example_concentrated_amm::*;
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use soroban_sdk::{testutils::Address as _, Address};
-use soroban_testkit_example_concentrated_amm::*;
 
 fn setup() -> (
     merkit_soroban_fixtures::TestContext,

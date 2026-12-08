@@ -127,7 +127,7 @@ fn a_rejected_payment_leaves_storage_unchanged() {
     let before = snapshot(&fixture);
     assert_eq!(
         fixture.try_bill().unwrap_err(),
-        soroban_testkit_example_subscription::SubscriptionError::PaymentFailed
+        merkit_soroban_example_subscription::SubscriptionError::PaymentFailed
     );
     before.assert_unchanged(&snapshot(&fixture));
 }

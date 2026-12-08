@@ -5,11 +5,11 @@ mod common;
 
 use common::{Amm, ONE};
 use merkit_soroban_core::StorageTier;
-use merkit_soroban_fixtures::builder::TestContextBuilder;
-use merkit_soroban_fixtures::{TestContext, TtlStatus};
-use soroban_testkit_example_amm::{
+use merkit_soroban_example_amm::{
     integer_sqrt, quote_amount_out, PoolKey, TokenKey, DEFAULT_FEE_BPS, MINIMUM_LIQUIDITY,
 };
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::{TestContext, TtlStatus};
 
 struct Fixture {
     ctx: TestContext,

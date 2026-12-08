@@ -12,8 +12,8 @@ use std::{string::String, vec::Vec};
 
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
 use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
+use merkit_soroban_example_token::{TokenContract, TokenContractClient};
 use soroban_sdk::{testutils::Address as _, Address, Env};
-use soroban_testkit_example_token::{TokenContract, TokenContractClient};
 
 fn deployed() -> (Env, Address) {
     let env = Env::default();

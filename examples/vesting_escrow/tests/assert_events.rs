@@ -3,11 +3,11 @@
 
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
-use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
 
 struct Deployed<'a> {
     contract_id: Address,

@@ -1,14 +1,14 @@
 #![allow(dead_code)]
 
+use merkit_soroban_example_lending::{
+    BorrowingPool, BorrowingPoolClient, CollateralVault, CollateralVaultClient, DebtToken,
+    DebtTokenClient, LendingOracle, LendingOracleClient, PoolConfig, VaultConfig,
+};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::testutils::Ledger as _;
 use soroban_sdk::token::{StellarAssetClient, TokenClient};
 use soroban_sdk::Address;
-use soroban_testkit_example_lending::{
-    BorrowingPool, BorrowingPoolClient, CollateralVault, CollateralVaultClient, DebtToken,
-    DebtTokenClient, LendingOracle, LendingOracleClient, PoolConfig, VaultConfig,
-};
 
 pub const ONE: i128 = 10_000_000;
 pub const START: u64 = 1_700_000_000;
@@ -166,6 +166,6 @@ impl Lending {
     }
 
     pub fn collateral_usd(&self, collateral: i128, price: i128) -> i128 {
-        collateral * price / soroban_testkit_example_lending::PRICE_SCALE
+        collateral * price / merkit_soroban_example_lending::PRICE_SCALE
     }
 }

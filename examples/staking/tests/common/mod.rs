@@ -5,10 +5,10 @@
 
 #![allow(dead_code)]
 
+use merkit_soroban_example_staking::{StakingPool, StakingPoolClient};
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::{Client as TokenClient, StellarAssetClient};
 use soroban_sdk::{Address, Env};
-use soroban_testkit_example_staking::{StakingPool, StakingPoolClient};
 
 /// Stroops in one token unit.
 pub const ONE: i128 = 10_000_000;

@@ -1,5 +1,5 @@
+use merkit_soroban_example_crowdfunding::{Crowdfunding, CrowdfundingClient};
 use soroban_sdk::{testutils::Address as _, token::StellarAssetClient, Address, Env};
-use soroban_testkit_example_crowdfunding::{Crowdfunding, CrowdfundingClient};
 
 pub struct Fixture {
     pub env: Env,

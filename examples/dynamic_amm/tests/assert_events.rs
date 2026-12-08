@@ -5,14 +5,14 @@ use merkit_soroban_assert::{
     assert_auth_matches, assert_auth_sub_invocation, assert_event_count_range,
     assert_event_topic_count,
 };
+use merkit_soroban_example_dynamic_amm::{
+    DynamicAmmContract, DynamicAmmContractClient, DEFAULT_BASE_FEE_BPS, DEFAULT_MAX_FEE_BPS,
+    DEFAULT_MIN_FEE_BPS, DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
+};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
-use soroban_testkit_example_dynamic_amm::{
-    DynamicAmmContract, DynamicAmmContractClient, DEFAULT_BASE_FEE_BPS, DEFAULT_MAX_FEE_BPS,
-    DEFAULT_MIN_FEE_BPS, DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
-};
 
 const ONE: i128 = 10_000_000;
 

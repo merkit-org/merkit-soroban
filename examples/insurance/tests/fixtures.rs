@@ -6,7 +6,7 @@ mod common;
 
 use common::*;
 use soroban_sdk::Vec;
-use soroban_testkit_example_insurance::{
+use merkit_soroban_example_insurance::{
     shares_for_deposit, ClaimStatus, InsuranceConfig, InsuranceError,
 };
 

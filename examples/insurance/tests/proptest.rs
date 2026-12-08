@@ -7,7 +7,7 @@ mod common;
 
 use common::*;
 use proptest::prelude::*;
-use soroban_testkit_example_insurance::{
+use merkit_soroban_example_insurance::{
     premium_for, ClaimStatus, BPS_DENOMINATOR, SECONDS_PER_YEAR,
 };
 use merkit_soroban_generators::strategies::token_amount;

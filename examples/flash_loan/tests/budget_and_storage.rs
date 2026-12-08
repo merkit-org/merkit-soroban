@@ -10,8 +10,8 @@ use common::Market;
 use merkit_soroban_assert::assert_storage_tier_count;
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_example_flash_loan::RepayMode;
 use soroban_sdk::vec;
-use soroban_testkit_example_flash_loan::RepayMode;
 
 /// Growth a committed baseline tolerates before the suite fails.
 const BASELINE_TOLERANCE_PERCENT: u64 = 10;

@@ -6,9 +6,9 @@
 mod common;
 
 use common::*;
+use merkit_soroban_example_cdp::{accrued_fee, is_healthy, CdpError};
 use merkit_soroban_generators::strategies::token_amount;
 use proptest::prelude::*;
-use soroban_testkit_example_cdp::{accrued_fee, is_healthy, CdpError};
 
 /// Collateral between one stroop and the whole funding of an actor.
 fn collateral() -> impl Strategy<Value = i128> {

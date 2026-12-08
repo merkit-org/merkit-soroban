@@ -1,7 +1,7 @@
 #![allow(dead_code)]
 
+use merkit_soroban_example_portfolio_vault::{AssetConfig, PortfolioVault, PortfolioVaultClient};
 use soroban_sdk::{testutils::Address as _, token, Address, Env, Vec};
-use soroban_testkit_example_portfolio_vault::{AssetConfig, PortfolioVault, PortfolioVaultClient};
 
 pub const ONE: i128 = 10_000_000;
 

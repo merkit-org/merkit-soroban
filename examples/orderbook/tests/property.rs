@@ -1,12 +1,12 @@
 extern crate std;
 
+use merkit_soroban_example_orderbook::{
+    calculate_quote_amount, OrderBookContract, OrderBookContractClient, Side, PRICE_PRECISION,
+};
 use proptest::prelude::*;
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
-use soroban_testkit_example_orderbook::{
-    calculate_quote_amount, OrderBookContract, OrderBookContractClient, Side, PRICE_PRECISION,
-};
 
 const ONE: i128 = 10_000_000;
 

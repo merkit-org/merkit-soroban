@@ -12,7 +12,7 @@ use std::vec::Vec as StdVec;
 use soroban_sdk::{testutils::Ledger as _, token::StellarAssetClient, Address};
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
-use soroban_testkit_example_prediction_market::{
+use merkit_soroban_example_prediction_market::{
     Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
 use merkit_soroban_fixtures::builder::TestContextBuilder;

@@ -11,7 +11,7 @@ use merkit_soroban_assert::{
     assert_auth_matches, assert_balance_conserved, assert_event_count_range,
     assert_event_topic_count,
 };
-use soroban_testkit_example_insurance::{ClaimStatus, InsuranceError};
+use merkit_soroban_example_insurance::{ClaimStatus, InsuranceError};
 
 #[test]
 fn a_deposit_publishes_its_event_and_a_token_transfer() {

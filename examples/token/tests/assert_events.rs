@@ -4,11 +4,11 @@
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::auth::AuthMatcher;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_example_token::{TokenContract, TokenContractClient};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::testutils::{MockAuth, MockAuthInvoke};
 use soroban_sdk::{Address, IntoVal};
-use soroban_testkit_example_token::{TokenContract, TokenContractClient};
 
 fn token(ctx: &TestContext) -> (Address, TokenContractClient<'_>) {
     let contract_id = ctx.env.register(TokenContract, ());

@@ -8,7 +8,7 @@
 extern crate std;
 
 use soroban_sdk::{testutils::Ledger as _, token::StellarAssetClient, Address, Vec};
-use soroban_testkit_example_prediction_market::{
+use merkit_soroban_example_prediction_market::{
     MarketStatus, Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
 use merkit_soroban_fixtures::builder::TestContextBuilder;

@@ -1,13 +1,13 @@
 extern crate std;
 
 use merkit_soroban_assert::events::EventMatcher;
+use merkit_soroban_example_escrow::{EscrowContract, EscrowContractClient, EscrowStatus};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::{
     token::{Client as TokenClient, StellarAssetClient},
     Address, Symbol,
 };
-use soroban_testkit_example_escrow::{EscrowContract, EscrowContractClient, EscrowStatus};
 
 struct AssertFixture {
     ctx: TestContext,

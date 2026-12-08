@@ -16,7 +16,7 @@ use soroban_sdk::{
 };
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
-use soroban_testkit_example_prediction_market::{
+use merkit_soroban_example_prediction_market::{
     MarketStatus, Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
 

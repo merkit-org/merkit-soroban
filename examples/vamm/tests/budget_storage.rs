@@ -2,8 +2,8 @@ extern crate std;
 
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_example_vamm::{VammContract, VammContractClient};
 use soroban_sdk::{testutils::Address as _, Address, Env};
-use soroban_testkit_example_vamm::{VammContract, VammContractClient};
 
 fn setup() -> (Env, Address) {
     let env = Env::default();

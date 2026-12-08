@@ -1,5 +1,5 @@
+use merkit_soroban_example_liquid_staking::{LiquidStaking, LiquidStakingClient};
 use soroban_sdk::{testutils::Address as _, token::StellarAssetClient, Address, Env};
-use soroban_testkit_example_liquid_staking::{LiquidStaking, LiquidStakingClient};
 
 #[allow(dead_code)]
 pub struct Fixture {

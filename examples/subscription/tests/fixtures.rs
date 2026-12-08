@@ -1,7 +1,7 @@
 mod common;
 
 use common::{Fixture, INTERVAL, NEXT_BILLING, START};
-use soroban_testkit_example_subscription::SubscriptionError;
+use merkit_soroban_example_subscription::SubscriptionError;
 
 #[test]
 fn subscribe_records_every_term_of_the_agreement() {

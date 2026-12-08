@@ -7,7 +7,7 @@
 mod common;
 
 use common::*;
-use soroban_testkit_example_auction::{AuctionKind, BookEntry};
+use merkit_soroban_example_auction::{AuctionKind, BookEntry};
 
 // ------------------------------------------------------------------ Dutch
 

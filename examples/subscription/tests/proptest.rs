@@ -1,9 +1,9 @@
 mod common;
 
 use common::{Fixture, INTERVAL, START};
+use merkit_soroban_example_subscription::SubscriptionError;
 use merkit_soroban_generators::strategies::{account_address, contract_address, timestamp};
 use proptest::prelude::*;
-use soroban_testkit_example_subscription::SubscriptionError;
 
 /// A recurring fee small enough that eight cycles stay inside `i128` and fast
 /// enough that a case can bill several times.

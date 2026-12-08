@@ -5,10 +5,10 @@ use std::path::{Path, PathBuf};
 
 use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
 use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
-use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
 
 struct Proto {
     env: Env,

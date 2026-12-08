@@ -1,13 +1,13 @@
 #![allow(dead_code)]
 
+use merkit_soroban_example_cdp::{
+    CdpConfig, CdpEngine, CdpEngineClient, PriceOracle, PriceOracleClient, SyntheticToken,
+    SyntheticTokenClient,
+};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::token::{StellarAssetClient, TokenClient};
 use soroban_sdk::Address;
-use soroban_testkit_example_cdp::{
-    CdpConfig, CdpEngine, CdpEngineClient, PriceOracle, PriceOracleClient, SyntheticToken,
-    SyntheticTokenClient,
-};
 
 /// One whole unit of a 7-decimal asset (XLM or sUSD).
 pub const ONE: i128 = 10_000_000;
@@ -170,4 +170,4 @@ impl Cdp {
 }
 
 /// `PRICE_SCALE` as used to turn a USD amount into collateral units.
-pub const PRICE_SCALE_UNITS: i128 = soroban_testkit_example_cdp::PRICE_SCALE;
+pub const PRICE_SCALE_UNITS: i128 = merkit_soroban_example_cdp::PRICE_SCALE;

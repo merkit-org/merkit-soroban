@@ -2,7 +2,7 @@
 
 use soroban_sdk::token::{StellarAssetClient, TokenClient};
 use soroban_sdk::{Address, Vec};
-use soroban_testkit_example_insurance::{
+use merkit_soroban_example_insurance::{
     premium_for, Claim, InsuranceConfig, InsurancePool, InsurancePoolClient, Policy,
 };
 use merkit_soroban_fixtures::builder::TestContextBuilder;

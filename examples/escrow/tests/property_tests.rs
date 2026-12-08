@@ -1,10 +1,10 @@
 extern crate std;
 
-use proptest::prelude::*;
-use soroban_sdk::{testutils::Address as _, token::StellarAssetClient, Address, Env, Symbol};
-use soroban_testkit_example_escrow::{
+use merkit_soroban_example_escrow::{
     EscrowContract, EscrowContractClient, EscrowError, EscrowStatus,
 };
+use proptest::prelude::*;
+use soroban_sdk::{testutils::Address as _, token::StellarAssetClient, Address, Env, Symbol};
 
 proptest! {
     #[test]

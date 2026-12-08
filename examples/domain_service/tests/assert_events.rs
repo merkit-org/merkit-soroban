@@ -5,12 +5,12 @@
 use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::auth::AuthMatcher;
 use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_example_domain_service::{
+    DomainService, DomainServiceClient, RecordKind, SECONDS_PER_YEAR,
+};
 use merkit_soroban_fixtures::builder::TestContextBuilder;
 use merkit_soroban_fixtures::TestContext;
 use soroban_sdk::{Address, String};
-use soroban_testkit_example_domain_service::{
-    DomainService, DomainServiceClient, RecordKind, SECONDS_PER_YEAR,
-};
 
 fn registry(ctx: &TestContext) -> (Address, DomainServiceClient<'_>) {
     let contract_id = ctx.env.register(DomainService, ());

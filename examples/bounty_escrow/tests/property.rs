@@ -8,6 +8,9 @@
 
 extern crate std;
 
+use merkit_soroban_example_bounty_escrow::{
+    BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
+};
 use merkit_soroban_generators::errors::host_error_code_coverage;
 use merkit_soroban_generators::strategies::{contract_address, token_amount};
 use proptest::prelude::*;
@@ -16,9 +19,6 @@ use soroban_sdk::{
     token::StellarAssetClient,
     xdr::ScErrorType,
     Address, Env, Error, Vec,
-};
-use soroban_testkit_example_bounty_escrow::{
-    BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
 };
 
 /// A deployed escrow, a funded token, and one identity per role.

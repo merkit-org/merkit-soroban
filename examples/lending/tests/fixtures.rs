@@ -1,7 +1,7 @@
 mod common;
 
 use common::*;
-use soroban_testkit_example_lending::{
+use merkit_soroban_example_lending::{
     accrued_interest, collateral_value, health_factor_bps, is_healthy, max_borrow, DebtToken,
     DebtTokenClient, LendingOracle, LendingOracleClient, OracleError, PoolError, VaultError,
 };
@@ -31,7 +31,7 @@ fn initialize_twice_is_rejected() {
     assert_eq!(
         lending
             .vault()
-            .try_initialize(&soroban_testkit_example_lending::VaultConfig {
+            .try_initialize(&merkit_soroban_example_lending::VaultConfig {
                 pool: lending.pool_id.clone(),
                 collateral_token: lending.collateral.clone(),
             })
@@ -347,6 +347,6 @@ fn deploying_token_contracts_twice_is_rejected() {
     );
     assert_eq!(
         debt.try_initialize(&lending.pool_id).unwrap_err().unwrap(),
-        soroban_testkit_example_lending::DebtTokenError::AlreadyInitialized
+        merkit_soroban_example_lending::DebtTokenError::AlreadyInitialized
     );
 }

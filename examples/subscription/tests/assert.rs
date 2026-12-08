@@ -5,7 +5,7 @@ use merkit_soroban_assert::assert_auth_matches;
 use merkit_soroban_assert::assert_balance_conserved;
 use merkit_soroban_assert::auth::AuthMatcher;
 use merkit_soroban_assert::events::EventMatcher;
-use soroban_testkit_example_subscription::SubscriptionError;
+use merkit_soroban_example_subscription::SubscriptionError;
 
 #[test]
 fn subscribe_requires_the_subscribers_authorization() {

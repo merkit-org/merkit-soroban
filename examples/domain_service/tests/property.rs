@@ -6,15 +6,15 @@
 //! Each case builds its own `Env`, so a case cannot inherit another case's
 //! storage or ledger clock.
 
+use merkit_soroban_example_domain_service::{
+    DomainService, DomainServiceClient, RecordKind, SECONDS_PER_YEAR,
+};
 use merkit_soroban_generators::strategies::{
     account_address, contract_address, ledger_sequence, timestamp,
 };
 use proptest::prelude::*;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::{Address, Env, String};
-use soroban_testkit_example_domain_service::{
-    DomainService, DomainServiceClient, RecordKind, SECONDS_PER_YEAR,
-};
 
 const GRACE: u64 = 604_800;
 const BASE_FEE: i128 = 100;

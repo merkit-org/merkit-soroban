@@ -10,10 +10,10 @@ use merkit_soroban_assert::{
     assert_auth_matches, assert_auth_sub_invocation, assert_balance_conserved,
     assert_contract_error, assert_event_count_range, assert_event_topic_count, assert_host_error,
 };
+use merkit_soroban_example_amm::{AmmError, TokenError, DEFAULT_FEE_BPS};
 use soroban_sdk::testutils::{Address as _, MockAuth, MockAuthInvoke};
 use soroban_sdk::xdr::{ScErrorCode, ScErrorType};
 use soroban_sdk::{vec, Address, Env, Error, IntoVal, Symbol, Val};
-use soroban_testkit_example_amm::{AmmError, TokenError, DEFAULT_FEE_BPS};
 
 struct Fixture {
     env: Env,

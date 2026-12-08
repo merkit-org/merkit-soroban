@@ -14,7 +14,7 @@ use soroban_sdk::{
     token::StellarAssetClient,
     Address, Env,
 };
-use soroban_testkit_example_prediction_market::{
+use merkit_soroban_example_prediction_market::{
     MarketStatus, Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
 use merkit_soroban_generators::strategies::{contract_address, token_amount};

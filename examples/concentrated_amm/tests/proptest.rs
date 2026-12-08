@@ -1,9 +1,7 @@
 extern crate std;
 
+use merkit_soroban_example_concentrated_amm::{quote_swap, tick_to_sqrt_price, MAX_TICK, MIN_TICK};
 use proptest::prelude::*;
-use soroban_testkit_example_concentrated_amm::{
-    quote_swap, tick_to_sqrt_price, MAX_TICK, MIN_TICK,
-};
 
 proptest! {
 #[test] fn invariant_reserve_product_non_decreasing(a in 1i128..100_000, b in 1i128..100_000, amount in 1i128..1000) {

@@ -9,7 +9,7 @@ use soroban_sdk::{
     testutils::{Address as _, Ledger as _},
     Address, Env, Symbol,
 };
-use soroban_testkit_example_stablecoin::{
+use merkit_soroban_example_stablecoin::{
     PriceOracleContract, PriceOracleContractClient, StablecoinContract, StablecoinContractClient,
     Vault, BASE_REDEMPTION_FEE_BPS, BPS_SCALE, DEFAULT_MCR_BPS, FEE_DECAY_WINDOW_SECS,
     MAX_REDEMPTION_FEE_BPS, PRICE_SCALE,
