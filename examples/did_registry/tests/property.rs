@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the registry through
-//! `soroban-testkit-generators`, whose job is handing a test the identities and
+//! `merkit-soroban-generators`, whose job is handing a test the identities and
 //! document shapes nobody writes by hand.
 //!
 //! The central property is the registry's security claim: **only the controller

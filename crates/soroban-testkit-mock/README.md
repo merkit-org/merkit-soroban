@@ -1,4 +1,4 @@
-# soroban-testkit-mock
+# merkit-soroban-mock
 
 `#[mock_contract]` turns a trait describing a contract interface into a mock
 Soroban contract you can register in a test environment, program per function,
@@ -21,6 +21,6 @@ mock.expect_balance_of().returning(|_| 1000);
 mock.verify();
 ```
 
-- Documentation: <https://stellar-crucible.github.io/soroban-testkit/guides/mocking.html>
-- Source: [crates/soroban-testkit-mock](https://github.com/stellar-crucible/soroban-testkit/tree/main/crates/soroban-testkit-mock)
+- Documentation: <https://Abolax123.github.io/merkit-soroban/guides/mocking.html>
+- Source: [crates/merkit-soroban-mock](https://github.com/Abolax123/merkit-soroban/tree/main/crates/merkit-soroban-mock)
 - Licence: Apache-2.0

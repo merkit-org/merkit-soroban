@@ -52,7 +52,7 @@ the rewards that accrued while it was not in the pool.
 | `tests/proptest.rs` | Principal survival, penalty exactness, reward conservation across two stakers, monotonic views |
 
 ```bash
-cargo test -p soroban-testkit-example-staking
+cargo test -p merkit-soroban-example-staking
 ```
 
 ## The properties that matter

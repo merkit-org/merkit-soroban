@@ -1,12 +1,12 @@
 # Worked Example: Dynamic AMM with Volatility Fees
 
-An Automated Market Maker (AMM) with volatility-adjusted dynamic fees: liquidity providers deposit token pairs, a time-weighted average price (TWAP) accumulator tracks price movement across ledger blocks, and swap fees automatically scale up during periods of high price volatility to protect LPs against impermanent loss and toxic order flow. Everything here is real code in [`examples/dynamic_amm`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/dynamic_amm), a workspace member you can run.
+An Automated Market Maker (AMM) with volatility-adjusted dynamic fees: liquidity providers deposit token pairs, a time-weighted average price (TWAP) accumulator tracks price movement across ledger blocks, and swap fees automatically scale up during periods of high price volatility to protect LPs against impermanent loss and toxic order flow. Everything here is real code in [`examples/dynamic_amm`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/dynamic_amm), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/dynamic_amm</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">34 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-dynamic-amm</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-dynamic-amm</span></div>
 </div>
 
 ## The contract
@@ -97,10 +97,10 @@ The test suite divides its coverage cleanly across four dedicated files, exercis
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `tests/fixtures.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, user funding, pool initialization, LP share minting/burning, multi-block TWAP updates, and fee cooling |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `EventLog`, `assert_event_topic_count!`, `assert_auth_matches!`, and intermediate token transfer isolation with `assert_auth_sub_invocation!` |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` & `assert` | Benchmarking dynamic fee overhead against constant product AMM, `budget_guard!`, `BudgetSnapshot`, `assert_storage_tier_count!` |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` proving fee clamping within $[min, max]$, constant-product invariant $k_{\text{after}} \ge k_{\text{before}}$, and monotonic fee scaling |
+| `tests/fixtures.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, user funding, pool initialization, LP share minting/burning, multi-block TWAP updates, and fee cooling |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `EventLog`, `assert_event_topic_count!`, `assert_auth_matches!`, and intermediate token transfer isolation with `assert_auth_sub_invocation!` |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` & `assert` | Benchmarking dynamic fee overhead against constant product AMM, `budget_guard!`, `BudgetSnapshot`, `assert_storage_tier_count!` |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` proving fee clamping within $[min, max]$, constant-product invariant $k_{\text{after}} \ge k_{\text{before}}$, and monotonic fee scaling |
 
 ## Fixtures — pool lifecycle and multi-block TWAP updates
 
@@ -122,7 +122,7 @@ Key lifecycle tests:
 
 ## Event and authorization assertions
 
-`tests/assert_events.rs` uses `soroban-testkit-assert` to verify the public observability and authorization requirements of AMM operations:
+`tests/assert_events.rs` uses `merkit-soroban-assert` to verify the public observability and authorization requirements of AMM operations:
 
 ```rust
 use soroban_testkit_assert::events::{EventLog, EventMatcher};
@@ -188,7 +188,7 @@ assert_storage_tier_count!(fx.env, fx.pool, {
 
 ## Property testing
 
-`tests/property.rs` uses `soroban-testkit-generators` and `proptest!` to prove critical DeFi invariants across arbitrary values:
+`tests/property.rs` uses `merkit-soroban-generators` and `proptest!` to prove critical DeFi invariants across arbitrary values:
 
 1. **Strict fee bounds**: Proves that for all generated spot prices, TWAP values, and volatility multipliers, $\text{fee} \in [\text{min\_fee\_bps}, \text{max\_fee\_bps}]$.
 2. **Monotonic fee scaling**: Proves that greater price deviation from TWAP always yields equal or higher fees.

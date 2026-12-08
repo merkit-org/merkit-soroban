@@ -1,12 +1,12 @@
 # Worked Example: Order Book DEX with Price-Time Priority
 
-A Central Limit Order Book (CLOB) decentralized exchange on Soroban: makers place resting limit orders with escrowed collateral, bids and asks maintain strict price-time priority ordering, and market orders execute with deterministic partial and full fill settlements. Everything here is real code in [`examples/orderbook`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/orderbook), a workspace member you can run.
+A Central Limit Order Book (CLOB) decentralized exchange on Soroban: makers place resting limit orders with escrowed collateral, bids and asks maintain strict price-time priority ordering, and market orders execute with deterministic partial and full fill settlements. Everything here is real code in [`examples/orderbook`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/orderbook), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/orderbook</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">29 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-orderbook</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-orderbook</span></div>
 </div>
 
 ## The contract
@@ -55,10 +55,10 @@ The test suite divides its coverage cleanly across four dedicated files, exercis
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `tests/fixtures.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, user funding, token setup, order placement, order cancellation, refunds, full matching, and partial matching |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventLog`, `assert_auth_matches!`, `assert_event_count_range!`, `assert_event_topic_count!`, and negative event assertions |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | `BudgetSnapshot`, `StorageSnapshot`, instruction cost scaling across matching depths (1, 5, 10), and storage diff proving order deletion |
-| `tests/property.rs` | `soroban-testkit-generators` | Proptest strategies for price and amounts, verifying that buyer received tokens and seller received payment matching the price |
+| `tests/fixtures.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, user funding, token setup, order placement, order cancellation, refunds, full matching, and partial matching |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventLog`, `assert_auth_matches!`, `assert_event_count_range!`, `assert_event_topic_count!`, and negative event assertions |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | `BudgetSnapshot`, `StorageSnapshot`, instruction cost scaling across matching depths (1, 5, 10), and storage diff proving order deletion |
+| `tests/property.rs` | `merkit-soroban-generators` | Proptest strategies for price and amounts, verifying that buyer received tokens and seller received payment matching the price |
 
 ## Key test patterns
 

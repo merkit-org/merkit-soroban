@@ -22,4 +22,4 @@ budget/storage, and property-test files. The batch refund benchmark builds a
 multi-backer campaign and bounds host CPU cost for the batch setup; actual
 refund claims remain individually authorized calls.
 
-Run the example with `cargo test -p soroban-testkit-example-crowdfunding`.
+Run the example with `cargo test -p merkit-soroban-example-crowdfunding`.

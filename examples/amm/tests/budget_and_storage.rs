@@ -1,9 +1,9 @@
-//! soroban-testkit-core: budget baselines for the swap and liquidity hot
+//! merkit-soroban-core: budget baselines for the swap and liquidity hot
 //! paths, storage snapshot diffs over reserve updates, entry TTLs, and the
 //! cross-contract call tracer on a routed swap.
 //!
 //! The baseline lives in `examples/amm/budget.json`. Refresh it with
-//! `cargo test -p soroban-testkit-example-amm --test budget_and_storage -- --ignored record_budget_baseline`
+//! `cargo test -p merkit-soroban-example-amm --test budget_and_storage -- --ignored record_budget_baseline`
 //! and commit the file.
 
 mod common;

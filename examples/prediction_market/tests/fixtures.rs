@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the prediction market through
-//! `soroban-testkit-fixtures`, whose job is the fixture every other file
+//! `merkit-soroban-fixtures`, whose job is the fixture every other file
 //! assumes — a funded token, a registered market and one identity per role.
 //!
 //! The lifecycle assertions live here: creation, buying either side,

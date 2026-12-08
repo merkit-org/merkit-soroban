@@ -1,6 +1,6 @@
 extern crate std;
 
-// This file exercises `soroban-testkit-fixtures` on its own: how
+// This file exercises `merkit-soroban-fixtures` on its own: how
 // `TestContextBuilder` provisions borrowers and liquidators, how the ledger
 // clock drives algorithmic redemption fee decay, and how `reset` clears
 // protocol state while keeping every actor address intact.

@@ -1,4 +1,4 @@
-//! Authorization, event and error assertions from `soroban-testkit-assert`,
+//! Authorization, event and error assertions from `merkit-soroban-assert`,
 //! focused on multi-user auth and timelock-bypass prevention.
 
 mod common;

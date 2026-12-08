@@ -1,5 +1,5 @@
 [package]
-name = "soroban-testkit-example-counter"
+name = "merkit-soroban-example-counter"
 description = "Minimal Soroban counter contract used by Testkit integration tests"
 version.workspace = true
 edition.workspace = true
@@ -16,6 +16,6 @@ crate-type = ["lib"]
 soroban-sdk = { workspace = true }
 
 [dev-dependencies]
-soroban-testkit-assert = { path = "../../crates/soroban-testkit-assert" }
-soroban-testkit-core = { path = "../../crates/soroban-testkit-core" }
-soroban-testkit-fixtures = { path = "../../crates/soroban-testkit-fixtures" }
+merkit-soroban-assert = { path = "../../crates/merkit-soroban-assert" }
+merkit-soroban-core = { path = "../../crates/merkit-soroban-core" }
+merkit-soroban-fixtures = { path = "../../crates/merkit-soroban-fixtures" }

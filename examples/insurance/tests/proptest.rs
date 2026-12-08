@@ -1,5 +1,5 @@
 //! Pool invariants under randomized inputs, generated with
-//! `soroban-testkit-generators` and `proptest`. The central property: claim
+//! `merkit-soroban-generators` and `proptest`. The central property: claim
 //! payouts can never exceed the active reserves, however many claims arrive and
 //! however large the losses are.
 

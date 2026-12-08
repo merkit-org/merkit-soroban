@@ -1,4 +1,4 @@
-//! Property tests driven by `soroban-testkit-generators`: generated voter
+//! Property tests driven by `merkit-soroban-generators`: generated voter
 //! sets for quorum maths, weight conservation and timelock enforcement.
 
 mod common;

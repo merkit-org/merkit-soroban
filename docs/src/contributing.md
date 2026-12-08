@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions of every size are welcome. The repository guide — [CONTRIBUTING.md](https://github.com/stellar-crucible/soroban-testkit/blob/main/CONTRIBUTING.md) — is the authoritative version; this page summarises the flow and the rewards.
+Contributions of every size are welcome. The repository guide — [CONTRIBUTING.md](https://github.com/Abolax123/merkit-soroban/blob/main/CONTRIBUTING.md) — is the authoritative version; this page summarises the flow and the rewards.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Toolchain</span><span class="tk-spec__value">Rust 1.91+ (stable)</span></div>
@@ -13,11 +13,11 @@ Contributions of every size are welcome. The repository guide — [CONTRIBUTING.
 <ol class="tk-steps">
   <li>
     <h4>Fork and clone</h4>
-    <p>Create your fork of <code>stellar-crucible/soroban-testkit</code>, then <code>cargo test --workspace --locked</code> to confirm a green baseline (470 tests run locally; two more are <code>#[ignore]</code>d and belong to CI).</p>
+    <p>Create your fork of <code>Abolax123/merkit-soroban</code>, then <code>cargo test --workspace --locked</code> to confirm a green baseline (470 tests run locally; two more are <code>#[ignore]</code>d and belong to CI).</p>
   </li>
   <li>
     <h4>Claim an issue</h4>
-    <p>Every funded task carries both <code>Stellar Wave</code> and a <code>complexity:*</code> label. Comment on the issue before starting so two contributors do not collide — Wave issues are first-come, first-served. If this is your first pull request here, start from the <a href="https://github.com/stellar-crucible/soroban-testkit/issues?q=is%3Aissue+is%3Aopen+label%3A%22complexity%3Atrivial%22"><code>complexity:trivial</code> list</a>: those are scoped to one accessor, one method or one page, and each states the acceptance criteria it will be merged against.</p>
+    <p>Every funded task carries both <code>Stellar Wave</code> and a <code>complexity:*</code> label. Comment on the issue before starting so two contributors do not collide — Wave issues are first-come, first-served. If this is your first pull request here, start from the <a href="https://github.com/Abolax123/merkit-soroban/issues?q=is%3Aissue+is%3Aopen+label%3A%22complexity%3Atrivial%22"><code>complexity:trivial</code> list</a>: those are scoped to one accessor, one method or one page, and each states the acceptance criteria it will be merged against.</p>
   </li>
   <li>
     <h4>Branch, commit, check</h4>
@@ -63,5 +63,5 @@ This project participates in the [Stellar Wave](https://www.drips.network/wave/s
 
 <div class="tk-cta">
   <p>Ready to start? The tracker lists every open task with its complexity label and acceptance criteria.</p>
-  <a class="tk-btn tk-btn--primary" href="https://github.com/stellar-crucible/soroban-testkit/issues">Browse issues</a>
+  <a class="tk-btn tk-btn--primary" href="https://github.com/Abolax123/merkit-soroban/issues">Browse issues</a>
 </div>

@@ -89,7 +89,7 @@ And bring the test trait into scope in your test file:
 use soroban_sdk::testutils::Address as _;
 ```
 
-Alternatively, use [`TestContextBuilder`](../crates/fixtures.md) from `soroban-testkit-fixtures`, which pre-generates addresses without manual setup.
+Alternatively, use [`TestContextBuilder`](../crates/fixtures.md) from `merkit-soroban-fixtures`, which pre-generates addresses without manual setup.
 
 ---
 

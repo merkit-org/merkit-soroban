@@ -1,4 +1,4 @@
-//! Procedural macros for [`soroban-testkit-fixtures`]' declarative mock
+//! Procedural macros for [`merkit-soroban-fixtures`]' declarative mock
 //! contracts.
 //!
 //! See [`mock_contract`] in that crate for the user-facing documentation.

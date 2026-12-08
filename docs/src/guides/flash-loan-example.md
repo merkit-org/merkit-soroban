@@ -1,6 +1,6 @@
 # Worked Example: Flash Loan Provider and Receiver
 
-The [`examples/flash_loan`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/flash_loan)
+The [`examples/flash_loan`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/flash_loan)
 crate is a flash loan market in two `#![no_std]` contracts:
 
 - **`FlashLoanProvider`** holds liquidity in any number of Stellar Asset
@@ -31,7 +31,7 @@ borrower ──flash_loan──▶ provider ──transfer(amount)──▶ rece
 - No reentrancy lock is needed, because the Soroban host never lets a contract
   re-enter itself.
 
-## `tests/fixtures.rs`: soroban-testkit-fixtures
+## `tests/fixtures.rs`: merkit-soroban-fixtures
 
 The market is built on a `TestContext`, and `TestContextBuilder::with_users(2)`
 supplies two borrowers. That makes it possible to check that fees land on the
@@ -49,7 +49,7 @@ This file also covers fee rounding (`flash_fee(10_001) == 10` at 9 bps), deposit
 multi-token fees, invalid amounts, unlisted tokens, insufficient liquidity, and
 admin configuration.
 
-## `tests/assert.rs`: soroban-testkit-assert
+## `tests/assert.rs`: merkit-soroban-assert
 
 **Rollback.** Repaying one stroop short, returning only the principal,
 refusing the callback, or coming up short on one leg of a multi-token loan all
@@ -91,16 +91,16 @@ No nested entries are needed:
 
 Without the borrower's signature, the loan is refused.
 
-## `tests/budget_and_storage.rs`: soroban-testkit-core
+## `tests/budget_and_storage.rs`: merkit-soroban-core
 
 Single-token and two-token loans are measured with
 `BudgetSnapshot::last_invocation`. The measurements are compared against the
-committed [`examples/flash_loan/budget.json`](https://github.com/stellar-crucible/soroban-testkit/blob/main/examples/flash_loan/budget.json)
+committed [`examples/flash_loan/budget.json`](https://github.com/Abolax123/merkit-soroban/blob/main/examples/flash_loan/budget.json)
 with a 10% tolerance, and the single loan also runs under a `BudgetGuard`
 ceiling. After an SDK bump, re-record the baseline with:
 
 ```bash
-cargo test -p soroban-testkit-example-flash-loan -- --ignored budget_baseline_records_current_costs
+cargo test -p merkit-soroban-example-flash-loan -- --ignored budget_baseline_records_current_costs
 ```
 
 `StorageSnapshot` diffs show the storage footprint:
@@ -111,7 +111,7 @@ cargo test -p soroban-testkit-example-flash-loan -- --ignored budget_baseline_re
 
 `assert_storage_tier_count!` keeps the provider free of temporary state.
 
-## `tests/property.rs`: soroban-testkit-generators
+## `tests/property.rs`: merkit-soroban-generators
 
 `token_amount()` and `basis_points()` drive proptest over the fee function:
 
@@ -126,6 +126,6 @@ shortfall rolls back, and per-borrower fees always add up to the token total.
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-flash-loan
+cargo test -p merkit-soroban-example-flash-loan
 cargo clippy --workspace --all-targets --locked -- -D warnings
 ```

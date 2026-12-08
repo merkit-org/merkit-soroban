@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the registry through
-//! `soroban-testkit-core`, whose two jobs here are naming what a call cost and
+//! `merkit-soroban-core`, whose two jobs here are naming what a call cost and
 //! how many bytes a document occupies in the ledger.
 //!
 //! The harness is a bare `Env`, so nothing in these tests reaches for another

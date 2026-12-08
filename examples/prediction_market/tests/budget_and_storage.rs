@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the prediction market through
-//! `soroban-testkit-core`, which names what a call cost and which tier a key
+//! `merkit-soroban-core`, which names what a call cost and which tier a key
 //! was written to.
 //!
 //! The market keeps its whole record under one persistent key, so most of these

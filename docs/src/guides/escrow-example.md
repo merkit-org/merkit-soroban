@@ -2,13 +2,13 @@
 
 A milestone-based escrow contract with third-party arbiter dispute resolution: a buyer funds the escrow for a seller across multiple milestones, the buyer (or designated arbiter) approves milestone releases upon satisfactory delivery, either party can raise a formal dispute to freeze payouts, and the arbiter can resolve the dispute with arbitrary split payouts or the buyer can claim a timeout refund.
 
-Everything here is real code in [`examples/escrow`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/escrow), a workspace member you can run.
+Everything here is real code in [`examples/escrow`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/escrow), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/escrow</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">35+ passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-escrow</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-escrow</span></div>
 </div>
 
 ## Architecture and State Machine
@@ -47,7 +47,7 @@ The contract is `#![no_std]` and manages an escrow agreement between three parti
 
 The test suite in `examples/escrow` demonstrates how each Testkit crate provides dedicated superpowers:
 
-### 1. `soroban-testkit-fixtures` (`tests/fixtures_tests.rs`)
+### 1. `merkit-soroban-fixtures` (`tests/fixtures_tests.rs`)
 Manages multi-identity fixtures (`buyer`, `seller`, `arbiter`, `attacker`), deploys mock Stellar asset tokens, and controls ledger progression:
 
 ```rust
@@ -62,7 +62,7 @@ assert_eq!(refunded, 10_000);
 assert_eq!(fix.client.get_status(), EscrowStatus::Refunded);
 ```
 
-### 2. `soroban-testkit-assert` (`tests/assert_tests.rs`)
+### 2. `merkit-soroban-assert` (`tests/assert_tests.rs`)
 Asserts emitted contract events and verifies strict mathematical token conservation across all parties:
 
 ```rust
@@ -74,7 +74,7 @@ assert_eq!(
 assert_eq!(contract_balance, 0);
 ```
 
-### 3. `soroban-testkit-core` (`tests/budget_and_storage.rs`)
+### 3. `merkit-soroban-core` (`tests/budget_and_storage.rs`)
 Meters CPU instructions, memory bytes, and verifies storage tier isolation (Instance vs Persistent):
 
 ```rust
@@ -89,7 +89,7 @@ let persistent_entries = storage.entries_in(StorageTier::Persistent);
 assert_eq!(persistent_entries.len(), 1);
 ```
 
-### 4. `soroban-testkit-generators` (`tests/property_tests.rs`)
+### 4. `merkit-soroban-generators` (`tests/property_tests.rs`)
 Property-based invariants running hundreds of generated scenarios with `proptest!`:
 
 ```rust
@@ -111,5 +111,5 @@ proptest! {
 ## Running the Suite
 
 ```bash
-cargo test -p soroban-testkit-example-escrow
+cargo test -p merkit-soroban-example-escrow
 ```

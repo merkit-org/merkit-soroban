@@ -1,12 +1,12 @@
 # Worked Example: Constant Product AMM
 
-A multi-contract DeFi protocol: two ERC-20 style tokens, a constant-product (`x * y = k`) pool that mints LP share tokens, and a router that forwards swaps to the pool. It is the reference for testing several contracts that call each other — registration in one environment, authorization trees three levels deep, slippage guards, LP fee accrual, and the invariant proved with property tests. Everything here is real code in [`examples/amm`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/amm), a workspace member you can run.
+A multi-contract DeFi protocol: two ERC-20 style tokens, a constant-product (`x * y = k`) pool that mints LP share tokens, and a router that forwards swaps to the pool. It is the reference for testing several contracts that call each other — registration in one environment, authorization trees three levels deep, slippage guards, LP fee accrual, and the invariant proved with property tests. Everything here is real code in [`examples/amm`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/amm), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/amm</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">48 passing (1 ignored recorder)</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-amm</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-amm</span></div>
 </div>
 
 ## The contracts
@@ -83,10 +83,10 @@ One file per testkit crate, sharing a deployment helper in `tests/common`:
 
 | File | Crate | Tests |
 |------|-------|-------|
-| `tests/fixtures.rs` | soroban-testkit-fixtures | 12 |
-| `tests/assert.rs` | soroban-testkit-assert | 17 |
-| `tests/budget_and_storage.rs` | soroban-testkit-core | 11 (+1 ignored recorder) |
-| `tests/property.rs` | soroban-testkit-generators + proptest | 8 |
+| `tests/fixtures.rs` | merkit-soroban-fixtures | 12 |
+| `tests/assert.rs` | merkit-soroban-assert | 17 |
+| `tests/budget_and_storage.rs` | merkit-soroban-core | 11 (+1 ignored recorder) |
+| `tests/property.rs` | merkit-soroban-generators + proptest | 8 |
 
 ### Fixtures: multi-contract context registration
 
@@ -194,7 +194,7 @@ for (case, cost) in measure_hot_paths() {
 Refresh it deliberately, then commit the file:
 
 ```bash
-cargo test -p soroban-testkit-example-amm --test budget_and_storage -- --ignored record_budget_baseline
+cargo test -p merkit-soroban-example-amm --test budget_and_storage -- --ignored record_budget_baseline
 ```
 
 Storage snapshots prove a swap rewrites exactly the two reserves and nothing
@@ -277,6 +277,6 @@ addresses are usable in a multi-contract flow.
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-amm
-cargo clippy -p soroban-testkit-example-amm --all-targets -- -D warnings
+cargo test -p merkit-soroban-example-amm
+cargo clippy -p merkit-soroban-example-amm --all-targets -- -D warnings
 ```

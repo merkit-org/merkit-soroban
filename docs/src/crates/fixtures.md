@@ -1,9 +1,9 @@
-# soroban-testkit-fixtures
+# merkit-soroban-fixtures
 
 A reusable test context inspired by Foundry's `setUp()`: one place to build the environment, admin and user addresses every test needs.
 
 <div class="tk-spec">
-  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">soroban-testkit-fixtures</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">merkit-soroban-fixtures</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Modules</span><span class="tk-spec__value">lib · builder · mock · deterministic_deployer · migration · upgrade · event_indexer · gas_exhaustion · congestion · eviction · protocol_registry · failure_injector</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Default</span><span class="tk-spec__value">mock_all_auths on</span></div>
 </div>

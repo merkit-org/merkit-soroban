@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the prediction market through
-//! `soroban-testkit-generators`. Its central property is the one a market must
+//! `merkit-soroban-generators`. Its central property is the one a market must
 //! never break — the sum of every payout equals the collateral the market
 //! collected, with nothing created and nothing stranded.
 //!

@@ -1,5 +1,5 @@
-//! Cost and footprint of the pool, measured with `soroban-testkit-core` and
-//! checked with `soroban-testkit-assert`: a budget ceiling for every
+//! Cost and footprint of the pool, measured with `merkit-soroban-core` and
+//! checked with `merkit-soroban-assert`: a budget ceiling for every
 //! user-facing call, and how shares, policies, claims and votes occupy and
 //! release storage.
 

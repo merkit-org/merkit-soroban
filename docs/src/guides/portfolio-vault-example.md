@@ -8,7 +8,7 @@ oracle-priced rebalancing swaps.
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/portfolio_vault</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">30+ across 4 files</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-portfolio-vault</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-portfolio-vault</span></div>
 </div>
 
 ## Contract model
@@ -22,10 +22,10 @@ oracle-priced swap between two vault assets with slippage protection.
 
 | File | Crate | Focus |
 |------|-------|-------|
-| `tests/fixtures.rs` | `soroban-testkit-fixtures` | Deployment, deposits, withdrawals, oracle updates, rebalance setup |
-| `tests/assert.rs` | `soroban-testkit-assert` | Auth/errors and invalid-input rejection |
-| `tests/budget_storage.rs` | `soroban-testkit-core` | Budget snapshots, storage snapshots, value preservation checks |
-| `tests/proptest.rs` | `soroban-testkit-generators` + `proptest` | Property invariants for deposits, withdrawals, rebalance value/tolerance |
+| `tests/fixtures.rs` | `merkit-soroban-fixtures` | Deployment, deposits, withdrawals, oracle updates, rebalance setup |
+| `tests/assert.rs` | `merkit-soroban-assert` | Auth/errors and invalid-input rejection |
+| `tests/budget_storage.rs` | `merkit-soroban-core` | Budget snapshots, storage snapshots, value preservation checks |
+| `tests/proptest.rs` | `merkit-soroban-generators` + `proptest` | Property invariants for deposits, withdrawals, rebalance value/tolerance |
 
 ## Fixtures
 
@@ -52,6 +52,6 @@ accounting is consistent.
 ## Running it
 
 ```sh
-cargo test -p soroban-testkit-example-portfolio-vault
-cargo clippy -p soroban-testkit-example-portfolio-vault --all-targets -- -D warnings
+cargo test -p merkit-soroban-example-portfolio-vault
+cargo clippy -p merkit-soroban-example-portfolio-vault --all-targets -- -D warnings
 ```

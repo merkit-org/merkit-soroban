@@ -1,4 +1,4 @@
-//! Budget and storage inspection with `soroban-testkit-core`: which tier each
+//! Budget and storage inspection with `merkit-soroban-core`: which tier each
 //! key lives in, and how a proposal's entry changes across its life cycle.
 
 mod common;

@@ -1,5 +1,5 @@
 //! Protocol invariants under generated inputs, with `proptest` and
-//! `soroban-testkit-generators`: no borrow past the LTV ceiling, no reserved
+//! `merkit-soroban-generators`: no borrow past the LTV ceiling, no reserved
 //! collateral withdrawn, exact interest, and conservation across liquidation.
 
 mod common;

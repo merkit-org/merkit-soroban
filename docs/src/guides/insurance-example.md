@@ -120,10 +120,10 @@ A pool with nothing left refuses to settle rather than recording a zero payout, 
 ```text
 examples/insurance/tests/
 ├── common/mod.rs      # the `Insurance` fixture: deploys the token and pool, funds actors
-├── fixtures.rs        # soroban-testkit-fixtures — lifecycle, shares, premiums, claims, voting, payouts (25 tests)
-├── assert.rs          # soroban-testkit-assert — events, auth, balance conservation (10 tests)
-├── budget_storage.rs  # soroban-testkit-core — per-call budgets, storage tiers and diffs (10 tests)
-└── proptest.rs        # soroban-testkit-generators + proptest — solvency and shares (5 properties)
+├── fixtures.rs        # merkit-soroban-fixtures — lifecycle, shares, premiums, claims, voting, payouts (25 tests)
+├── assert.rs          # merkit-soroban-assert — events, auth, balance conservation (10 tests)
+├── budget_storage.rs  # merkit-soroban-core — per-call budgets, storage tiers and diffs (10 tests)
+└── proptest.rs        # merkit-soroban-generators + proptest — solvency and shares (5 properties)
 ```
 
 ### The `Insurance` fixture (`tests/common/mod.rs`)
@@ -183,6 +183,6 @@ Capital sizes come from `soroban_testkit_generators::strategies::token_amount()`
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-insurance
-cargo clippy -p soroban-testkit-example-insurance --all-targets -- -D warnings
+cargo test -p merkit-soroban-example-insurance
+cargo clippy -p merkit-soroban-example-insurance --all-targets -- -D warnings
 ```

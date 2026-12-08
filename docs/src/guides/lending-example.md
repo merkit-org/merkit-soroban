@@ -84,10 +84,10 @@ Prices are USD per collateral unit scaled by `PRICE_SCALE = 10_000_000` (seven d
 ```text
 examples/lending/tests/
 ├── common/mod.rs      # the `Lending` fixture: deploys and wires all four contracts
-├── fixtures.rs        # soroban-testkit-fixtures — lifecycle, LTV, interest, oracle, liquidation (19 tests)
-├── assert.rs          # soroban-testkit-assert — events, auth, balance conservation (10 tests)
-├── budget_storage.rs  # soroban-testkit-core — baselines, ceilings, storage footprint (10 tests + 1 ignored recorder)
-└── proptest.rs        # soroban-testkit-generators + proptest — seven properties at 64 cases
+├── fixtures.rs        # merkit-soroban-fixtures — lifecycle, LTV, interest, oracle, liquidation (19 tests)
+├── assert.rs          # merkit-soroban-assert — events, auth, balance conservation (10 tests)
+├── budget_storage.rs  # merkit-soroban-core — baselines, ceilings, storage footprint (10 tests + 1 ignored recorder)
+└── proptest.rs        # merkit-soroban-generators + proptest — seven properties at 64 cases
 ```
 
 ### The `Lending` fixture (`tests/common/mod.rs`)
@@ -133,7 +133,7 @@ Three hot paths are measured in fresh environments and compared with `examples/l
 The baseline test allows 10% growth and enforces absolute ceilings as well. `BudgetGuard::run` bounds each user-facing call, `BudgetSnapshot::diff` compares two invocations, and a read is shown to cost less than a write. Refresh the committed numbers deliberately with:
 
 ```bash
-cargo test -p soroban-testkit-example-lending --test budget_storage -- --ignored budget_baseline_records_current_costs
+cargo test -p merkit-soroban-example-lending --test budget_storage -- --ignored budget_baseline_records_current_costs
 ```
 
 On the storage side, `StorageSnapshot` diffs show that a deposit adds one persistent vault entry, a second borrow rewrites the existing pool entry, repayment and withdrawal remove their entries, and an underwater liquidation leaves only the keeper's positions. `assert_storage_tier!`, `assert_storage_tier_count!`, and `StorageFragmentationAnalyzer` pin where those entries live.
@@ -155,6 +155,6 @@ Collateral and interest rates come from `soroban_testkit_generators::financial`,
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-lending
-cargo clippy -p soroban-testkit-example-lending --all-targets --locked -- -D warnings
+cargo test -p merkit-soroban-example-lending
+cargo clippy -p merkit-soroban-example-lending --all-targets --locked -- -D warnings
 ```

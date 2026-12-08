@@ -1,5 +1,5 @@
 //! What the protocol publishes and authorizes, checked with
-//! `soroban-testkit-assert`: event counts and topic frequencies across contracts
+//! `merkit-soroban-assert`: event counts and topic frequencies across contracts
 //! (including the auxiliary `fee` event that makes exact counts brittle),
 //! event payloads, authorization requirements, and token conservation.
 

@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the bounty escrow through
-//! `soroban-testkit-core`, whose two jobs here are naming what a call cost and
+//! `merkit-soroban-core`, whose two jobs here are naming what a call cost and
 //! which storage tier a key was written to.
 //!
 //! The harness is a bare `Env` rather than a `TestContext`, so nothing in these

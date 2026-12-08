@@ -49,15 +49,15 @@ The test suite in `examples/flash_mint/tests` is organized into 4 dedicated test
 
 ```text
 examples/flash_mint/tests/
-├── fixtures.rs                 # soroban-testkit-fixtures: TestContext, limits, fees, congestion
-├── assert_events_and_auth.rs   # soroban-testkit-assert: EventMatcher, EventLog, failure rollbacks
-├── budget_and_storage.rs       # soroban-testkit-core: BudgetGuard, StorageSnapshot, quotas & fragmentation
+├── fixtures.rs                 # merkit-soroban-fixtures: TestContext, limits, fees, congestion
+├── assert_events_and_auth.rs   # merkit-soroban-assert: EventMatcher, EventLog, failure rollbacks
+├── budget_and_storage.rs       # merkit-soroban-core: BudgetGuard, StorageSnapshot, quotas & fragmentation
 └── property.rs                 # proptest & generators: Total supply invariants and fee scaling
 ```
 
 ### 1. Fixtures (`tests/fixtures.rs`)
 
-Exercises `soroban-testkit-fixtures`:
+Exercises `merkit-soroban-fixtures`:
 - Sets up test environments with `TestContext` and `TestContextBuilder`.
 - Configures fee basis points and verifies fee calculations across various amounts.
 - Tests borrow limit enforcement and pause/unpause toggles.
@@ -65,7 +65,7 @@ Exercises `soroban-testkit-fixtures`:
 
 ### 2. Event and Auth Assertions (`tests/assert_events_and_auth.rs`)
 
-Exercises `soroban-testkit-assert`:
+Exercises `merkit-soroban-assert`:
 - `EventMatcher` asserts emission of `flash_mnt`, `mint`, `burn`, and `fee_paid` events.
 - `EventLog` tracks event sequences across multiple sequential flash loans.
 - Tests transaction rollback on `CallbackFailed` and `DeficitAfterFlashMint`.
@@ -73,7 +73,7 @@ Exercises `soroban-testkit-assert`:
 
 ### 3. Budget and Storage Verification (`tests/budget_and_storage.rs`)
 
-Exercises `soroban-testkit-core`:
+Exercises `merkit-soroban-core`:
 - `BudgetGuard` and `BudgetSnapshot` measure CPU instruction and memory consumption.
 - `StorageSnapshot` validates atomic storage invariance before and after a flash loan.
 - `assert_storage_tier_count!` verifies entry quotas across instance, persistent, and temporary tiers.

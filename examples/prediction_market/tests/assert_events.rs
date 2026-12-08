@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the prediction market through
-//! `soroban-testkit-assert`, which reads the events a market publishes and the
+//! `merkit-soroban-assert`, which reads the events a market publishes and the
 //! authorization each state change requires.
 //!
 //! Every assertion stays on the lifecycle's observable surface — topics and

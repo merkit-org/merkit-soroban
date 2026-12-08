@@ -26,11 +26,11 @@ examples/auction/
 ├── src/lib.rs          # AuctionHouse contract, types, errors, events
 ├── budget.json         # committed budget baseline for the benchmark
 └── tests/
-    ├── common/mod.rs   # the `House` fixture, built on soroban-testkit-fixtures
-    ├── fixtures.rs     # soroban-testkit-fixtures — lifecycle and clearing (19 tests)
-    ├── assert.rs       # soroban-testkit-assert — errors, events, auth, conservation (22 tests)
-    ├── budget_storage.rs # soroban-testkit-core — benchmark, budgets, limits, storage (8 + 1 ignored)
-    └── proptest.rs     # soroban-testkit-generators + proptest — invariants (6 properties)
+    ├── common/mod.rs   # the `House` fixture, built on merkit-soroban-fixtures
+    ├── fixtures.rs     # merkit-soroban-fixtures — lifecycle and clearing (19 tests)
+    ├── assert.rs       # merkit-soroban-assert — errors, events, auth, conservation (22 tests)
+    ├── budget_storage.rs # merkit-soroban-core — benchmark, budgets, limits, storage (8 + 1 ignored)
+    └── proptest.rs     # merkit-soroban-generators + proptest — invariants (6 properties)
 ```
 
 | Entry point | Signs | What it does |
@@ -208,7 +208,7 @@ The full lifecycle, with exact numbers:
 - the most expensive single claim;
 - the sum of all bids.
 
-It asserts the clearing price, a `BudgetGuard` ceiling of 100M instructions / 40 MiB for `settle` and for the worst claim, and that costs grow with bidder count. These are the numbers measured for this PR (`cargo test -p soroban-testkit-example-auction --test budget_storage -- --nocapture`):
+It asserts the clearing price, a `BudgetGuard` ceiling of 100M instructions / 40 MiB for `settle` and for the worst claim, and that costs grow with bidder count. These are the numbers measured for this PR (`cargo test -p merkit-soroban-example-auction --test budget_storage -- --nocapture`):
 
 ```text
 bidders | settle cpu | settle mem | all claims cpu | all claims mem | worst claim cpu | worst claim mem | all bids cpu | all bids mem
@@ -222,7 +222,7 @@ These are host-metered costs for a **native** test contract. VM instantiation an
 **Baseline.** `budget.json` commits `settle_{5,20,50}_bidders` and `claims_{5,20,50}_bidders`. `settlement_costs_stay_within_the_committed_baseline` fails if any of them grows more than 10%. To re-record after an intended change, run the ignored recorder:
 
 ```bash
-cargo test -p soroban-testkit-example-auction --test budget_storage -- --ignored budget_baseline_records_current_costs
+cargo test -p merkit-soroban-example-auction --test budget_storage -- --ignored budget_baseline_records_current_costs
 ```
 
 **Network limits.** `a_full_order_book_fits_the_network_resource_limits` settles and claims a full 64-bid book twice, once under `NetworkProfile::Testnet` and once under `NetworkProfile::Mainnet`. With a profile installed, the host enforces that network's per-invocation limits, so any call that broke one would fail. The test also compares the measured `cost_estimate().resources()` of `settle` and of the worst-case claim with the profile's `invocation_limits()`, covering instructions, memory, read and write entries, footprint, bytes and event size. If a check fails, it names the resource that went over.
@@ -250,11 +250,11 @@ The bid books are random: 1–12 bids, quantities 1–200, prices from the reser
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-auction
+cargo test -p merkit-soroban-example-auction
 ```
 
 ```bash
-cargo test -p soroban-testkit-example-auction --test budget_storage -- --nocapture
+cargo test -p merkit-soroban-example-auction --test budget_storage -- --nocapture
 ```
 
 ## Assumptions and limitations

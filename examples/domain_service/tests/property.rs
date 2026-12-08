@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the registry through
-//! `soroban-testkit-generators`, whose job is handing a test inputs no one wrote
+//! `merkit-soroban-generators`, whose job is handing a test inputs no one wrote
 //! by hand — names the registry has to judge, terms of every allowed length, and
 //! addresses in both formats Soroban accepts.
 //!

@@ -11,7 +11,7 @@ Only the latest published minor is supported. This crate is pre-1.0, so a minor 
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in Soroban Testkit, please report it responsibly.
+If you discover a security vulnerability in merkit-soroban, please report it responsibly.
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 

@@ -105,7 +105,7 @@ jobs:
           set -o pipefail
           ${{ inputs.test-command }} 2>&1 | tee budget-record.log
 
-      # The binary ships in soroban-testkit-core, so a repository that already
+      # The binary ships in merkit-soroban-core, so a repository that already
       # depends on the testkit needs no extra install step.
       - name: Compare
         id: compare
@@ -121,7 +121,7 @@ jobs:
           fi
 
           status=0
-          cargo run --quiet --locked -p soroban-testkit-core --bin budget-diff -- \
+          cargo run --quiet --locked -p merkit-soroban-core --bin budget-diff -- \
             "${args[@]}" > "$RUNNER_TEMP/budget-diff.log" 2>&1 || status=$?
           cat "$RUNNER_TEMP/budget-diff.log"
           cat "$RUNNER_TEMP/budget-report.md" >> "$GITHUB_STEP_SUMMARY"
@@ -137,7 +137,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           set -eu
-          marker='<!-- soroban-testkit-budget-diff -->'
+          marker='<!-- merkit-soroban-budget-diff -->'
           if [ ! -s "$RUNNER_TEMP/budget-report.md" ]; then
             body="$marker
           ## Soroban budget check (not measured)

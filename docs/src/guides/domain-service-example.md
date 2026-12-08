@@ -1,12 +1,12 @@
 # Worked Example: Domain Service
 
-A third contract and its suite, written to show what the counter and token examples cannot: a registry whose validity is a function of the ledger clock, records that resolve only while a term lasts, a grace period a second user can wait out, and storage that grows per registration instead of per key. Everything here is real code in [`examples/domain_service`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/domain_service), a workspace member you can run.
+A third contract and its suite, written to show what the counter and token examples cannot: a registry whose validity is a function of the ledger clock, records that resolve only while a term lasts, a grace period a second user can wait out, and storage that grows per registration instead of per key. Everything here is real code in [`examples/domain_service`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/domain_service), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/domain_service</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">39 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-domain-service</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-domain-service</span></div>
 </div>
 
 ## The contract
@@ -31,10 +31,10 @@ The package splits its suite by crate, one file each, so a reader can open the f
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `src/test.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, `advance_time` across a term, `reset` |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!` |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` over names, terms, addresses and the claim-after-grace invariant |
+| `src/test.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, `advance_time` across a term, `reset` |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!` |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` over names, terms, addresses and the claim-after-grace invariant |
 
 `src/test.rs` is a module of the `no_std` crate, so it reaches the contract directly with `use crate::{DomainService, DomainServiceClient}`. The three files under `tests/` are separate binaries and name the package instead:
 
@@ -198,7 +198,7 @@ The address strategies matter here for the transfer property: the owner is gener
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-domain-service
+cargo test -p merkit-soroban-example-domain-service
 ```
 
 ```text
@@ -242,7 +242,7 @@ test records_stop_resolving_when_the_term_expires ... ok
   </div>
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-generators</h3>
+    <h3 class="tk-card__title">merkit-soroban-generators</h3>
     <p class="tk-card__body"><a href="../crates/generators.html">Names, terms and ledger values</a> as strategies, plus the XDR object fuzzer.</p>
   </div>
 </div>

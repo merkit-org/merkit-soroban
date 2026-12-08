@@ -152,7 +152,7 @@ impl<'a> EventMatcher<'a> {
     /// whose fields you mean: `with_topic("transfer")` followed by a predicate
     /// `|data| data.deserialize::<u32>() == Some(1_000)`.
     ///
-    /// See the [events guide](https://stellar-crucible.github.io/soroban-testkit/crates/assert.html)
+    /// See the [events guide](https://Abolax123.github.io/merkit-soroban/crates/assert.html)
     /// for the worked examples.
     pub fn assert_data_matches(&self, predicate: impl Fn(&EventData<'_>) -> bool) {
         let events = self.matched();

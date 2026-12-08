@@ -326,8 +326,8 @@ proptest! {
 From the repository root:
 
 ```bash
-cargo test -p soroban-testkit-example-subscription
-cargo clippy -p soroban-testkit-example-subscription --all-targets -- -D warnings
+cargo test -p merkit-soroban-example-subscription
+cargo clippy -p merkit-soroban-example-subscription --all-targets -- -D warnings
 ```
 
 The example is a workspace member, so the top-level commands exercise it too:

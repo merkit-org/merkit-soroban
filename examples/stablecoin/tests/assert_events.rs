@@ -1,5 +1,5 @@
 // One crate per file: this suite drives `examples/stablecoin` through
-// `soroban-testkit-assert`, verifying multi-contract events, event payloads,
+// `merkit-soroban-assert`, verifying multi-contract events, event payloads,
 // invocation sequences via `EventLog`, single-hop authorizations via
 // `assert_auth_matches!`, and multi-hop router authorizations via
 // `assert_auth_sub_tree_matches!`.

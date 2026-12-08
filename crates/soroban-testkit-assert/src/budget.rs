@@ -2,7 +2,7 @@
 //! instructions and memory bytes, with a range or a ceiling (issue #107).
 //!
 //! The measurement is [`BudgetSnapshot::last_invocation`] from
-//! `soroban-testkit-core`, so the macro judges the most recent top-level call,
+//! `merkit-soroban-core`, so the macro judges the most recent top-level call,
 //! not a running total. Each metric takes either a range (`cpu: 10_000..=15_000`,
 //! any standard range form) or a ceiling (`max_cpu: 20_000`, inclusive). A
 //! breach reports the observed value, the expected bound, the amount it missed

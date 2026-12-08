@@ -1,18 +1,18 @@
 # Worked Example: Stablecoin
 
 A multi-contract DeFi protocol and its 38-test suite showing how every crate in
-`soroban-testkit` composes on a realistic over-collateralized stablecoin:
+`merkit-soroban` composes on a realistic over-collateralized stablecoin:
 multi-asset vaults, Stability Pool debt absorption, algorithmic redemption fees
 that decay with the ledger clock, oracle-driven liquidations, and multi-hop
 router authorizations. Everything here is real code in
-[`examples/stablecoin`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/stablecoin),
+[`examples/stablecoin`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/stablecoin),
 a `#![no_std]` workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/stablecoin</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">38 passing (+ 2 baseline runners)</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-stablecoin</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-stablecoin</span></div>
 </div>
 
 ## The contract suite
@@ -58,10 +58,10 @@ crate:
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `src/test.rs` | `soroban-testkit-fixtures` | Multi-asset vaults, MCR checks, Stability Pool liquidations, `advance_time` fee decay, `reset` |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | Multi-contract `from_contract`, `EventLog`, `assert_auth_matches!`, `assert_auth_sub_tree_matches!` |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | Mint and liquidation `budget_guard!`, committed `budget.json` baselines, Instance/Persistent/Temporary tiers |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` proving strict global MCR backing, conservation, fee bounds, and liquidations |
+| `src/test.rs` | `merkit-soroban-fixtures` | Multi-asset vaults, MCR checks, Stability Pool liquidations, `advance_time` fee decay, `reset` |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | Multi-contract `from_contract`, `EventLog`, `assert_auth_matches!`, `assert_auth_sub_tree_matches!` |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | Mint and liquidation `budget_guard!`, committed `budget.json` baselines, Instance/Persistent/Temporary tiers |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` proving strict global MCR backing, conservation, fee bounds, and liquidations |
 
 ## Fixtures — multi-actor lifecycle and clock-driven fee decay
 
@@ -151,8 +151,8 @@ To re-record or check drift against `examples/stablecoin/budget.json` on a
 pinned runner:
 
 ```bash
-cargo test --locked -p soroban-testkit-example-stablecoin -- --ignored --nocapture budget_baseline_records_current_costs
-cargo test --locked -p soroban-testkit-example-stablecoin -- --ignored --nocapture budget_baseline_rejects_drifted_costs
+cargo test --locked -p merkit-soroban-example-stablecoin -- --ignored --nocapture budget_baseline_records_current_costs
+cargo test --locked -p merkit-soroban-example-stablecoin -- --ignored --nocapture budget_baseline_rejects_drifted_costs
 ```
 
 ## Generators — proving global MCR solvency
@@ -175,7 +175,7 @@ prop_assert!(total_backing * BPS_SCALE >= total_supply * DEFAULT_MCR_BPS);
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-stablecoin
+cargo test -p merkit-soroban-example-stablecoin
 ```
 
 All 38 tests run as part of `cargo test --workspace --locked`, and the two
@@ -187,7 +187,7 @@ drift checks.
 <div class="tk-grid tk-grid--3">
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-assert</h3>
+    <h3 class="tk-card__title">merkit-soroban-assert</h3>
     <p class="tk-card__body"><a href="../crates/assert.html">Sub-tree authorization matching</a> used by the router tests.</p>
   </div>
   <div class="tk-card">

@@ -1,35 +1,35 @@
-# Soroban Testkit
+# merkit-soroban
 
 A comprehensive testing and debugging toolkit for [Soroban](https://developers.stellar.org/docs/smart-contracts) smart contracts on the Stellar network.
 
-**📖 Documentation: [stellar-crucible.github.io/soroban-testkit](https://stellar-crucible.github.io/soroban-testkit/)** · **Telegram: [t.me/+_tukd5_0gtM1MzA0](https://t.me/+_tukd5_0gtM1MzA0)**
+**📖 Documentation: [Abolax123.github.io/merkit-soroban](https://Abolax123.github.io/merkit-soroban/)** · **Telegram: [t.me/+_tukd5_0gtM1MzA0](https://t.me/+_tukd5_0gtM1MzA0)**
 
-[![Docs](https://img.shields.io/badge/docs-mdBook-1a2f6b.svg)](https://stellar-crucible.github.io/soroban-testkit/)
+[![Docs](https://img.shields.io/badge/docs-mdBook-1a2f6b.svg)](https://Abolax123.github.io/merkit-soroban/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.91%2B-orange.svg)](https://www.rust-lang.org)
 [![Soroban SDK](https://img.shields.io/badge/soroban--sdk-28-purple.svg)](https://docs.rs/soroban-sdk)
-[![CI](https://github.com/stellar-crucible/soroban-testkit/actions/workflows/ci.yml/badge.svg)](https://github.com/stellar-crucible/soroban-testkit/actions/workflows/ci.yml)
-[![Budget baseline](https://github.com/stellar-crucible/soroban-testkit/actions/workflows/budget-baseline.yml/badge.svg)](https://github.com/stellar-crucible/soroban-testkit/actions/workflows/budget-baseline.yml)
-[![Release](https://img.shields.io/github/v/release/stellar-crucible/soroban-testkit?label=release&color=brightgreen)](https://github.com/stellar-crucible/soroban-testkit/releases/latest)
-[![crates.io](https://img.shields.io/crates/v/soroban-testkit-core?label=crates.io&color=brightgreen)](https://crates.io/crates/soroban-testkit-core)
+[![CI](https://github.com/Abolax123/merkit-soroban/actions/workflows/ci.yml/badge.svg)](https://github.com/Abolax123/merkit-soroban/actions/workflows/ci.yml)
+[![Budget baseline](https://github.com/Abolax123/merkit-soroban/actions/workflows/budget-baseline.yml/badge.svg)](https://github.com/Abolax123/merkit-soroban/actions/workflows/budget-baseline.yml)
+[![Release](https://img.shields.io/github/v/release/Abolax123/merkit-soroban?label=release&color=brightgreen)](https://github.com/Abolax123/merkit-soroban/releases/latest)
+[![crates.io](https://img.shields.io/crates/v/merkit-soroban-core?label=crates.io&color=brightgreen)](https://crates.io/crates/merkit-soroban-core)
 [![Stellar Wave](https://img.shields.io/badge/Stellar%20Wave-Drips-5319E7.svg)](https://www.drips.network/wave/stellar)
 
 > Part of the **Stellar Crucible** smart contract engineering suite:
-> - **[soroban-testkit](https://github.com/stellar-crucible/soroban-testkit)** — Dynamic property testing, mock ledger harnesses, and event matchers.
-> - **[soroban-guard](https://github.com/stellar-crucible/soroban-guard)** — AST static security auditing and testkit invariant synthesizer.
-> - **[soroban-bench](https://github.com/stellar-crucible/soroban-bench)** — Macro-benchmarking, gas regression baselines, and storage rent simulations.
+> - **[merkit-soroban](https://github.com/Abolax123/merkit-soroban)** — Dynamic property testing, mock ledger harnesses, and event matchers.
+> - **[soroban-guard](https://github.com/Abolax123/soroban-guard)** — AST static security auditing and testkit invariant synthesizer.
+> - **[soroban-bench](https://github.com/Abolax123/soroban-bench)** — Macro-benchmarking, gas regression baselines, and storage rent simulations.
 
 ## Documentation
 
 | Guide | Read it |
 |-------|---------|
-| Introduction & architecture | [Docs home](https://stellar-crucible.github.io/soroban-testkit/) |
-| Installation | [Getting started](https://stellar-crucible.github.io/soroban-testkit/getting-started/installation.html) |
-| First test in 5 minutes | [Quick start](https://stellar-crucible.github.io/soroban-testkit/getting-started/quick-start.html) |
-| Troubleshooting | [Troubleshooting](https://stellar-crucible.github.io/soroban-testkit/getting-started/troubleshooting.html) |
-| Crate references | [core](https://stellar-crucible.github.io/soroban-testkit/crates/core.html) · [assert](https://stellar-crucible.github.io/soroban-testkit/crates/assert.html) · [fixtures](https://stellar-crucible.github.io/soroban-testkit/crates/fixtures.html) · [generators](https://stellar-crucible.github.io/soroban-testkit/crates/generators.html) |
-| Recipes | [Testing patterns](https://stellar-crucible.github.io/soroban-testkit/guides/testing-patterns.html) · [Worked example: counter](https://stellar-crucible.github.io/soroban-testkit/guides/counter-example.html) · [Worked example: token](https://stellar-crucible.github.io/soroban-testkit/guides/token-example.html) · [Budget-aware testing](https://stellar-crucible.github.io/soroban-testkit/guides/budget-testing.html) · [Property testing](https://stellar-crucible.github.io/soroban-testkit/guides/property-testing.html) |
-| Contribute & earn | [Contributing guide](https://stellar-crucible.github.io/soroban-testkit/contributing.html) · [Roadmap](https://stellar-crucible.github.io/soroban-testkit/roadmap.html) |
+| Introduction & architecture | [Docs home](https://Abolax123.github.io/merkit-soroban/) |
+| Installation | [Getting started](https://Abolax123.github.io/merkit-soroban/getting-started/installation.html) |
+| First test in 5 minutes | [Quick start](https://Abolax123.github.io/merkit-soroban/getting-started/quick-start.html) |
+| Troubleshooting | [Troubleshooting](https://Abolax123.github.io/merkit-soroban/getting-started/troubleshooting.html) |
+| Crate references | [core](https://Abolax123.github.io/merkit-soroban/crates/core.html) · [assert](https://Abolax123.github.io/merkit-soroban/crates/assert.html) · [fixtures](https://Abolax123.github.io/merkit-soroban/crates/fixtures.html) · [generators](https://Abolax123.github.io/merkit-soroban/crates/generators.html) |
+| Recipes | [Testing patterns](https://Abolax123.github.io/merkit-soroban/guides/testing-patterns.html) · [Worked example: counter](https://Abolax123.github.io/merkit-soroban/guides/counter-example.html) · [Worked example: token](https://Abolax123.github.io/merkit-soroban/guides/token-example.html) · [Budget-aware testing](https://Abolax123.github.io/merkit-soroban/guides/budget-testing.html) · [Property testing](https://Abolax123.github.io/merkit-soroban/guides/property-testing.html) |
+| Contribute & earn | [Contributing guide](https://Abolax123.github.io/merkit-soroban/contributing.html) · [Roadmap](https://Abolax123.github.io/merkit-soroban/roadmap.html) |
 
 ## Why Testkit?
 
@@ -47,12 +47,12 @@ Testkit fills these gaps with domain-specific tooling that complements (not repl
 
 | Crate | Description |
 |-------|-------------|
-| [`soroban-testkit-core`](crates/soroban-testkit-core) | Budget snapshots, error decoding, memory pressure profiles, storage inspection |
-| [`soroban-testkit-assert`](crates/soroban-testkit-assert) | Ergonomic assertion matchers for events and authorizations |
-| [`soroban-testkit-fixtures`](crates/soroban-testkit-fixtures) | Reusable test context builder, ledger control, archival sweeps and declarative mock contracts |
-| [`soroban-testkit-fixtures-macros`](crates/soroban-testkit-fixtures-macros) | `#[mock_contract]`, the attribute behind declarative mock contracts |
-| [`soroban-testkit-generators`](crates/soroban-testkit-generators) | Soroban-aware property testing strategies for proptest, and `Arbitrary` impls for cargo-fuzz |
-| [`soroban-testkit-mock`](crates/soroban-testkit-mock) | `#[mock_contract]`: generate mock dependency contracts from a trait |
+| [`merkit-soroban-core`](crates/merkit-soroban-core) | Budget snapshots, error decoding, memory pressure profiles, storage inspection |
+| [`merkit-soroban-assert`](crates/merkit-soroban-assert) | Ergonomic assertion matchers for events and authorizations |
+| [`merkit-soroban-fixtures`](crates/merkit-soroban-fixtures) | Reusable test context builder, ledger control, archival sweeps and declarative mock contracts |
+| [`merkit-soroban-fixtures-macros`](crates/merkit-soroban-fixtures-macros) | `#[mock_contract]`, the attribute behind declarative mock contracts |
+| [`merkit-soroban-generators`](crates/merkit-soroban-generators) | Soroban-aware property testing strategies for proptest, and `Arbitrary` impls for cargo-fuzz |
+| [`merkit-soroban-mock`](crates/merkit-soroban-mock) | `#[mock_contract]`: generate mock dependency contracts from a trait |
 
 ## Quick Start
 
@@ -60,16 +60,16 @@ Add to your contract's `Cargo.toml`, from [crates.io](https://crates.io):
 
 ```toml
 [dev-dependencies]
-soroban-testkit-fixtures = "0.5.0"
-soroban-testkit-assert = "0.5.0"
+merkit-soroban-fixtures = "0.5.0"
+merkit-soroban-assert = "0.5.0"
 ```
 
 If you would rather pin the source, the same crates resolve from the release tag — a tag always points at a commit whose CI is green:
 
 ```toml
 [dev-dependencies]
-soroban-testkit-fixtures = { git = "https://github.com/stellar-crucible/soroban-testkit", tag = "v0.5.0" }
-soroban-testkit-assert = { git = "https://github.com/stellar-crucible/soroban-testkit", tag = "v0.5.0" }
+merkit-soroban-fixtures = { git = "https://github.com/Abolax123/merkit-soroban", tag = "v0.5.0" }
+merkit-soroban-assert = { git = "https://github.com/Abolax123/merkit-soroban", tag = "v0.5.0" }
 ```
 
 ### Test Fixtures
@@ -175,13 +175,13 @@ proptest! {
 ## Project Structure
 
 ```
-soroban-testkit/
+merkit-soroban/
 ├── crates/
-│   ├── soroban-testkit-core/         # Budget, error, storage utilities
-│   ├── soroban-testkit-assert/       # Event and auth assertion matchers
-│   ├── soroban-testkit-fixtures/     # Test context builder and fixtures
-│   ├── soroban-testkit-generators/   # Property testing strategies, arbitrary impls
-│   └── soroban-testkit-mock/         # #[mock_contract] proc macro
+│   ├── merkit-soroban-core/         # Budget, error, storage utilities
+│   ├── merkit-soroban-assert/       # Event and auth assertion matchers
+│   ├── merkit-soroban-fixtures/     # Test context builder and fixtures
+│   ├── merkit-soroban-generators/   # Property testing strategies, arbitrary impls
+│   └── merkit-soroban-mock/         # #[mock_contract] proc macro
 ├── examples/
 │   ├── counter/        # Contract + integration tests using every crate
 │   │                   # + budget.json: the costs CI holds them to
@@ -222,7 +222,7 @@ allowance a spender draws down, and a `proptest` suite over generated amounts
 and both address formats. Its four test files split by crate — `src/test.rs` on
 fixtures, `tests/assert_events.rs` on assertions, `tests/budget_and_storage.rs`
 on core, `tests/property.rs` on generators — so each one reads as a page of the
-documentation that happens to run. [Worked Example: Token](https://stellar-crucible.github.io/soroban-testkit/guides/token-example.html)
+documentation that happens to run. [Worked Example: Token](https://Abolax123.github.io/merkit-soroban/guides/token-example.html)
 walks through them.
 
 [`examples/subscription`](examples/subscription) is recurring billing, and it is
@@ -231,7 +231,7 @@ subscriber fixes a fee and an interval, approves the contract as a spender, and
 the merchant can draw exactly that fee once per period. Its suite advances the
 clock with `advance_time`, measures each cycle against a budget ceiling, and
 proves with a property test that repeated or premature calls cannot withdraw
-more than the authorized fee. [Worked Example: Subscription](https://stellar-crucible.github.io/soroban-testkit/guides/subscription-example.html)
+more than the authorized fee. [Worked Example: Subscription](https://Abolax123.github.io/merkit-soroban/guides/subscription-example.html)
 walks through it.
 
 [`examples/domain_service`](examples/domain_service) is a name registry, and it is
@@ -242,22 +242,22 @@ records only resolve while the term lasts. Its suite also carries the storage
 growth benchmark — every registration rewrites one `domains` map, so the test
 measures bytes per name rather than keys per name — and the property that every
 term length becomes claimable exactly one second past expiry plus grace.
-[Worked Example: Domain Service](https://stellar-crucible.github.io/soroban-testkit/guides/domain-service-example.html)
+[Worked Example: Domain Service](https://Abolax123.github.io/merkit-soroban/guides/domain-service-example.html)
 walks through it.
 
 ## Community
 
-Release notices and discussion happen in the [Telegram channel](https://t.me/+_tukd5_0gtM1MzA0). Bug reports and feature requests go to [GitHub issues](https://github.com/stellar-crucible/soroban-testkit/issues), which is also where the funded tasks live.
+Release notices and discussion happen in the [Telegram channel](https://t.me/+_tukd5_0gtM1MzA0). Bug reports and feature requests go to [GitHub issues](https://github.com/Abolax123/merkit-soroban/issues), which is also where the funded tasks live.
 
 ## Contributing
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
-This project participates in the [Stellar Wave](https://www.drips.network/wave/stellar) program via [Drips](https://www.drips.network). Check our [issues](https://github.com/stellar-crucible/soroban-testkit/issues) for open tasks and roadmap items.
+This project participates in the [Stellar Wave](https://www.drips.network/wave/stellar) program via [Drips](https://www.drips.network). Check our [issues](https://github.com/Abolax123/merkit-soroban/issues) for open tasks and roadmap items.
 
 ## Contributors
 
-Everyone with a merged pull request appears in the [contributors graph](https://github.com/stellar-crucible/soroban-testkit/graphs/contributors), which GitHub derives from commit authorship. This README deliberately does not repeat that list — a hand-maintained one goes stale and leaves people out, and the graph cannot.
+Everyone with a merged pull request appears in the [contributors graph](https://github.com/Abolax123/merkit-soroban/graphs/contributors), which GitHub derives from commit authorship. This README deliberately does not repeat that list — a hand-maintained one goes stale and leaves people out, and the graph cannot.
 
 Attribution for the work itself lives in [CHANGELOG.md](CHANGELOG.md): every entry links the issue behind the change, and the pull request that closed it names its author.
 

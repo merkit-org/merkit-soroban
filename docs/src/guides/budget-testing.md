@@ -3,7 +3,7 @@
 Soroban contracts execute within strict CPU and memory budgets. Tests that pass locally can fail on-chain once resource consumption exceeds the transaction limits — Testkit makes those costs visible in ordinary assertions.
 
 <div class="tk-spec">
-  <div class="tk-spec__item"><span class="tk-spec__key">Crate</span><span class="tk-spec__value">soroban-testkit-core</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Crate</span><span class="tk-spec__value">merkit-soroban-core</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">API</span><span class="tk-spec__value">BudgetSnapshot · BudgetGuard · BudgetBaseline · budget_guard!</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Runs in</span><span class="tk-spec__value">cargo test / CI</span></div>
 </div>
@@ -190,11 +190,11 @@ the cost of its two hot paths, and two `#[ignore]`d tests in
 
 ```bash
 # record the costs where they will be enforced
-cargo test -p soroban-testkit-example-counter -- --ignored --nocapture \
+cargo test -p merkit-soroban-example-counter -- --ignored --nocapture \
     budget_baseline_records_current_costs
 
 # compare a run against the committed file
-TESTKIT_BUDGET_TOLERANCE=5 cargo test -p soroban-testkit-example-counter -- --ignored --nocapture \
+TESTKIT_BUDGET_TOLERANCE=5 cargo test -p merkit-soroban-example-counter -- --ignored --nocapture \
     budget_baseline_rejects_drifted_costs
 ```
 
@@ -238,7 +238,7 @@ the base branch and the one the branch records. `budget-diff` compares them,
 prints a table, and exits non-zero when a case grew past a percentage.
 
 ```bash
-cargo run -p soroban-testkit-core --bin budget-diff -- \
+cargo run -p merkit-soroban-core --bin budget-diff -- \
     budget-main.json budget-pr.json \
     --threshold 5 \
     --output-markdown budget-comment.md
@@ -295,4 +295,4 @@ that introduces a baseline.
 
 <hr class="tk-divider" />
 
-<p class="tk-muted">Related: <a href="./property-testing.html">Property testing</a> for inputs, <a href="../crates/core.html">soroban-testkit-core</a> for the full budget API.</p>
+<p class="tk-muted">Related: <a href="./property-testing.html">Property testing</a> for inputs, <a href="../crates/core.html">merkit-soroban-core</a> for the full budget API.</p>

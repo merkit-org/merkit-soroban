@@ -1,5 +1,5 @@
 //! What the pool publishes and authorizes, checked with
-//! `soroban-testkit-assert`: events across the pool and the capital token,
+//! `merkit-soroban-assert`: events across the pool and the capital token,
 //! event payloads, signers, and that a settlement only moves tokens.
 
 mod common;

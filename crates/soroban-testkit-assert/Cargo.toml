@@ -1,11 +1,11 @@
 [package]
-name = "soroban-testkit-assert"
+name = "merkit-soroban-assert"
 description = "Ergonomic assertion macros for Soroban smart contract testing"
 keywords = ["soroban", "stellar", "testing", "assertions", "smart-contracts"]
 categories = ["development-tools::testing"]
-homepage = "https://stellar-crucible.github.io/soroban-testkit/"
+homepage = "https://Abolax123.github.io/merkit-soroban/"
 readme = "README.md"
-documentation = "https://stellar-crucible.github.io/soroban-testkit/crates/assert.html"
+documentation = "https://Abolax123.github.io/merkit-soroban/crates/assert.html"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -14,7 +14,7 @@ rust-version.workspace = true
 
 [dependencies]
 soroban-sdk = { workspace = true }
-soroban-testkit-core = { path = "../soroban-testkit-core", version = "0.5.0" }
+merkit-soroban-core = { path = "../merkit-soroban-core", version = "0.5.0" }
 regex = { version = "1.11", default-features = false, features = ["std", "unicode-perl"] }
 
 [dev-dependencies]

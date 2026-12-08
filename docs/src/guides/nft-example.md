@@ -1,12 +1,12 @@
 # Worked Example: Non-Fungible Token (NFT) with Royalties and Approvals
 
-A standard-compliant Non-Fungible Token (NFT) contract on Soroban: unique token IDs, single and batch minting, operator approvals with expiration, safe transfers, metadata URIs, and secondary sale royalty splits. Everything here is real code in [`examples/nft`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/nft), a workspace member you can run.
+A standard-compliant Non-Fungible Token (NFT) contract on Soroban: unique token IDs, single and batch minting, operator approvals with expiration, safe transfers, metadata URIs, and secondary sale royalty splits. Everything here is real code in [`examples/nft`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/nft), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/nft</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">27 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-nft</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-nft</span></div>
 </div>
 
 ## The contract
@@ -44,10 +44,10 @@ The test suite divides its coverage cleanly across four dedicated files, exercis
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `tests/fixtures.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, user roles, minting, batch minting, transfers, approval expiration, burning, and secondary sales |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `assert_auth_matches!`, `assert_event_topic_count!`, and events for mint, transfer, approval, and royalties |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | Storage inspection verifying persistent entries per token ID, and storage growth benchmarking across 1, 10, and 100 minted tokens |
-| `tests/property.rs` | `soroban-testkit-generators` | Proptest suite proving token uniqueness, single-owner invariant, batch balance conservation, and bounded royalty math |
+| `tests/fixtures.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, user roles, minting, batch minting, transfers, approval expiration, burning, and secondary sales |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `assert_auth_matches!`, `assert_event_topic_count!`, and events for mint, transfer, approval, and royalties |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | Storage inspection verifying persistent entries per token ID, and storage growth benchmarking across 1, 10, and 100 minted tokens |
+| `tests/property.rs` | `merkit-soroban-generators` | Proptest suite proving token uniqueness, single-owner invariant, batch balance conservation, and bounded royalty math |
 
 ## Key test patterns
 

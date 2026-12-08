@@ -3,14 +3,14 @@
 A token vesting escrow with a cliff and linear unlock: an admin locks a grant, a
 beneficiary claims vested tokens over time, and the admin may revoke the
 unvested portion at any moment. Everything here is real code in
-[`examples/vesting_escrow`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/vesting_escrow),
+[`examples/vesting_escrow`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/vesting_escrow),
 a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/vesting_escrow</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">31 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-vesting-escrow</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-vesting-escrow</span></div>
 </div>
 
 ## The contract

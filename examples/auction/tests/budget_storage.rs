@@ -1,4 +1,4 @@
-//! Resource use measured through `soroban-testkit-core`: a settlement
+//! Resource use measured through `merkit-soroban-core`: a settlement
 //! benchmark across 5, 20 and 50 bidders, per-call budget ceilings, a
 //! committed budget baseline, a full order book checked against the network
 //! resource limits, and where every entry lives in storage.

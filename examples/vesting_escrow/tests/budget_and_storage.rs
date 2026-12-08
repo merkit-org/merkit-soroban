@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives `examples/vesting_escrow` through
-//! `soroban-testkit-core`, benchmarking resource overhead and storage tiers.
+//! `merkit-soroban-core`, benchmarking resource overhead and storage tiers.
 
 use std::path::{Path, PathBuf};
 

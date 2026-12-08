@@ -1,4 +1,4 @@
-//! soroban-testkit-fixtures: portfolio vault setup, deposits, withdrawals, and rebalance setup.
+//! merkit-soroban-fixtures: portfolio vault setup, deposits, withdrawals, and rebalance setup.
 
 mod common;
 

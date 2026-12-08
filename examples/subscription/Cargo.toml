@@ -1,5 +1,5 @@
 [package]
-name = "soroban-testkit-example-subscription"
+name = "merkit-soroban-example-subscription"
 description = "Subscription billing with recurring allowance deductions worked example"
 version.workspace = true
 edition.workspace = true
@@ -16,8 +16,8 @@ crate-type = ["lib"]
 soroban-sdk = { workspace = true }
 
 [dev-dependencies]
-soroban-testkit-assert = { path = "../../crates/soroban-testkit-assert" }
-soroban-testkit-core = { path = "../../crates/soroban-testkit-core" }
-soroban-testkit-fixtures = { path = "../../crates/soroban-testkit-fixtures" }
-soroban-testkit-generators = { path = "../../crates/soroban-testkit-generators" }
+merkit-soroban-assert = { path = "../../crates/merkit-soroban-assert" }
+merkit-soroban-core = { path = "../../crates/merkit-soroban-core" }
+merkit-soroban-fixtures = { path = "../../crates/merkit-soroban-fixtures" }
+merkit-soroban-generators = { path = "../../crates/merkit-soroban-generators" }
 proptest = { workspace = true }

@@ -1,4 +1,4 @@
-//! soroban-testkit-assert: authorization and event/error assertions for portfolio vault.
+//! merkit-soroban-assert: authorization and event/error assertions for portfolio vault.
 
 mod common;
 

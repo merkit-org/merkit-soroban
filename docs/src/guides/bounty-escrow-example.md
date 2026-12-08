@@ -4,14 +4,14 @@ A task bounty with a multi-signature release: a creator locks funds, a
 contributor submits work, named reviewers approve, and the escrow pays out only
 when enough of them have signed — or refunds the creator once the deadline has
 passed without a release. Everything here is real code in
-[`examples/bounty_escrow`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/bounty_escrow),
+[`examples/bounty_escrow`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/bounty_escrow),
 a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/bounty_escrow</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">48 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-bounty-escrow</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-bounty-escrow</span></div>
 </div>
 
 ## The contract
@@ -76,10 +76,10 @@ file for the crate they are learning and find nothing else in it.
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `src/test.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, the ledger clock, `reset`, and the contract's own validation rules |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!`, and the payout benchmark |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` over `token_amount()`, `contract_address()`, and `host_error_code_coverage()` |
+| `src/test.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, the ledger clock, `reset`, and the contract's own validation rules |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!`, and the payout benchmark |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` over `token_amount()`, `contract_address()`, and `host_error_code_coverage()` |
 
 `src/test.rs` is a module of the `no_std` crate, so it reaches the contract
 directly with `use crate::{BountyEscrowContract, BountyEscrowContractClient}`.
@@ -353,7 +353,7 @@ that handled an error by half-writing state would fail here. See
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-bounty-escrow
+cargo test -p merkit-soroban-example-bounty-escrow
 ```
 
 ```text
@@ -385,7 +385,7 @@ test every_generated_host_error_is_recoverable_around_a_rejected_action ... ok
 The payout benchmark prints its table with `--nocapture`:
 
 ```bash
-cargo test -p soroban-testkit-example-bounty-escrow payout_cost_grows_with_the_reviewer_count -- --nocapture
+cargo test -p merkit-soroban-example-bounty-escrow payout_cost_grows_with_the_reviewer_count -- --nocapture
 ```
 
 ```text
@@ -411,7 +411,7 @@ reviewers= 7 cpu_insns=… mem_bytes=…
   </div>
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-generators</h3>
+    <h3 class="tk-card__title">merkit-soroban-generators</h3>
     <p class="tk-card__body"><a href="../crates/generators.html"><code>host_error_code_coverage()</code></a> and every other strategy this package draws from.</p>
   </div>
 </div>

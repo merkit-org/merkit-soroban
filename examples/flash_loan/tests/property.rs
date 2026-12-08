@@ -1,4 +1,4 @@
-//! soroban-testkit-generators + proptest: fee precision over arbitrary borrow
+//! merkit-soroban-generators + proptest: fee precision over arbitrary borrow
 //! amounts and fee rates, and end-to-end loan invariants.
 
 mod common;

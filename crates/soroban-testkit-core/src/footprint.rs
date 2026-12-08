@@ -1022,7 +1022,7 @@ mod tests {
     fn save_and_load_use_the_same_format() {
         let artifact = footprint(seeded(None));
         let path = std::env::temp_dir().join(format!(
-            "soroban-testkit-footprint-{}.json",
+            "merkit-soroban-footprint-{}.json",
             std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
                 .unwrap()
@@ -1148,7 +1148,7 @@ mod tests {
 
     fn temp_path(name: &str) -> std::path::PathBuf {
         std::env::temp_dir().join(format!(
-            "soroban-testkit-{name}-{}.json",
+            "merkit-soroban-{name}-{}.json",
             std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
                 .unwrap()

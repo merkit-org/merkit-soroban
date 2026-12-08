@@ -1,15 +1,15 @@
-# soroban-testkit-core
+# merkit-soroban-core
 
 Budget tracking, error decoding, storage inspection, contract dependency graphs,
 WASM analysis and host execution profiling — the primitives the rest of Testkit is built on.
 
 <div class="tk-spec">
-  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">soroban-testkit-core</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">merkit-soroban-core</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Modules</span><span class="tk-spec__value">budget · error · storage · dependency · footprint · wasm · profiler · reentrancy · conservation</span></div>
 Budget tracking, error decoding, storage inspection and contract dependency graphs — the primitives the rest of Testkit is built on.
 
 <div class="tk-spec">
-  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">soroban-testkit-core</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">merkit-soroban-core</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Modules</span><span class="tk-spec__value">budget · diagnostic_event · instruction_profiler · error · storage · dependency · footprint · reentrancy · conservation</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Dependencies</span><span class="tk-spec__value">soroban-sdk · soroban-env-host · serde · serde_json</span></div>
 </div>
@@ -568,7 +568,7 @@ extracts:
   env:
     BASE_REF: ${{ github.base_ref }}
 - run: >
-    cargo run -p soroban-testkit-core --bin storage-footprint-diff --
+    cargo run -p merkit-soroban-core --bin storage-footprint-diff --
     base-footprint.json storage-footprint.json
     --threshold 10 --output footprint.md --allow-missing-base
 ```
@@ -1150,7 +1150,7 @@ std::fs::write("target/budget_report.html", html).unwrap();
 
 <hr class="tk-divider" />
 
-<p class="tk-muted">Next: <a href="./assert.html">soroban-testkit-assert</a> — turn these measurements into readable assertions.</p>
+<p class="tk-muted">Next: <a href="./assert.html">merkit-soroban-assert</a> — turn these measurements into readable assertions.</p>
 
 ## Liquidity conservation (`ConservationVerifier`)
 

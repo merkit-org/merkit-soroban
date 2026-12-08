@@ -1,4 +1,4 @@
-//! Auction lifecycle driven through `soroban-testkit-fixtures`: escrow on
+//! Auction lifecycle driven through `merkit-soroban-fixtures`: escrow on
 //! creation, Dutch price decay on a moving ledger clock (`advance_time`),
 //! bids before and after price changes, batch bid submission, clearing-price
 //! discovery, settlement and claims with different bidder counts, refunds,

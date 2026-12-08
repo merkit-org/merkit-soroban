@@ -1,4 +1,4 @@
-//! Auction behaviour asserted through `soroban-testkit-assert`: exact
+//! Auction behaviour asserted through `merkit-soroban-assert`: exact
 //! contract errors for invalid, duplicate, early, late and repeated calls;
 //! the token error an under-funded escrow surfaces; event payloads (clearing
 //! price included); bidder authorization; and balance conservation across

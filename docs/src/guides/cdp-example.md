@@ -77,10 +77,10 @@ Prices are USD per collateral unit, scaled by `PRICE_SCALE = 10_000_000` (7 deci
 ```text
 examples/cdp/tests/
 ├── common/mod.rs      # the `Cdp` fixture: deploys and wires all four contracts
-├── fixtures.rs        # soroban-testkit-fixtures — lifecycle, MCR, fees, oracle, liquidation (22 tests)
-├── assert.rs          # soroban-testkit-assert — events, auth, balance conservation (11 tests)
-├── budget_storage.rs  # soroban-testkit-core — liquidation gas benchmark, budgets, storage (8 tests)
-└── proptest.rs        # soroban-testkit-generators + proptest — MCR invariants (6 properties)
+├── fixtures.rs        # merkit-soroban-fixtures — lifecycle, MCR, fees, oracle, liquidation (22 tests)
+├── assert.rs          # merkit-soroban-assert — events, auth, balance conservation (11 tests)
+├── budget_storage.rs  # merkit-soroban-core — liquidation gas benchmark, budgets, storage (8 tests)
+└── proptest.rs        # merkit-soroban-generators + proptest — MCR invariants (6 properties)
 ```
 
 ### The `Cdp` fixture (`tests/common/mod.rs`)
@@ -128,7 +128,7 @@ The macros also accept an `EventLog`, so one assertion can cover a whole deposit
 
 ### 3. Budget & storage (`tests/budget_storage.rs`)
 
-**Liquidation gas benchmark.** A position opened at 160% is liquidated after price drops of 10%, 30%, 45%, 60%, and 90%, each under a `BudgetGuard` with CPU and memory ceilings. The test prints a table (`cargo test -p soroban-testkit-example-cdp --test budget_storage -- --nocapture`):
+**Liquidation gas benchmark.** A position opened at 160% is liquidated after price drops of 10%, 30%, 45%, 60%, and 90%, each under a `BudgetGuard` with CPU and memory ceilings. The test prints a table (`cargo test -p merkit-soroban-example-cdp --test budget_storage -- --nocapture`):
 
 ```text
 | Price drop | Underwater | Seized (XLM) | Remaining (XLM) | CPU insns | Mem bytes |
@@ -160,6 +160,6 @@ Collateral and borrow sizes come from `soroban_testkit_generators::strategies::t
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-cdp
-cargo test -p soroban-testkit-example-cdp --test budget_storage -- --nocapture  # benchmark table
+cargo test -p merkit-soroban-example-cdp
+cargo test -p merkit-soroban-example-cdp --test budget_storage -- --nocapture  # benchmark table
 ```

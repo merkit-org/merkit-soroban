@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the token example through
-//! `soroban-testkit-generators`, whose job is handing a test inputs no one wrote
+//! `merkit-soroban-generators`, whose job is handing a test inputs no one wrote
 //! by hand — amounts from the range a token really trades in, and addresses in
 //! both formats Soroban accepts.
 //!

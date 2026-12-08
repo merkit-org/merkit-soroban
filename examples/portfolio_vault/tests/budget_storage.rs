@@ -1,4 +1,4 @@
-//! soroban-testkit-core: budget and storage assertions for portfolio vault.
+//! merkit-soroban-core: budget and storage assertions for portfolio vault.
 
 mod common;
 

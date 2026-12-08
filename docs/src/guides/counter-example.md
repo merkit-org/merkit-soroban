@@ -1,12 +1,12 @@
 # Worked Example: Counter
 
-A complete contract and its test suite, line by line. Everything here is the real code in [`examples/counter`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/counter), which is a workspace member you can run.
+A complete contract and its test suite, line by line. Everything here is the real code in [`examples/counter`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/counter), which is a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/counter</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">8 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-counter</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-counter</span></div>
 </div>
 
 ## The contract
@@ -165,7 +165,7 @@ Expected an event whose data matches, checked 1 event(s) with data [{"caller": C
 
 The account key is abbreviated here; a real message prints the whole strkey, because a hash of the public key is not what a test author compares against.
 
-See [soroban-testkit-assert](../crates/assert.html) for `deserialize`, `field` and `raw`.
+See [merkit-soroban-assert](../crates/assert.html) for `deserialize`, `field` and `raw`.
 
 ### Several calls as one set
 
@@ -279,7 +279,7 @@ fn increment_requires_authorization_when_auths_are_not_mocked() {
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-counter
+cargo test -p merkit-soroban-example-counter
 ```
 
 ```text
@@ -330,12 +330,12 @@ test test::increment_requires_authorization_when_auths_are_not_mocked - should p
   </div>
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-assert</h3>
+    <h3 class="tk-card__title">merkit-soroban-assert</h3>
     <p class="tk-card__body"><a href="../crates/assert.html">Event and auth matchers</a> and their filter semantics.</p>
   </div>
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-core</h3>
+    <h3 class="tk-card__title">merkit-soroban-core</h3>
     <p class="tk-card__body"><a href="../crates/core.html">BudgetGuard and BudgetBaseline</a>, plus the <code>BudgetRead</code> trait.</p>
   </div>
 </div>

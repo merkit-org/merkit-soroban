@@ -1,7 +1,7 @@
 [package]
-name = "soroban-testkit-example-vesting-escrow"
+name = "merkit-soroban-example-vesting-escrow"
 version.workspace = true
-description = "A no_std vesting escrow contract exercising every soroban-testkit crate."
+description = "A no_std vesting escrow contract exercising every merkit-soroban crate."
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
@@ -16,10 +16,10 @@ soroban-sdk = { workspace = true }
 
 [dev-dependencies]
 soroban-sdk = { workspace = true, features = ["testutils"] }
-soroban-testkit-fixtures = { path = "../../crates/soroban-testkit-fixtures" }
-soroban-testkit-core = { path = "../../crates/soroban-testkit-core" }
-soroban-testkit-assert = { path = "../../crates/soroban-testkit-assert" }
-soroban-testkit-generators = { path = "../../crates/soroban-testkit-generators", features = ["proptest"] }
+merkit-soroban-fixtures = { path = "../../crates/merkit-soroban-fixtures" }
+merkit-soroban-core = { path = "../../crates/merkit-soroban-core" }
+merkit-soroban-assert = { path = "../../crates/merkit-soroban-assert" }
+merkit-soroban-generators = { path = "../../crates/merkit-soroban-generators", features = ["proptest"] }
 proptest = { workspace = true }
 
 [features]

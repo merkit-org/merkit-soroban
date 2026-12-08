@@ -1,11 +1,11 @@
 [package]
-name = "soroban-testkit-core"
-description = "Core utilities for the Soroban Testkit testing framework"
+name = "merkit-soroban-core"
+description = "Core utilities for the merkit-soroban testing framework"
 keywords = ["soroban", "stellar", "testing", "budget", "blockchain"]
 categories = ["development-tools::testing"]
-homepage = "https://stellar-crucible.github.io/soroban-testkit/"
+homepage = "https://Abolax123.github.io/merkit-soroban/"
 readme = "README.md"
-documentation = "https://stellar-crucible.github.io/soroban-testkit/crates/core.html"
+documentation = "https://Abolax123.github.io/merkit-soroban/crates/core.html"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

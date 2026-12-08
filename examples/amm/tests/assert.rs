@@ -1,4 +1,4 @@
-//! soroban-testkit-assert: events across four contracts, the three-level
+//! merkit-soroban-assert: events across four contracts, the three-level
 //! authorization tree a routed swap needs, and exact error assertions for
 //! slippage guards and failures that propagate up from a token.
 

@@ -1,5 +1,5 @@
-//! Cost and footprint of the protocol, measured with `soroban-testkit-core` and
-//! checked with `soroban-testkit-assert`: liquidation gas under collateral
+//! Cost and footprint of the protocol, measured with `merkit-soroban-core` and
+//! checked with `merkit-soroban-assert`: liquidation gas under collateral
 //! drops of increasing severity, budget ceilings on every user-facing call,
 //! and how positions and balances occupy and release storage.
 

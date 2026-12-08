@@ -285,7 +285,7 @@ impl CompatibilityAuditor {
                 21,
                 DeprecationSeverity::Critical,
                 "env.budget() is obsolete in modern SDKs and scheduled for removal in v29.",
-                "Use env.cost_estimate().budget() or the soroban-testkit-core BudgetGuard.",
+                "Use env.cost_estimate().budget() or the merkit-soroban-core BudgetGuard.",
             ),
             (
                 "env.current_contract_address_raw",

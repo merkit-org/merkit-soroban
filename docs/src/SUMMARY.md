@@ -8,10 +8,10 @@
 - [Troubleshooting](./getting-started/troubleshooting.md)
 
 # Crates
-- [soroban-testkit-core](./crates/core.md)
-- [soroban-testkit-assert](./crates/assert.md)
-- [soroban-testkit-fixtures](./crates/fixtures.md)
-- [soroban-testkit-generators](./crates/generators.md)
+- [merkit-soroban-core](./crates/core.md)
+- [merkit-soroban-assert](./crates/assert.md)
+- [merkit-soroban-fixtures](./crates/fixtures.md)
+- [merkit-soroban-generators](./crates/generators.md)
 
 # Guides
 - [Testing Patterns](./guides/testing-patterns.md)

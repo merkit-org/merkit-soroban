@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives `examples/vesting_escrow` through
-//! `soroban-testkit-generators` and `proptest`, verifying vesting invariants.
+//! `merkit-soroban-generators` and `proptest`, verifying vesting invariants.
 
 use proptest::prelude::*;
 use soroban_sdk::testutils::{Address as _, Ledger as _};

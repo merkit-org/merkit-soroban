@@ -1,11 +1,11 @@
 [package]
-name = "soroban-testkit-fixtures"
+name = "merkit-soroban-fixtures"
 description = "Reusable test fixture and setup framework for Soroban contracts"
 keywords = ["soroban", "stellar", "testing", "fixtures", "smart-contracts"]
 categories = ["development-tools::testing"]
-homepage = "https://stellar-crucible.github.io/soroban-testkit/"
+homepage = "https://Abolax123.github.io/merkit-soroban/"
 readme = "README.md"
-documentation = "https://stellar-crucible.github.io/soroban-testkit/crates/fixtures.html"
+documentation = "https://Abolax123.github.io/merkit-soroban/crates/fixtures.html"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -15,7 +15,7 @@ rust-version.workspace = true
 [dependencies]
 soroban-sdk = { workspace = true }
 soroban-env-host = { workspace = true }
-soroban-testkit-core = { path = "../soroban-testkit-core", version = "0.5.0" }
+merkit-soroban-core = { path = "../merkit-soroban-core", version = "0.5.0" }
 ed25519-dalek = { version = "2.2.0", default-features = false, features = ["rand_core"] }
 rand_core = { version = "0.6.4", default-features = false, features = ["getrandom"] }
-soroban-testkit-fixtures-macros = { path = "../soroban-testkit-fixtures-macros", version = "0.5.0" }
+merkit-soroban-fixtures-macros = { path = "../merkit-soroban-fixtures-macros", version = "0.5.0" }

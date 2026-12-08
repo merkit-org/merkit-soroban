@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives the bounty escrow through
-//! `soroban-testkit-generators`, whose job is handing a test the inputs nobody
+//! `merkit-soroban-generators`, whose job is handing a test the inputs nobody
 //! writes by hand — amounts, reviewer thresholds, deadlines and — for the
 //! recovery block — every host error discriminant Soroban can report.
 //!

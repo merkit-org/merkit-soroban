@@ -1,4 +1,4 @@
-# Contributing to Soroban Testkit
+# Contributing to merkit-soroban
 
 Thank you for your interest in contributing! This project participates in the [Stellar Wave](https://www.drips.network/wave/stellar) program via [Drips](https://www.drips.network), and we welcome contributors of all experience levels.
 
@@ -11,7 +11,7 @@ Thank you for your interest in contributing! This project participates in the [S
 
 ## Your first pull request
 
-Start at [`complexity:trivial`](https://github.com/stellar-crucible/soroban-testkit/issues?q=is%3Aissue+is%3Aopen+label%3A%22complexity%3Atrivial%22). Those issues are deliberately small — one accessor, one enumeration method, one documentation page — and each one lists the acceptance criteria it will be merged against, so you know before you start what "done" means. You do not need to understand the Soroban host to finish one.
+Start at [`complexity:trivial`](https://github.com/Abolax123/merkit-soroban/issues?q=is%3Aissue+is%3Aopen+label%3A%22complexity%3Atrivial%22). Those issues are deliberately small — one accessor, one enumeration method, one documentation page — and each one lists the acceptance criteria it will be merged against, so you know before you start what "done" means. You do not need to understand the Soroban host to finish one.
 
 The loop is the same at every complexity level:
 
@@ -63,17 +63,17 @@ A release is a version bump, a crates.io publish in dependency order, and a tag.
 
 ```bash
 # 1. Bump [workspace.package] version in Cargo.toml, and the `version = "…"`
-#    on the internal soroban-testkit-core path deps in the other manifests.
+#    on the internal merkit-soroban-core path deps in the other manifests.
 cargo test --workspace            # refreshes Cargo.lock for the new versions
 cargo test --workspace --locked   # then prove the committed lock still builds
 mdbook build docs
 cargo deny check all
 
 # 2. Publish. `-core` first — the dependants cannot package until it is on the index.
-cargo publish -p soroban-testkit-core
-cargo publish -p soroban-testkit-assert
-cargo publish -p soroban-testkit-fixtures
-cargo publish -p soroban-testkit-generators
+cargo publish -p merkit-soroban-core
+cargo publish -p merkit-soroban-assert
+cargo publish -p merkit-soroban-fixtures
+cargo publish -p merkit-soroban-generators
 
 # 3. Tag and release from the exact commit that shipped.
 git tag -a vX.Y.Z -m "vX.Y.Z" && git push origin vX.Y.Z

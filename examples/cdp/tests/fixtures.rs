@@ -1,4 +1,4 @@
-//! Protocol lifecycle driven through `soroban-testkit-fixtures`: collateral
+//! Protocol lifecycle driven through `merkit-soroban-fixtures`: collateral
 //! locking, synthetic minting against the MCR, repayment, stability fee
 //! accrual on a moving ledger clock, oracle staleness, and liquidation.
 

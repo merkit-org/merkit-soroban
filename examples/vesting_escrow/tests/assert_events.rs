@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives `examples/vesting_escrow` through
-//! `soroban-testkit-assert`, verifying event payloads and authorizations.
+//! `merkit-soroban-assert`, verifying event payloads and authorizations.
 
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;

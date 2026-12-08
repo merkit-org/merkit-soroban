@@ -1,5 +1,5 @@
 // One crate per file, which is the point of splitting this suite up: this file
-// is `soroban-testkit-assert`. It asserts on the events a bounty publishes and
+// is `merkit-soroban-assert`. It asserts on the events a bounty publishes and
 // on the authorizations each transition requires — nothing about budgets,
 // storage or generated inputs.
 extern crate std;

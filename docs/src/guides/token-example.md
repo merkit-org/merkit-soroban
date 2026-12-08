@@ -1,12 +1,12 @@
 # Worked Example: Token
 
-A second contract and its suite, written to show the parts [`Worked Example: Counter`](./counter-example.md) cannot: an event payload with three fields in it, two contracts registered in one environment, an allowance one holder grants another, and generated inputs. Everything here is real code in [`examples/token`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/token), a workspace member you can run.
+A second contract and its suite, written to show the parts [`Worked Example: Counter`](./counter-example.md) cannot: an event payload with three fields in it, two contracts registered in one environment, an allowance one holder grants another, and generated inputs. Everything here is real code in [`examples/token`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/token), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/token</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">37 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-token</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-token</span></div>
 </div>
 
 ## The contract
@@ -42,10 +42,10 @@ file for the crate they are learning and find nothing else in it.
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `src/test.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, the ledger clock, `reset` |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!` |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` over `token_amount()`, `account_address()`, `contract_address()` |
+| `src/test.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, the ledger clock, `reset` |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!` |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` over `token_amount()`, `account_address()`, `contract_address()` |
 
 `src/test.rs` is a module of the `no_std` crate, so it reaches the contract
 directly with `use crate::{TokenContract, TokenContractClient}`. The three files
@@ -251,7 +251,7 @@ format is the XDR shape that arrives.
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-token
+cargo test -p merkit-soroban-example-token
 ```
 
 ```text
@@ -296,7 +296,7 @@ test generated_addresses_never_collide ... ok
   </div>
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-core</h3>
+    <h3 class="tk-card__title">merkit-soroban-core</h3>
     <p class="tk-card__body"><a href="../crates/core.html">StorageSnapshot and BudgetBaseline</a>, the two APIs <code>tests/budget_and_storage.rs</code> uses.</p>
   </div>
 </div>

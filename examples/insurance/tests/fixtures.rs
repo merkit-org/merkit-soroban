@@ -1,4 +1,4 @@
-//! Pool lifecycle driven through `soroban-testkit-fixtures`: underwriting and
+//! Pool lifecycle driven through `merkit-soroban-fixtures`: underwriting and
 //! share pricing, premium accrual, claim filing against live policies, assessor
 //! voting, and settlement capped by the reserves.
 

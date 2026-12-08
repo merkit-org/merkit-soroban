@@ -1,4 +1,4 @@
-//! soroban-testkit-generators + proptest: portfolio vault invariants.
+//! merkit-soroban-generators + proptest: portfolio vault invariants.
 
 mod common;
 

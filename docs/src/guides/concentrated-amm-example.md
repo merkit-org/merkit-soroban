@@ -6,7 +6,7 @@ across active tick bands, fee compounding and testkit budget/storage checks.
 Run the example suite:
 
 ```bash
-cargo test -p soroban-testkit-example-concentrated-amm
+cargo test -p merkit-soroban-example-concentrated-amm
 ```
 
 The contract is `#![no_std]` and exposes `mint_position`, `burn_position`, and
@@ -23,7 +23,7 @@ reserves while fee-bearing output is deducted.
 
 The suite uses every workspace testkit crate:
 
-- `soroban-testkit-fixtures` builds isolated environments.
-- `soroban-testkit-generators` supplies property-test strategy patterns.
-- `soroban-testkit-core` records budget baselines.
-- `soroban-testkit-assert` validates wallet and contract behavior.
+- `merkit-soroban-fixtures` builds isolated environments.
+- `merkit-soroban-generators` supplies property-test strategy patterns.
+- `merkit-soroban-core` records budget baselines.
+- `merkit-soroban-assert` validates wallet and contract behavior.

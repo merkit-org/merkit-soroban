@@ -2,13 +2,13 @@
 
 A registry for decentralized identifiers (DIDs) and verifiable credential status. It is the first example whose subject is identity rather than money: every state change is gated on a controller's authorization, the stored value is a DID Document shaped like the W3C data model, and the question a caller asks most often is a yes/no status check rather than a balance.
 
-Everything here is real code in [`examples/did_registry`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/did_registry), a workspace member you can run.
+Everything here is real code in [`examples/did_registry`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/did_registry), a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/did_registry</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">45 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-did-registry</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-did-registry</span></div>
 </div>
 
 ## What this example demonstrates
@@ -211,7 +211,7 @@ A verifier must treat `None` as "unknown", not as "valid" — collapsing the two
 ## Running the example's tests
 
 ```bash
-cargo test -p soroban-testkit-example-did-registry
+cargo test -p merkit-soroban-example-did-registry
 ```
 
 ```text
@@ -229,10 +229,10 @@ test result: ok. 9 passed
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `src/test.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, `reset`, and the contract's validation rules |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `EventLog`, `assert_auth_matches!`, `AuthMatcher`, and one unmocked authorization refusal |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `FootprintSnapshot`, `assert_storage_tier!` |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` over account/contract controllers, documents and endpoint lists |
+| `src/test.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, `user(index)`, `add_user`, `reset`, and the contract's validation rules |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `EventLog`, `assert_auth_matches!`, `AuthMatcher`, and one unmocked authorization refusal |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `FootprintSnapshot`, `assert_storage_tier!` |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` over account/contract controllers, documents and endpoint lists |
 
 The property test that carries the security claim generates an authorized controller, an attacker, a rotation target, a modification kind (`rotate`, replace endpoints, clear endpoints) and an endpoint count. It asserts the attacker's operation is refused **and** that `resolve_did`, `controller_of` and `document_version` still return the original document; then it performs the change as the controller and asserts the version moved exactly once.
 

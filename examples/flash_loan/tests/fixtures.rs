@@ -1,4 +1,4 @@
-//! soroban-testkit-fixtures: building the market on a `TestContext`, several
+//! merkit-soroban-fixtures: building the market on a `TestContext`, several
 //! borrowers from a `TestContextBuilder`, and the happy paths of single- and
 //! multi-token loans with their fee attribution.
 

@@ -1,4 +1,4 @@
-//! Life-cycle tests built on `soroban-testkit-fixtures`: a `TestContext` with
+//! Life-cycle tests built on `merkit-soroban-fixtures`: a `TestContext` with
 //! generated members, a controllable ledger clock and network profiles.
 
 mod common;

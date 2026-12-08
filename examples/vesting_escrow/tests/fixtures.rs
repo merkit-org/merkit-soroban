@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives `examples/vesting_escrow` through
-//! `soroban-testkit-fixtures`, verifying schedule creation, vesting curves,
+//! `merkit-soroban-fixtures`, verifying schedule creation, vesting curves,
 //! claims, and revocation.
 
 use soroban_sdk::testutils::{Address as _, Ledger as _};

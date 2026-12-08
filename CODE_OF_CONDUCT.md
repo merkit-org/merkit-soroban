@@ -3,7 +3,7 @@
 ## Our Pledge
 
 We as members, contributors, and leaders pledge to make participation in the
-Soroban Testkit community a harassment-free experience for everyone, regardless
+merkit-soroban community a harassment-free experience for everyone, regardless
 of age, body size, visible or invisible disability, ethnicity, sex
 characteristics, gender identity and expression, level of experience,
 education, socio-economic status, nationality, personal appearance, race,
@@ -61,7 +61,7 @@ in public spaces.
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
 reported to the project team privately:
 
-- Open a [GitHub security advisory](https://github.com/stellar-crucible/soroban-testkit/security/advisories/new)
+- Open a [GitHub security advisory](https://github.com/Abolax123/merkit-soroban/security/advisories/new)
 - Or contact the repository maintainers listed in
   [`.github/CODEOWNERS`](.github/CODEOWNERS) through GitHub
 

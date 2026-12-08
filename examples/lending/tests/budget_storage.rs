@@ -1,4 +1,4 @@
-//! Resource use and storage footprint measured with `soroban-testkit-core`:
+//! Resource use and storage footprint measured with `merkit-soroban-core`:
 //! ceilings on the deposit, borrow and liquidate hot paths, a committed
 //! baseline with an explicit recorder, tier checks and storage diffs.
 //!

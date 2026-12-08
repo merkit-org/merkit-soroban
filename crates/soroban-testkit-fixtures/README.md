@@ -1,4 +1,4 @@
-# soroban-testkit-fixtures
+# merkit-soroban-fixtures
 
 One call to get a mocked `Env`, an admin address and pre-generated users, so a test starts at the behaviour instead of at the boilerplate.
 
@@ -30,6 +30,6 @@ ctx.reset();      // fresh env: ledger, events, auths and storage gone, same add
 ctx.reset_full(); // ... and brand-new addresses too
 ```
 
-- Documentation: <https://stellar-crucible.github.io/soroban-testkit/crates/fixtures.html>
-- Source: [crates/soroban-testkit-fixtures](https://github.com/stellar-crucible/soroban-testkit/tree/main/crates/soroban-testkit-fixtures)
+- Documentation: <https://Abolax123.github.io/merkit-soroban/crates/fixtures.html>
+- Source: [crates/merkit-soroban-fixtures](https://github.com/Abolax123/merkit-soroban/tree/main/crates/merkit-soroban-fixtures)
 - Licence: Apache-2.0

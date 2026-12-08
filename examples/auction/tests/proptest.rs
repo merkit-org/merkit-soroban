@@ -1,4 +1,4 @@
-//! Auction invariants checked with `proptest` and `soroban-testkit-generators`
+//! Auction invariants checked with `proptest` and `merkit-soroban-generators`
 //! over randomized bid books and Dutch schedules:
 //!
 //! * a winning bidder never pays more than their maximum bid;

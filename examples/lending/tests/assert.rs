@@ -1,4 +1,4 @@
-//! Protocol observability checked with `soroban-testkit-assert`: which
+//! Protocol observability checked with `merkit-soroban-assert`: which
 //! contract published which event, what the payload carried, who authorized
 //! each call, and whether collateral and debt balances stayed conserved.
 

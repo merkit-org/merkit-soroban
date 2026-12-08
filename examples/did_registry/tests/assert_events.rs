@@ -1,5 +1,5 @@
 // One crate per file, which is the point of splitting this suite up: this file
-// is `soroban-testkit-assert`. It asserts on the events the registry publishes
+// is `merkit-soroban-assert`. It asserts on the events the registry publishes
 // and on the authorizations it requires — nothing about budgets or generated
 // inputs.
 extern crate std;

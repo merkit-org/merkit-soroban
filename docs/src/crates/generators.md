@@ -1,9 +1,9 @@
-# soroban-testkit-generators
+# merkit-soroban-generators
 
 Soroban-aware property-testing strategies for `proptest`, so generated inputs respect the ranges real contracts accept.
 
 <div class="tk-spec">
-  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">soroban-testkit-generators</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">merkit-soroban-generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Features</span><span class="tk-spec__value">proptest (default) · arbitrary</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Modules</span><span class="tk-spec__value">strategies · contract_struct · xdr · arbitrary · errors · tuples · ttl · storage_tier · cost_model · financial</span></div>
 </div>
@@ -959,7 +959,7 @@ proptest! {
 
 Property-testing generalized storage adapters, multi-tier caches, or state partitioning layers requires generating random storage tier allocations (`Instance`, `Persistent`, `Temporary`) to test that functions handle all three tiers correctly.
 
-`storage_tier()` produces all standard `StorageTier` enum variants compatible with `soroban-testkit-core`. It shrinks towards `StorageTier::Temporary` so that failing test cases simplify to the most ephemeral storage tier:
+`storage_tier()` produces all standard `StorageTier` enum variants compatible with `merkit-soroban-core`. It shrinks towards `StorageTier::Temporary` so that failing test cases simplify to the most ephemeral storage tier:
 
 ```rust
 use proptest::prelude::*;
@@ -1204,7 +1204,7 @@ proptest strategies use. It compiles on its own — proptest is not required:
 
 ```toml
 [dependencies]
-soroban-testkit-generators = { version = "0.4", default-features = false, features = ["arbitrary"] }
+merkit-soroban-generators = { version = "0.4", default-features = false, features = ["arbitrary"] }
 ```
 
 | Type | Generated value |
@@ -1255,12 +1255,12 @@ fuzz_target!(|data: &[u8]| {
 ```
 
 The crate ships this as a ready-made project in
-`crates/soroban-testkit-generators/fuzz/`, kept outside the workspace because
+`crates/merkit-soroban-generators/fuzz/`, kept outside the workspace because
 libFuzzer needs nightly:
 
 ```bash
 cargo install cargo-fuzz
-cd crates/soroban-testkit-generators
+cd crates/merkit-soroban-generators
 cargo +nightly fuzz run arbitrary_values
 ```
 
@@ -1297,6 +1297,6 @@ fn transfer_args() -> impl Strategy<Value = (i128, i128)> {
   <div class="tk-card tk-card--accent">
     <span class="tk-card__kicker">Open work</span>
     <h3 class="tk-card__title">An <code>arbitrary</code> backend</h3>
-    <p class="tk-card__body"><a href="https://github.com/stellar-crucible/soroban-testkit/issues/16">#16</a> adds <code>Arbitrary</code> implementations behind an <code>arbitrary</code> flag, for the fuzzers that drive inputs through that crate instead of proptest — <span class="tk-badge tk-badge--brand">Medium 150 pts</span>. Until it lands there is no such flag.</p>
+    <p class="tk-card__body"><a href="https://github.com/Abolax123/merkit-soroban/issues/16">#16</a> adds <code>Arbitrary</code> implementations behind an <code>arbitrary</code> flag, for the fuzzers that drive inputs through that crate instead of proptest — <span class="tk-badge tk-badge--brand">Medium 150 pts</span>. Until it lands there is no such flag.</p>
   </div>
 </div>

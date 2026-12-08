@@ -11,7 +11,7 @@
 //! feature:
 //!
 //! ```toml
-//! soroban-testkit-generators = { version = "0.4", default-features = false, features = ["arbitrary"] }
+//! merkit-soroban-generators = { version = "0.4", default-features = false, features = ["arbitrary"] }
 //! ```
 //!
 //! Every implementation draws its values with

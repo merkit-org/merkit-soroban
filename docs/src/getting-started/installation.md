@@ -1,6 +1,6 @@
 # Installation
 
-Add only the crates your test suite needs. All four are published on [crates.io](https://crates.io) as `soroban-testkit-core`, `soroban-testkit-assert`, `soroban-testkit-fixtures` and `soroban-testkit-generators`. If you would rather pin the source, every release is also tagged — a tag points at a commit whose CI (tests, clippy and the `cargo deny` supply-chain gate) is green.
+Add only the crates your test suite needs. All four are published on [crates.io](https://crates.io) as `merkit-soroban-core`, `merkit-soroban-assert`, `merkit-soroban-fixtures` and `merkit-soroban-generators`. If you would rather pin the source, every release is also tagged — a tag points at a commit whose CI (tests, clippy and the `cargo deny` supply-chain gate) is green.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Rust</span><span class="tk-spec__value">1.91 or newer</span></div>
@@ -13,20 +13,20 @@ Add only the crates your test suite needs. All four are published on [crates.io]
 
 ```toml
 [dev-dependencies]
-soroban-testkit-core = "0.4.1"
-soroban-testkit-assert = "0.4.1"
-soroban-testkit-fixtures = "0.4.1"
-soroban-testkit-generators = { version = "0.4.1", features = ["proptest"] }
+merkit-soroban-core = "0.4.1"
+merkit-soroban-assert = "0.4.1"
+merkit-soroban-fixtures = "0.4.1"
+merkit-soroban-generators = { version = "0.4.1", features = ["proptest"] }
 ```
 
 The same set pinned to the release tag:
 
 ```toml
 [dev-dependencies]
-soroban-testkit-core = { git = "https://github.com/stellar-crucible/soroban-testkit", tag = "v0.4.1" }
-soroban-testkit-assert = { git = "https://github.com/stellar-crucible/soroban-testkit", tag = "v0.4.1" }
-soroban-testkit-fixtures = { git = "https://github.com/stellar-crucible/soroban-testkit", tag = "v0.4.1" }
-soroban-testkit-generators = { git = "https://github.com/stellar-crucible/soroban-testkit", tag = "v0.4.1", features = ["proptest"] }
+merkit-soroban-core = { git = "https://github.com/Abolax123/merkit-soroban", tag = "v0.4.1" }
+merkit-soroban-assert = { git = "https://github.com/Abolax123/merkit-soroban", tag = "v0.4.1" }
+merkit-soroban-fixtures = { git = "https://github.com/Abolax123/merkit-soroban", tag = "v0.4.1" }
+merkit-soroban-generators = { git = "https://github.com/Abolax123/merkit-soroban", tag = "v0.4.1", features = ["proptest"] }
 ```
 
 ## Install steps
@@ -52,16 +52,16 @@ soroban-testkit-generators = { git = "https://github.com/stellar-crucible/soroba
 
 ## Feature flags
 
-### soroban-testkit-generators
+### merkit-soroban-generators
 
 | Feature | Description |
 |---------|-------------|
 | `proptest` (default) | Enable proptest strategies — the `strategies` and `xdr` modules are gated on it |
 | `arbitrary` | `Arbitrary` implementations for cargo-fuzz and afl harnesses — see [Fuzzing with `arbitrary`](../crates/generators.md#fuzzing-with-arbitrary-cargo-fuzz-afl). Builds without `proptest` |
 
-For a fuzz-only crate, turn proptest off: `soroban-testkit-generators = { version = "0.4.1", default-features = false, features = ["arbitrary"] }`.
+For a fuzz-only crate, turn proptest off: `merkit-soroban-generators = { version = "0.4.1", default-features = false, features = ["arbitrary"] }`.
 
-`#[mock_contract]` lives in its own crate, `soroban-testkit-mock`; add it as a dev-dependency to generate mock dependency contracts — see [Mocking Dependency Contracts](../guides/mocking.md).
+`#[mock_contract]` lives in its own crate, `merkit-soroban-mock`; add it as a dev-dependency to generate mock dependency contracts — see [Mocking Dependency Contracts](../guides/mocking.md).
 
 <div class="tk-callout">
   <span class="tk-callout__title">Versioning</span>

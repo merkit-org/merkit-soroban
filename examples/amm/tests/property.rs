@@ -1,4 +1,4 @@
-//! soroban-testkit-generators + proptest: the constant-product invariant
+//! merkit-soroban-generators + proptest: the constant-product invariant
 //! under arbitrary trade sizes, against both the pure math and a live pool.
 
 mod common;

@@ -1,4 +1,4 @@
-# soroban-testkit-assert
+# merkit-soroban-assert
 
 Fluent matchers over the events and authorisations of a Soroban contract call, so assertions read like the behaviour you expect.
 
@@ -68,6 +68,6 @@ assert_budget_diff_within!(
 );
 ```
 
-- Documentation: <https://stellar-crucible.github.io/soroban-testkit/crates/assert.html>
-- Source: [crates/soroban-testkit-assert](https://github.com/stellar-crucible/soroban-testkit/tree/main/crates/soroban-testkit-assert)
+- Documentation: <https://Abolax123.github.io/merkit-soroban/crates/assert.html>
+- Source: [crates/merkit-soroban-assert](https://github.com/Abolax123/merkit-soroban/tree/main/crates/merkit-soroban-assert)
 - Licence: Apache-2.0

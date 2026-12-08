@@ -1,5 +1,5 @@
 //! One crate per file: this suite drives `examples/stablecoin` through
-//! `soroban-testkit-generators` and `proptest`, verifying protocol-wide
+//! `merkit-soroban-generators` and `proptest`, verifying protocol-wide
 //! solvency invariants — including that total stablecoin supply is strictly
 //! backed by collateral above MCR across multi-asset vaults, repays,
 //! redemptions, and liquidations.

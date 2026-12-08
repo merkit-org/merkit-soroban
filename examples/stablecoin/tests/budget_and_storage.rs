@@ -1,10 +1,10 @@
 //! One crate per file: this suite drives `examples/stablecoin` through
-//! `soroban-testkit-core`, benchmarking mint and liquidation resource overhead
+//! `merkit-soroban-core`, benchmarking mint and liquidation resource overhead
 //! against committed budget baselines and verifying that instance, persistent,
 //! and temporary storage keys land in their intended tiers.
 //!
 //! The harness builds bare `Env` instances rather than `TestContext` so this
-//! file depends only on `soroban-testkit-core`.
+//! file depends only on `merkit-soroban-core`.
 
 use std::path::{Path, PathBuf};
 

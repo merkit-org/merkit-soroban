@@ -1,4 +1,4 @@
-//! soroban-testkit-assert: exact errors and full rollback when a receiver
+//! merkit-soroban-assert: exact errors and full rollback when a receiver
 //! does not repay, the events a loan emits across three contracts, and the
 //! authorization a loan needs (one borrower signature covers the whole tree).
 

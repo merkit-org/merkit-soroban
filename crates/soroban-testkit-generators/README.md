@@ -1,4 +1,4 @@
-# soroban-testkit-generators
+# merkit-soroban-generators
 
 proptest strategies that produce Soroban values inside the ranges the chain actually accepts: token amounts, ledger sequences, timestamps, storage tiers, and account or contract addresses.
 
@@ -19,6 +19,6 @@ proptest! {
 }
 ```
 
-- Documentation: <https://stellar-crucible.github.io/soroban-testkit/crates/generators.html>
-- Source: [crates/soroban-testkit-generators](https://github.com/stellar-crucible/soroban-testkit/tree/main/crates/soroban-testkit-generators)
+- Documentation: <https://Abolax123.github.io/merkit-soroban/crates/generators.html>
+- Source: [crates/merkit-soroban-generators](https://github.com/Abolax123/merkit-soroban/tree/main/crates/merkit-soroban-generators)
 - Licence: Apache-2.0

@@ -1,4 +1,4 @@
-//! soroban-testkit-fixtures: multi-contract setup with `TestContextBuilder`,
+//! merkit-soroban-fixtures: multi-contract setup with `TestContextBuilder`,
 //! named users, ledger movement, and the TTL helpers on LP balances.
 
 mod common;

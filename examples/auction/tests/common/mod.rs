@@ -1,7 +1,7 @@
 #![allow(dead_code)]
 
 //! Shared setup for the auction suites: a `TestContext` from
-//! `soroban-testkit-fixtures`, the auction contract, an asset token being
+//! `merkit-soroban-fixtures`, the auction contract, an asset token being
 //! sold, a payment token bids are escrowed in, and funded bidders.
 
 use soroban_sdk::testutils::Address as _;

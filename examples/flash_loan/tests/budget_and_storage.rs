@@ -1,4 +1,4 @@
-//! soroban-testkit-core: CPU and memory of flash loans checked against the
+//! merkit-soroban-core: CPU and memory of flash loans checked against the
 //! committed `budget.json`, hard ceilings, and what a loan does (and does not
 //! do) to storage.
 

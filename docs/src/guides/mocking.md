@@ -2,12 +2,12 @@
 
 A contract that calls another contract — a token, an oracle, a registry —
 normally needs a second, hand-written contract in its tests that implements
-the dependency's whole interface. `soroban-testkit-mock` generates that stub
+the dependency's whole interface. `merkit-soroban-mock` generates that stub
 from a trait instead.
 
 ```toml
 [dev-dependencies]
-soroban-testkit-mock = "0.4"
+merkit-soroban-mock = "0.4"
 ```
 
 ## Quick start

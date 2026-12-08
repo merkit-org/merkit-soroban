@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - "examples/counter/**"
-      - "crates/soroban-testkit-core/src/budget.rs"
+      - "crates/merkit-soroban-core/src/budget.rs"
       - ".github/workflows/budget-baseline.yml"
   push:
     branches:
@@ -47,7 +47,7 @@ jobs:
       # This job compiles the change under review, so it has to inspect it
       # first — and `needs:` cannot reach the guard job in ci.yml across a
       # workflow boundary. A pull request that only has to touch
-      # `examples/counter/**` or `crates/soroban-testkit-core/src/budget.rs`
+      # `examples/counter/**` or `crates/merkit-soroban-core/src/budget.rs`
       # would otherwise get its own `build.rs` executed here while the required
       # gate was still red. Same inspector, same base-branch copy, same
       # override label.
@@ -89,7 +89,7 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && github.event.inputs.record == 'true'
         run: |
           set -o pipefail
-          cargo test --locked -p soroban-testkit-example-counter \
+          cargo test --locked -p merkit-soroban-example-counter \
             -- --ignored --nocapture budget_baseline_records_current_costs 2>&1 | tee budget.log
           {
             echo '### Recorded on this runner'
@@ -116,7 +116,7 @@ jobs:
         run: |
           set -o pipefail
           status=0
-          cargo test --locked -p soroban-testkit-example-counter \
+          cargo test --locked -p merkit-soroban-example-counter \
             -- --ignored --nocapture budget_baseline_rejects_drifted_costs 2>&1 | tee budget.log || status=$?
           {
             echo '### Budget baseline'
@@ -143,7 +143,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           TOLERANCE: ${{ github.event.inputs.tolerance || '10' }}
         run: |
-          marker='<!-- soroban-testkit-budget-baseline -->'
+          marker='<!-- merkit-soroban-budget-baseline -->'
           status='accepted'
           if [ ! -s budget.log ]; then
             # Covers every reason the measurement step never ran: the inspector
@@ -172,7 +172,7 @@ jobs:
           deterministic, so these readings are a property of the contract and the pinned
           SDK rather than of this machine — an SDK or env-host bump is when the baseline
           gets re-recorded, from the workflow's Record run. See the
-          [budget testing guide](https://stellar-crucible.github.io/soroban-testkit/guides/budget-testing.html)."
+          [budget testing guide](https://Abolax123.github.io/merkit-soroban/guides/budget-testing.html)."
           fi
           existing=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" \
             --jq ".[] | select(.body | contains(\"$marker\")) | .id" | head -1)

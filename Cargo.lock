@@ -947,10 +947,10 @@ version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
@@ -970,10 +970,10 @@ version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
@@ -1262,10 +1262,10 @@ version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
@@ -1987,17 +1987,17 @@ dependencies = [
 ]
 
 [[package]]
-name = "soroban-testkit-assert"
+name = "merkit-soroban-assert"
 version = "0.5.0"
 dependencies = [
  "regex",
  "soroban-env-host",
  "soroban-sdk",
- "soroban-testkit-core",
+ "merkit-soroban-core",
 ]
 
 [[package]]
-name = "soroban-testkit-core"
+name = "merkit-soroban-core"
 version = "0.5.0"
 dependencies = [
  "serde",
@@ -2007,281 +2007,281 @@ dependencies = [
 ]
 
 [[package]]
-name = "soroban-testkit-example-amm"
+name = "merkit-soroban-example-amm"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-auction"
+name = "merkit-soroban-example-auction"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-bounty-escrow"
+name = "merkit-soroban-example-bounty-escrow"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-cdp"
+name = "merkit-soroban-example-cdp"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-concentrated-amm"
+name = "merkit-soroban-example-concentrated-amm"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-counter"
+name = "merkit-soroban-example-counter"
 version = "0.5.0"
 dependencies = [
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
 ]
 
 [[package]]
-name = "soroban-testkit-example-crowdfunding"
-version = "0.5.0"
-dependencies = [
- "proptest",
- "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
-]
-
-[[package]]
-name = "soroban-testkit-example-domain-service"
+name = "merkit-soroban-example-crowdfunding"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-dynamic-amm"
+name = "merkit-soroban-example-domain-service"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-escrow"
+name = "merkit-soroban-example-dynamic-amm"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-flash-loan"
+name = "merkit-soroban-example-escrow"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-flash-mint"
+name = "merkit-soroban-example-flash-loan"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-lending"
+name = "merkit-soroban-example-flash-mint"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-liquid-staking"
+name = "merkit-soroban-example-lending"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-nft"
+name = "merkit-soroban-example-liquid-staking"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-orderbook"
+name = "merkit-soroban-example-nft"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-portfolio-vault"
+name = "merkit-soroban-example-orderbook"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-staking"
+name = "merkit-soroban-example-portfolio-vault"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-subscription"
+name = "merkit-soroban-example-staking"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-token"
+name = "merkit-soroban-example-subscription"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-vamm"
+name = "merkit-soroban-example-token"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-example-vesting-escrow"
+name = "merkit-soroban-example-vamm"
 version = "0.5.0"
 dependencies = [
  "proptest",
  "soroban-sdk",
- "soroban-testkit-assert",
- "soroban-testkit-core",
- "soroban-testkit-fixtures",
- "soroban-testkit-generators",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-fixtures"
+name = "merkit-soroban-example-vesting-escrow"
+version = "0.5.0"
+dependencies = [
+ "proptest",
+ "soroban-sdk",
+ "merkit-soroban-assert",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures",
+ "merkit-soroban-generators",
+]
+
+[[package]]
+name = "merkit-soroban-fixtures"
 version = "0.5.0"
 dependencies = [
  "ed25519-dalek",
  "rand_core 0.6.4",
  "soroban-env-host",
  "soroban-sdk",
- "soroban-testkit-core",
- "soroban-testkit-fixtures-macros",
+ "merkit-soroban-core",
+ "merkit-soroban-fixtures-macros",
 ]
 
 [[package]]
-name = "soroban-testkit-fixtures-macros"
+name = "merkit-soroban-fixtures-macros"
 version = "0.5.0"
 dependencies = [
  "proc-macro2",
@@ -2290,7 +2290,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "soroban-testkit-generators"
+name = "merkit-soroban-generators"
 version = "0.5.0"
 dependencies = [
  "arbitrary",
@@ -2300,12 +2300,12 @@ dependencies = [
  "sha2 0.11.3",
  "soroban-env-host",
  "soroban-sdk",
- "soroban-testkit-core",
- "soroban-testkit-generators",
+ "merkit-soroban-core",
+ "merkit-soroban-generators",
 ]
 
 [[package]]
-name = "soroban-testkit-mock"
+name = "merkit-soroban-mock"
 version = "0.5.0"
 dependencies = [
  "proc-macro2",

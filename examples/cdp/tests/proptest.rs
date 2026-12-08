@@ -1,5 +1,5 @@
 //! Protocol invariants under randomized inputs, generated with
-//! `soroban-testkit-generators` and `proptest`. The central property: synthetic
+//! `merkit-soroban-generators` and `proptest`. The central property: synthetic
 //! assets can never be minted against a position that would end up below the
 //! minimum collateralization ratio.
 

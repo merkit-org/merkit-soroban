@@ -1105,7 +1105,7 @@ mod tests {
             .duration_since(std::time::UNIX_EPOCH)
             .map(|elapsed| elapsed.as_nanos())
             .unwrap_or(0);
-        let path = std::env::temp_dir().join(format!("soroban-testkit-baseline-{id}-{nonce}.json"));
+        let path = std::env::temp_dir().join(format!("merkit-soroban-baseline-{id}-{nonce}.json"));
         let mut baseline = BudgetBaseline::new();
         baseline.record("transfer", cost(7, 11));
 

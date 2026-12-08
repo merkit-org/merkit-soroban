@@ -3,14 +3,14 @@
 A binary outcome market with oracle resolution: traders put collateral behind
 YES or NO, the oracle reports a price after the market closes, and the side the
 price favours redeems the whole pool. Everything here is real code in
-[`examples/prediction_market`](https://github.com/stellar-crucible/soroban-testkit/tree/main/examples/prediction_market),
+[`examples/prediction_market`](https://github.com/Abolax123/merkit-soroban/tree/main/examples/prediction_market),
 a workspace member you can run.
 
 <div class="tk-spec">
   <div class="tk-spec__item"><span class="tk-spec__key">Source</span><span class="tk-spec__value">examples/prediction_market</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Crates</span><span class="tk-spec__value">fixtures · assert · core · generators</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Tests</span><span class="tk-spec__value">51 passing</span></div>
-  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p soroban-testkit-example-prediction-market</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Run</span><span class="tk-spec__value">cargo test -p merkit-soroban-example-prediction-market</span></div>
 </div>
 
 ## The contract
@@ -77,10 +77,10 @@ file for the crate they are learning and find nothing else in it.
 
 | File | Crate | What it covers |
 | --- | --- | --- |
-| `tests/fixtures.rs` | `soroban-testkit-fixtures` | `TestContextBuilder`, funded traders, the full lifecycle, dispute delay and the rounding remainder |
-| `tests/assert_events.rs` | `soroban-testkit-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
-| `tests/budget_and_storage.rs` | `soroban-testkit-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!` |
-| `tests/property.rs` | `soroban-testkit-generators` | `proptest!` over `token_amount()` and `contract_address()`, including the zero-collateral-loss invariant |
+| `tests/fixtures.rs` | `merkit-soroban-fixtures` | `TestContextBuilder`, funded traders, the full lifecycle, dispute delay and the rounding remainder |
+| `tests/assert_events.rs` | `merkit-soroban-assert` | `EventMatcher`, `EventData`, `EventLog`, `assert_auth_matches!`, `AuthMatcher` |
+| `tests/budget_and_storage.rs` | `merkit-soroban-core` | `budget_guard!`, `BudgetSnapshot`, `BudgetBaseline`, `StorageSnapshot`, `assert_storage_tier!` |
+| `tests/property.rs` | `merkit-soroban-generators` | `proptest!` over `token_amount()` and `contract_address()`, including the zero-collateral-loss invariant |
 
 The three files under `tests/` are separate binaries and name the package
 instead of the crate:
@@ -246,7 +246,7 @@ rather than restated with one hard-coded outsider.
 ## Running it
 
 ```bash
-cargo test -p soroban-testkit-example-prediction-market
+cargo test -p merkit-soroban-example-prediction-market
 ```
 
 ```text
@@ -274,12 +274,12 @@ test the_boundary_price_decides_the_outcome ... ok
 <div class="tk-grid tk-grid--3">
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-fixtures</h3>
+    <h3 class="tk-card__title">merkit-soroban-fixtures</h3>
     <p class="tk-card__body"><a href="../crates/fixtures.html">TestContext, the builder and the ledger clock</a> the fixture file is built on.</p>
   </div>
   <div class="tk-card">
     <span class="tk-card__kicker">Crate</span>
-    <h3 class="tk-card__title">soroban-testkit-assert</h3>
+    <h3 class="tk-card__title">merkit-soroban-assert</h3>
     <p class="tk-card__body"><a href="../crates/assert.html">Event and authorization matchers</a> for the four events and three signatures this market publishes.</p>
   </div>
   <div class="tk-card">

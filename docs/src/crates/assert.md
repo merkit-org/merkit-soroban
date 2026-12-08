@@ -1,9 +1,9 @@
-# soroban-testkit-assert
+# merkit-soroban-assert
 
 Fluent matchers for contract events, authorizations and storage, so assertions read like the behaviour you expect.
 
 <div class="tk-spec">
-  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">soroban-testkit-assert</span></div>
+  <div class="tk-spec__item"><span class="tk-spec__key">Package</span><span class="tk-spec__value">merkit-soroban-assert</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Modules</span><span class="tk-spec__value">events · invocation · auth · balance · storage · budget_diff · budget · panic_msg · snapshot</span></div>
   <div class="tk-spec__item"><span class="tk-spec__key">Style</span><span class="tk-spec__value">chainable builder</span></div>
 </div>
@@ -459,7 +459,7 @@ assert_contract_error! failed: the call failed with a different error
 
 The expected value can be the contract's error enum or a raw
 `soroban_sdk::Error::from_contract_error(code)`; codes and categories come
-from `DecodedError` in `soroban-testkit-core`.
+from `DecodedError` in `merkit-soroban-core`.
 
 ### Host errors
 

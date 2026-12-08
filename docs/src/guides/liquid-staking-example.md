@@ -21,4 +21,4 @@ The integration tests are split into fixtures, behavior assertions,
 budget/storage checks, and property tests. The exchange-rate gas check uses a
 committed CPU ceiling to catch accidental growth in this simple calculation.
 
-Run the example with `cargo test -p soroban-testkit-example-liquid-staking`.
+Run the example with `cargo test -p merkit-soroban-example-liquid-staking`.
