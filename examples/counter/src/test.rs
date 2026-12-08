@@ -4,11 +4,11 @@ extern crate std;
 use std::{println, string::ToString, vec::Vec};
 
 use soroban_sdk::Address;
-use soroban_testkit_assert::assert_auth_matches;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_assert::assert_auth_matches;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 use crate::{CounterContract, CounterContractClient};
 
@@ -185,7 +185,7 @@ fn increment_stays_inside_its_cpu_ceiling() {
     // A ceiling is transaction headroom, not the measured cost: a native test
     // contract is metered without the VM's own costs, so the call reads tens of
     // thousands of instructions here and a network would bill more.
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &ctx.env,
         "increment",
         { cpu_max: 20_000_000, mem_max: 20_000_000 },
@@ -200,7 +200,7 @@ fn a_call_past_its_ceiling_fails_the_test_with_a_parseable_line() {
     let (_id, client) = client_for(&ctx);
     let caller = ctx.users[0].clone();
 
-    soroban_testkit_core::budget_guard!(&ctx.env, "increment", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&ctx.env, "increment", { cpu_max: 1 }, || {
         client.increment(&caller, &1)
     });
 }

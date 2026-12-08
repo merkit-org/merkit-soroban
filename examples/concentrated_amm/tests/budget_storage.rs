@@ -1,12 +1,12 @@
 extern crate std;
 
 use soroban_sdk::{testutils::Address as _, Address};
-use soroban_testkit_core::budget::BudgetSnapshot;
+use merkit_soroban_core::budget::BudgetSnapshot;
 use soroban_testkit_example_concentrated_amm::{ConcentratedAmm, ConcentratedAmmClient};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
 
 fn pool() -> (
-    soroban_testkit_fixtures::TestContext,
+    merkit_soroban_fixtures::TestContext,
     ConcentratedAmmClient<'static>,
 ) {
     let ctx = TestContextBuilder::new().with_users(2).build();

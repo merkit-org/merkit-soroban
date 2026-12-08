@@ -16,7 +16,7 @@
 //!
 //! ```ignore
 //! use soroban_sdk::{Address, Env};
-//! use soroban_testkit_mock::mock_contract;
+//! use merkit_soroban_mock::mock_contract;
 //!
 //! #[mock_contract]
 //! pub trait TokenInterface {
@@ -178,7 +178,7 @@ fn expand(input: &ItemTrait) -> syn::Result<TokenStream2> {
     let contract = format_ident!("Mock{}Contract", trait_name);
     let call_enum = format_ident!("Mock{}Call", trait_name);
     let state = format_ident!("Mock{}State", trait_name);
-    let module = format_ident!("__soroban_testkit_mock_{}", trait_name);
+    let module = format_ident!("__merkit_soroban_mock_{}", trait_name);
 
     let methods = input
         .items

@@ -11,8 +11,8 @@ use soroban_sdk::{testutils::Ledger as _, token::StellarAssetClient, Address, Ve
 use soroban_testkit_example_prediction_market::{
     MarketStatus, Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 const CLOSE_TIME: u64 = 1_000;
 const DISPUTE_DELAY: u64 = 300;

@@ -9,7 +9,7 @@ use soroban_testkit_example_dynamic_amm::{
     DynamicAmmContractClient, DEFAULT_BASE_FEE_BPS, DEFAULT_MAX_FEE_BPS, DEFAULT_MIN_FEE_BPS,
     DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
 };
-use soroban_testkit_generators::strategies::token_amount;
+use merkit_soroban_generators::strategies::token_amount;
 
 const ONE: i128 = 10_000_000;
 

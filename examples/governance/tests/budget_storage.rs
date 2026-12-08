@@ -5,9 +5,9 @@ mod common;
 
 use common::{Fixture, TIMELOCK};
 use governance::Action;
-use soroban_testkit_core::budget::BudgetSnapshot;
-use soroban_testkit_core::storage::{assert_storage_tier, StorageSnapshot, StorageTier};
-use soroban_testkit_fixtures::profiles::{TESTNET_CPU_INSTRUCTIONS, TESTNET_MEM_BYTES};
+use merkit_soroban_core::budget::BudgetSnapshot;
+use merkit_soroban_core::storage::{assert_storage_tier, StorageSnapshot, StorageTier};
+use merkit_soroban_fixtures::profiles::{TESTNET_CPU_INSTRUCTIONS, TESTNET_MEM_BYTES};
 
 fn snapshot(fixture: &Fixture) -> StorageSnapshot {
     StorageSnapshot::capture(&fixture.ctx.env, &fixture.contract_id)

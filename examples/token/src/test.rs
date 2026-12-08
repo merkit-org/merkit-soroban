@@ -4,8 +4,8 @@ extern crate std;
 // how the builder shapes it, and what the ledger helpers do to it. The other
 // three files in this package each take one of the remaining crates.
 use soroban_sdk::Address;
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 use crate::{TokenContract, TokenContractClient};
 

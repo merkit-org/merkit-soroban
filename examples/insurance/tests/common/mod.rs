@@ -5,8 +5,8 @@ use soroban_sdk::{Address, Vec};
 use soroban_testkit_example_insurance::{
     premium_for, Claim, InsuranceConfig, InsurancePool, InsurancePoolClient, Policy,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 /// One whole unit of the 7-decimal capital token.
 pub const ONE: i128 = 10_000_000;

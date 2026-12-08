@@ -8,7 +8,7 @@
 //! breach reports the observed value, the expected bound, the amount it missed
 //! by, and that amount as a percentage of the bound it crossed.
 
-use soroban_testkit_core::budget::BudgetSnapshot;
+use merkit_soroban_core::budget::BudgetSnapshot;
 use std::fmt;
 use std::ops::{Bound, RangeBounds};
 

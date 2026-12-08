@@ -378,8 +378,8 @@ macro_rules! __event_seq_item {
 /// # Example
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_event_sequence;
-/// use soroban_testkit_assert::sequence::Relaxed;
+/// use merkit_soroban_assert::assert_event_sequence;
+/// use merkit_soroban_assert::sequence::Relaxed;
 ///
 /// assert_event_sequence!(event_log, [
 ///     { topic: "Deposit", contract: vault_id },

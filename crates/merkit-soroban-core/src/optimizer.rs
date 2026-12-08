@@ -11,8 +11,8 @@
 //! and reports the migrations that would lower its rent:
 //!
 //! ```text
-//! use soroban_testkit_core::optimizer::StorageOptimizationRecommender;
-//! use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+//! use merkit_soroban_core::optimizer::StorageOptimizationRecommender;
+//! use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 //!
 //! let mut recommender = StorageOptimizationRecommender::new();
 //! let before = StorageSnapshot::capture(&env, &contract);

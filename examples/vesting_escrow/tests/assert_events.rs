@@ -4,10 +4,10 @@
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
-use soroban_testkit_assert::assert_auth_matches;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_assert::assert_auth_matches;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
 
 struct Deployed<'a> {
     contract_id: Address,
@@ -17,7 +17,7 @@ struct Deployed<'a> {
     beneficiary: Address,
 }
 
-fn deploy(ctx: &soroban_testkit_fixtures::TestContext) -> Deployed<'_> {
+fn deploy(ctx: &merkit_soroban_fixtures::TestContext) -> Deployed<'_> {
     let contract_id = ctx.env.register(VestingEscrow, ());
     let client = VestingEscrowClient::new(&ctx.env, &contract_id);
 

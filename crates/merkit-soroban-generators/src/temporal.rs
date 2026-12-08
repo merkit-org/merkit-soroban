@@ -129,7 +129,7 @@ impl LedgerWindow {
 /// use proptest::strategy::{Strategy as _, ValueTree};
 /// use proptest::test_runner::TestRunner;
 /// use soroban_sdk::Env;
-/// use soroban_testkit_generators::temporal::soroban_duration;
+/// use merkit_soroban_generators::temporal::soroban_duration;
 ///
 /// let env = Env::default();
 /// let mut runner = TestRunner::deterministic();
@@ -167,7 +167,7 @@ pub fn soroban_duration(
 /// use proptest::strategy::{Strategy as _, ValueTree};
 /// use proptest::test_runner::TestRunner;
 /// use soroban_sdk::Env;
-/// use soroban_testkit_generators::temporal::soroban_timepoint;
+/// use merkit_soroban_generators::temporal::soroban_timepoint;
 ///
 /// let env = Env::default();
 /// let mut runner = TestRunner::deterministic();
@@ -216,7 +216,7 @@ pub fn ledger_sequence_interval() -> impl Strategy<Value = (u32, u32)> {
 /// ```
 /// use proptest::strategy::{Strategy as _, ValueTree};
 /// use proptest::test_runner::TestRunner;
-/// use soroban_testkit_generators::temporal::realistic_ledger_window;
+/// use merkit_soroban_generators::temporal::realistic_ledger_window;
 ///
 /// let mut runner = TestRunner::deterministic();
 /// let window = realistic_ledger_window()

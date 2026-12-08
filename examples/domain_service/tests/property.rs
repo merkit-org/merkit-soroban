@@ -12,7 +12,7 @@ use soroban_sdk::{Address, Env, String};
 use soroban_testkit_example_domain_service::{
     DomainService, DomainServiceClient, RecordKind, SECONDS_PER_YEAR,
 };
-use soroban_testkit_generators::strategies::{
+use merkit_soroban_generators::strategies::{
     account_address, contract_address, ledger_sequence, timestamp,
 };
 

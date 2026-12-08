@@ -7,8 +7,8 @@ use soroban_testkit_example_lending::{
     BorrowingPool, BorrowingPoolClient, CollateralVault, CollateralVaultClient, DebtToken,
     DebtTokenClient, LendingOracle, LendingOracleClient, PoolConfig, VaultConfig,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 pub const ONE: i128 = 10_000_000;
 pub const START: u64 = 1_700_000_000;

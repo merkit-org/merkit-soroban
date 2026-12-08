@@ -418,7 +418,7 @@ impl<T: EventSource + ?Sized> EventSource for &mut T {
 /// signature and how many events carried it.
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_event_count_range;
+/// use merkit_soroban_assert::assert_event_count_range;
 ///
 /// client.batch_transfer(&from, &recipients);
 /// assert_event_count_range!(env, 3..=5);
@@ -447,7 +447,7 @@ macro_rules! assert_event_count_range {
 /// prints a table of every observed topic signature with its count.
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_event_topic_count;
+/// use merkit_soroban_assert::assert_event_topic_count;
 ///
 /// assert_event_topic_count!(env, "transfer", 2);
 /// assert_event_topic_count!(env, "fee", 0..=1);
@@ -549,7 +549,7 @@ impl EventFieldSchema {
 /// as well, so the assertion detects both type drift and schema changes.
 ///
 /// ```rust,ignore
-/// # use soroban_testkit_assert::assert_event_data_schema;
+/// # use merkit_soroban_assert::assert_event_data_schema;
 /// # use soroban_sdk::{Address, Env};
 /// # let env = Env::default();
 /// assert_event_data_schema!(&env, "transfer", {

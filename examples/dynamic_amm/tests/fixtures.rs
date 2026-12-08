@@ -8,8 +8,8 @@ use soroban_testkit_example_dynamic_amm::{
     DEFAULT_MAX_FEE_BPS, DEFAULT_MIN_FEE_BPS, DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
     PRICE_PRECISION,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 const ONE: i128 = 10_000_000;
 

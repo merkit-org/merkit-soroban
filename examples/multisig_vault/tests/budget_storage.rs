@@ -2,13 +2,13 @@ mod common;
 
 use common::{Fixture, TIMELOCK};
 use soroban_sdk::Env;
-use soroban_testkit_core::budget::BudgetSnapshot;
-use soroban_testkit_core::namespace_auditor::NamespaceAuditor;
-use soroban_testkit_core::storage::{StorageEntry, StorageTier};
-use soroban_testkit_fixtures::profiles::{
+use merkit_soroban_core::budget::BudgetSnapshot;
+use merkit_soroban_core::namespace_auditor::NamespaceAuditor;
+use merkit_soroban_core::storage::{StorageEntry, StorageTier};
+use merkit_soroban_fixtures::profiles::{
     MAINNET_CPU_INSTRUCTIONS, MAINNET_MEM_BYTES, TESTNET_CPU_INSTRUCTIONS, TESTNET_MEM_BYTES,
 };
-use soroban_testkit_fixtures::NetworkProfile;
+use merkit_soroban_fixtures::NetworkProfile;
 
 fn capture(fixture: &Fixture) -> BudgetSnapshot {
     BudgetSnapshot::capture(&fixture.ctx.env.host().budget_cloned())

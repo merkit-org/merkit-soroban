@@ -9,8 +9,8 @@ use soroban_sdk::testutils::Address as _;
 use soroban_testkit_example_flash_loan::{
     compute_fee, FlashLoanError, RepayMode, BPS_DENOMINATOR, MAX_FEE_BPS,
 };
-use soroban_testkit_generators::financial::basis_points;
-use soroban_testkit_generators::strategies::token_amount;
+use merkit_soroban_generators::financial::basis_points;
+use merkit_soroban_generators::strategies::token_amount;
 
 /// Fee rates the provider accepts.
 fn fee_rate() -> impl Strategy<Value = u32> {

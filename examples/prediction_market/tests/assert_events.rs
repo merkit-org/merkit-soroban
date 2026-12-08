@@ -10,13 +10,13 @@ extern crate std;
 use std::vec::Vec as StdVec;
 
 use soroban_sdk::{testutils::Ledger as _, token::StellarAssetClient, Address};
-use soroban_testkit_assert::assert_auth_matches;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_assert::assert_auth_matches;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use soroban_testkit_example_prediction_market::{
     Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 const CLOSE_TIME: u64 = 1_000;
 const DISPUTE_DELAY: u64 = 300;
@@ -328,5 +328,5 @@ fn a_read_requires_no_authorization() {
 
     fixture.client().market(&id);
 
-    soroban_testkit_assert::auth::AuthMatcher::new(&fixture.ctx.env).assert_no_auth_required();
+    merkit_soroban_assert::auth::AuthMatcher::new(&fixture.ctx.env).assert_no_auth_required();
 }

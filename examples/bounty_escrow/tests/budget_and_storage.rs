@@ -15,8 +15,8 @@ use soroban_sdk::{
     token::StellarAssetClient,
     Address, Env, Vec,
 };
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_bounty_escrow::{
     BountyEscrowContract, BountyEscrowContractClient, BountyStatus,
 };
@@ -98,7 +98,7 @@ fn funding_a_bounty_stays_inside_its_transaction_ceiling() {
     // registered natively is metered without the VM's own costs, so the create
     // below reads tens of thousands of instructions and a network would bill
     // more.
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "create",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -116,7 +116,7 @@ fn a_multi_signature_release_stays_inside_its_ceiling() {
 
     // The last approval is the expensive one: it records the second signature
     // and moves the escrow, so it is measured on its own.
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "release",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -131,7 +131,7 @@ fn a_multi_signature_release_stays_inside_its_ceiling() {
 fn a_call_past_its_ceiling_fails_the_test_with_a_parseable_line() {
     let fixture = setup(1);
 
-    soroban_testkit_core::budget_guard!(&fixture.env, "create", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&fixture.env, "create", { cpu_max: 1 }, || {
         fixture.open(1_000)
     });
 }
@@ -244,13 +244,13 @@ fn create_writes_the_counter_to_instance_and_the_map_to_persistent() {
     let id = fixture.open(500);
     assert_eq!(id, 1);
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &fixture.env,
         &fixture.contract,
         "next_id",
         StorageTier::Instance
     );
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &fixture.env,
         &fixture.contract,
         "bounties",
@@ -354,7 +354,7 @@ fn a_key_in_the_wrong_tier_is_a_failure() {
 
     // The counter is instance storage: a test that expects it to survive like a
     // persistent entry is wrong about the contract and says so.
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &fixture.env,
         &fixture.contract,
         "next_id",

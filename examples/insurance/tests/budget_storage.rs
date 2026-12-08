@@ -6,10 +6,10 @@
 mod common;
 
 use common::*;
-use soroban_testkit_assert::assert_storage_tier_count;
-use soroban_testkit_core::budget::BudgetGuard;
-use soroban_testkit_core::storage::StorageSnapshot;
-use soroban_testkit_core::StorageFragmentationAnalyzer;
+use merkit_soroban_assert::assert_storage_tier_count;
+use merkit_soroban_core::budget::BudgetGuard;
+use merkit_soroban_core::storage::StorageSnapshot;
+use merkit_soroban_core::StorageFragmentationAnalyzer;
 
 /// Generous ceilings for one call: a token transfer, a handful of storage
 /// writes and an event. They catch a regression of an order of magnitude, not

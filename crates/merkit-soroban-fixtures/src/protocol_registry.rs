@@ -15,7 +15,7 @@
 //! ```rust
 //! use soroban_sdk::testutils::Address as _;
 //! use soroban_sdk::{Address, Env};
-//! use soroban_testkit_fixtures::{ProtocolRegistryHarness, ServiceRole};
+//! use merkit_soroban_fixtures::{ProtocolRegistryHarness, ServiceRole};
 //!
 //! let env = Env::default();
 //! env.mock_all_auths();

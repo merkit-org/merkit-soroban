@@ -14,7 +14,7 @@
 //! ```
 //! use proptest::strategy::{Strategy as _, ValueTree as _};
 //! use proptest::test_runner::TestRunner;
-//! use soroban_testkit_generators::financial::{basis_points, stroop_amount};
+//! use merkit_soroban_generators::financial::{basis_points, stroop_amount};
 //!
 //! let mut runner = TestRunner::deterministic();
 //! let amount = stroop_amount().new_tree(&mut runner).unwrap().current();
@@ -152,7 +152,7 @@ pub fn priced_stroop_amount() -> impl Strategy<Value = (i128, i128, i128)> {
 /// is a caller paying for the protocol's precision.
 ///
 /// ```
-/// use soroban_testkit_generators::assert_fee_rounding_favors_protocol;
+/// use merkit_soroban_generators::assert_fee_rounding_favors_protocol;
 ///
 /// let (gross, bps) = (1_000_000i128, 30u32);
 /// let fee = gross * bps as i128 / 10_000;
@@ -199,7 +199,7 @@ macro_rules! assert_fee_rounding_favors_protocol {
 /// readable when the case that produced it is a single stroop.
 ///
 /// ```
-/// use soroban_testkit_generators::assert_balances_never_negative;
+/// use merkit_soroban_generators::assert_balances_never_negative;
 ///
 /// assert_balances_never_negative!(balance = 0i128, stake = 10i128, rewards = 0i128);
 /// ```

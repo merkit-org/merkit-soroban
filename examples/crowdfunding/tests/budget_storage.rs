@@ -2,9 +2,9 @@ mod common;
 use common::Fixture;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::Address;
-use soroban_testkit_core::budget::BudgetSnapshot;
-use soroban_testkit_core::storage::StorageSnapshot;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_core::budget::BudgetSnapshot;
+use merkit_soroban_core::storage::StorageSnapshot;
+use merkit_soroban_fixtures::TestContext;
 
 #[test]
 fn campaign_storage_snapshot_has_persistent_entry() {
@@ -27,7 +27,7 @@ fn fixture_crate_context_is_available() {
 }
 #[test]
 fn testkit_assert_crate_is_available() {
-    let report = soroban_testkit_assert::balance::BalanceConservationReport {
+    let report = merkit_soroban_assert::balance::BalanceConservationReport {
         accounts: vec![],
         pre_total: 0,
         post_total: 0,

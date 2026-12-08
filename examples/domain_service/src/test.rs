@@ -5,8 +5,8 @@ extern crate std;
 // three files in this package each take one of the remaining crates.
 use soroban_sdk::Address;
 use soroban_sdk::String;
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 use crate::{DomainService, DomainServiceClient, SECONDS_PER_YEAR};
 

@@ -10,8 +10,8 @@ use soroban_sdk::Address;
 use soroban_testkit_example_auction::{
     AuctionHouse, AuctionHouseClient, BatchConfig, Bid, DutchConfig,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::{NetworkProfile, TestContext};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::{NetworkProfile, TestContext};
 
 /// The ledger clock every fixture starts at.
 pub const T0: u64 = 1_700_000_000;

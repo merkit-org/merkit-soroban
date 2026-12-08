@@ -6,7 +6,7 @@ use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
-use soroban_testkit_generators::strategies::timestamp;
+use merkit_soroban_generators::strategies::timestamp;
 
 proptest! {
     #![proptest_config(ProptestConfig::with_cases(64))]

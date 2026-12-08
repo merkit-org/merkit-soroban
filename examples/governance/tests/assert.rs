@@ -7,9 +7,9 @@ use common::{Fixture, TIMELOCK, VOTING_PERIOD};
 use governance::{Action, GovernanceError, ProposalStatus};
 use soroban_sdk::testutils::{MockAuth, MockAuthInvoke};
 use soroban_sdk::IntoVal;
-use soroban_testkit_assert::assert_contract_error;
-use soroban_testkit_assert::auth::AuthMatcher;
-use soroban_testkit_assert::events::EventMatcher;
+use merkit_soroban_assert::assert_contract_error;
+use merkit_soroban_assert::auth::AuthMatcher;
+use merkit_soroban_assert::events::EventMatcher;
 
 #[test]
 fn voting_requires_exactly_the_voters_auth() {

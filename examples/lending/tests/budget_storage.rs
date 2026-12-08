@@ -11,11 +11,11 @@ mod common;
 use std::path::{Path, PathBuf};
 
 use common::*;
-use soroban_testkit_assert::assert_storage_tier_count;
-use soroban_testkit_core::assert_storage_tier;
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
-use soroban_testkit_core::StorageFragmentationAnalyzer;
+use merkit_soroban_assert::assert_storage_tier_count;
+use merkit_soroban_core::assert_storage_tier;
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::StorageFragmentationAnalyzer;
 
 /// Generous per-transaction ceilings: catch an order-of-magnitude regression,
 /// not the small variation between equivalent invocations.

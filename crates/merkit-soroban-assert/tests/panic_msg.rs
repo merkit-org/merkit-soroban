@@ -6,8 +6,8 @@ use std::panic::{catch_unwind, AssertUnwindSafe};
 
 use soroban_env_host::DiagnosticLevel;
 use soroban_sdk::{contract, contracterror, contractimpl, panic_with_error, Env};
-use soroban_testkit_assert::panic_msg::{capture_panic, check_panic_msg};
-use soroban_testkit_assert::{
+use merkit_soroban_assert::panic_msg::{capture_panic, check_panic_msg};
+use merkit_soroban_assert::{
     assert_panic_msg, MatchMode, PanicMsgFailure, PanicOrigin, PanicPattern,
 };
 

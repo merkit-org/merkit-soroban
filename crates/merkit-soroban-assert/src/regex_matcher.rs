@@ -510,7 +510,7 @@ impl<'a> RegexEventMatcher<'a> {
 /// and data field verification.
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_emitted_matches;
+/// use merkit_soroban_assert::assert_emitted_matches;
 ///
 /// assert_emitted_matches!(env, {
 ///     contract: dex_id,

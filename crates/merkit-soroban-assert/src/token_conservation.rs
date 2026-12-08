@@ -18,7 +18,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{testutils::Address as _, token, Address, Env};
-//! use soroban_testkit_assert::assert_token_conservation_across_invocations;
+//! use merkit_soroban_assert::assert_token_conservation_across_invocations;
 //!
 //! let env = Env::default();
 //! env.mock_all_auths();

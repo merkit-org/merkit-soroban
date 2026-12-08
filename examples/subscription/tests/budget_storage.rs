@@ -1,14 +1,14 @@
 mod common;
 
 use common::{Fixture, FEE, INTERVAL, NEXT_BILLING};
-use soroban_testkit_assert::assert_storage_tier_count;
-use soroban_testkit_core::assert_storage_tier;
-use soroban_testkit_core::budget::{BudgetGuard, BudgetSnapshot};
-use soroban_testkit_core::namespace_auditor::NamespaceAuditor;
-use soroban_testkit_core::storage::StorageTier;
+use merkit_soroban_assert::assert_storage_tier_count;
+use merkit_soroban_core::assert_storage_tier;
+use merkit_soroban_core::budget::{BudgetGuard, BudgetSnapshot};
+use merkit_soroban_core::namespace_auditor::NamespaceAuditor;
+use merkit_soroban_core::storage::StorageTier;
 
-fn snapshot(fixture: &Fixture) -> soroban_testkit_core::storage::StorageSnapshot {
-    soroban_testkit_core::storage::StorageSnapshot::capture(&fixture.ctx.env, &fixture.contract_id)
+fn snapshot(fixture: &Fixture) -> merkit_soroban_core::storage::StorageSnapshot {
+    merkit_soroban_core::storage::StorageSnapshot::capture(&fixture.ctx.env, &fixture.contract_id)
 }
 
 #[test]

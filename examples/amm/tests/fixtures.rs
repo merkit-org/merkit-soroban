@@ -4,12 +4,12 @@
 mod common;
 
 use common::{Amm, ONE};
-use soroban_testkit_core::StorageTier;
+use merkit_soroban_core::StorageTier;
 use soroban_testkit_example_amm::{
     integer_sqrt, quote_amount_out, PoolKey, TokenKey, DEFAULT_FEE_BPS, MINIMUM_LIQUIDITY,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::{TestContext, TtlStatus};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::{TestContext, TtlStatus};
 
 struct Fixture {
     ctx: TestContext,

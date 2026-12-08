@@ -41,7 +41,7 @@ use soroban_sdk::testutils::{Address as _, ContractFunctionSet};
 use soroban_sdk::{
     Address, BytesN, ContractExecutable, Env, Error, IntoVal, Symbol, Val, Vec as SorobanVec,
 };
-use soroban_testkit_core::storage::{StorageDiff, StorageEntry, StorageSnapshot, StorageTier};
+use merkit_soroban_core::storage::{StorageDiff, StorageEntry, StorageSnapshot, StorageTier};
 
 /// Deploy a contract type from the current crate as if it were uploaded Wasm.
 ///

@@ -9,7 +9,7 @@
 //!     testutils::{Events as _, Ledger as _},
 //!     Env,
 //! };
-//! use soroban_testkit_fixtures::EventIndexerEmulator;
+//! use merkit_soroban_fixtures::EventIndexerEmulator;
 //!
 //! mod publisher {
 //!     use soroban_sdk::{contract, contractimpl, symbol_short, Env};

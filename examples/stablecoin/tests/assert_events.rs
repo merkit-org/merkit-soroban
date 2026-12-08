@@ -5,15 +5,15 @@
 // `assert_auth_sub_tree_matches!`.
 use soroban_sdk::testutils::{MockAuth, MockAuthInvoke};
 use soroban_sdk::{Address, IntoVal, Symbol};
-use soroban_testkit_assert::auth::AuthMatcher;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
-use soroban_testkit_assert::{assert_auth_matches, assert_auth_sub_tree_matches};
+use merkit_soroban_assert::auth::AuthMatcher;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_assert::{assert_auth_matches, assert_auth_sub_tree_matches};
 use soroban_testkit_example_stablecoin::{
     PriceOracleContract, PriceOracleContractClient, StablecoinContract, StablecoinContractClient,
     VaultRouterContract, VaultRouterContractClient, DEFAULT_MCR_BPS, PRICE_SCALE,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 struct Deployed<'a> {
     oracle_id: Address,

@@ -7,7 +7,7 @@
 //!
 //! ```rust,no_run
 //! use soroban_sdk::{contract, contractimpl, Env, Symbol};
-//! use soroban_testkit_core::DiagnosticEventAuditor;
+//! use merkit_soroban_core::DiagnosticEventAuditor;
 //!
 //! #[contract]
 //! pub struct Ping;

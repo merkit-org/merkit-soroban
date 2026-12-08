@@ -3,9 +3,9 @@ mod common;
 use std::path::{Path, PathBuf};
 
 use common::{Fixture, TIMELOCK};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
-use soroban_testkit_core::StorageTier as CoreStorageTier;
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::StorageTier as CoreStorageTier;
 
 fn snapshot(fixture: &Fixture) -> BudgetSnapshot {
     BudgetSnapshot::capture(&fixture.ctx.env.host().budget_cloned())

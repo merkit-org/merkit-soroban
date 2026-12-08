@@ -14,7 +14,7 @@ mod common;
 
 use common::*;
 use proptest::prelude::*;
-use soroban_testkit_generators::strategies::{timestamp, token_amount};
+use merkit_soroban_generators::strategies::{timestamp, token_amount};
 
 /// Up to 12 `(quantity, max_price)` bids.
 fn bid_book() -> impl Strategy<Value = Vec<(i128, i128)>> {

@@ -6,8 +6,8 @@ use soroban_testkit_example_cdp::{
     CdpConfig, CdpEngine, CdpEngineClient, PriceOracle, PriceOracleClient, SyntheticToken,
     SyntheticTokenClient,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 /// One whole unit of a 7-decimal asset (XLM or sUSD).
 pub const ONE: i128 = 10_000_000;

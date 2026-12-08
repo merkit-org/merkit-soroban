@@ -11,7 +11,7 @@
 //! diff table whenever an assertion fails.
 
 use soroban_sdk::Env;
-use soroban_testkit_core::budget::BudgetSnapshot;
+use merkit_soroban_core::budget::BudgetSnapshot;
 use std::fmt;
 
 /// One rejection reason encountered during budget comparison.

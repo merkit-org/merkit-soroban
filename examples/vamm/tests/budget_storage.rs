@@ -1,8 +1,8 @@
 extern crate std;
 
 use soroban_sdk::{testutils::Address as _, Address, Env};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_vamm::{VammContract, VammContractClient};
 
 fn setup() -> (Env, Address) {
@@ -19,7 +19,7 @@ fn opening_a_position_stays_inside_budget() {
     let (env, contract) = setup();
     let client = VammContractClient::new(&env, &contract);
     let trader = Address::generate(&env);
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &env,
         "open_position",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -33,7 +33,7 @@ fn mark_move_stays_inside_budget() {
     let client = VammContractClient::new(&env, &contract);
     let trader = Address::generate(&env);
     client.open_position(&trader, &1, &1_000, &3);
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &env,
         "move_mark",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },

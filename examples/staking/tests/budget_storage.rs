@@ -7,14 +7,14 @@
 mod common;
 
 use common::{Fixture, ONE};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 
 #[test]
 fn a_stake_stays_inside_its_transaction_ceiling() {
     let fixture = Fixture::new();
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "stake",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -28,7 +28,7 @@ fn a_claim_stays_inside_its_transaction_ceiling() {
     fixture.stake(&fixture.alice, 100 * ONE);
     fixture.advance_time(100);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "claim",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -55,7 +55,7 @@ fn the_pool_lives_in_instance_storage() {
     let fixture = Fixture::new();
     fixture.stake(&fixture.alice, 10 * ONE);
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &fixture.env,
         &fixture.id,
         "pool",

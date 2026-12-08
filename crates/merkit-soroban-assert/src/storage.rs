@@ -16,8 +16,8 @@
 //! every surviving entry with its tier, rendered value and XDR bytes.
 //!
 //! ```
-//! use soroban_testkit_assert::{assert_storage_empty, assert_storage_key_deleted};
-//! use soroban_testkit_assert::storage::StorageTier;
+//! use merkit_soroban_assert::{assert_storage_empty, assert_storage_key_deleted};
+//! use merkit_soroban_assert::storage::StorageTier;
 //! # use soroban_sdk::{Address, Env};
 //!
 //! # fn example(env: &Env, contract: &Address) {
@@ -32,9 +32,9 @@ use std::collections::BTreeMap;
 use std::fmt;
 
 use soroban_sdk::{Address, Env};
-use soroban_testkit_core::storage::{StorageEntry, StorageSnapshot};
+use merkit_soroban_core::storage::{StorageEntry, StorageSnapshot};
 
-pub use soroban_testkit_core::storage::StorageTier;
+pub use merkit_soroban_core::storage::StorageTier;
 
 /// Quota specification for a storage tier.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -324,7 +324,7 @@ macro_rules! __apply_quota {
 /// # Examples
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_storage_tier_count;
+/// use merkit_soroban_assert::assert_storage_tier_count;
 ///
 /// // Enforce exact count and upper bounds using block syntax:
 /// assert_storage_tier_count!(env, contract, {
@@ -358,7 +358,7 @@ macro_rules! assert_storage_tier_count {
 ///
 /// The key is the rendered form a [`StorageSnapshot`] reports — a symbol's
 /// text, a number, `[a, b]` for a vector, `{k: v}` for a map — the same form
-/// [`assert_storage_tier`](soroban_testkit_core::assert_storage_tier) takes.
+/// [`assert_storage_tier`](merkit_soroban_core::assert_storage_tier) takes.
 ///
 /// # Panics
 ///
@@ -453,7 +453,7 @@ pub fn assert_storage_empty_in(env: &Env, contract: &Address, tier: StorageTier)
 /// # Example
 ///
 /// ```rust
-/// use soroban_testkit_assert::{assert_storage_key_deleted, storage::StorageTier};
+/// use merkit_soroban_assert::{assert_storage_key_deleted, storage::StorageTier};
 /// # use soroban_sdk::{Address, Env};
 /// # fn example(env: &Env, contract: &Address) {
 /// assert_storage_key_deleted!(env, contract, "balance");
@@ -477,7 +477,7 @@ macro_rules! assert_storage_key_deleted {
 /// # Example
 ///
 /// ```rust
-/// use soroban_testkit_assert::{assert_storage_empty, storage::StorageTier};
+/// use merkit_soroban_assert::{assert_storage_empty, storage::StorageTier};
 /// # use soroban_sdk::{Address, Env};
 /// # fn example(env: &Env, contract: &Address) {
 /// assert_storage_empty!(env, contract);

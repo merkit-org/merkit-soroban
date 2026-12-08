@@ -3,14 +3,14 @@
 // and on the authorizations it requires — nothing about budgets or generated
 // inputs.
 use soroban_sdk::{Address, String};
-use soroban_testkit_assert::assert_auth_matches;
-use soroban_testkit_assert::auth::AuthMatcher;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_assert::assert_auth_matches;
+use merkit_soroban_assert::auth::AuthMatcher;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use soroban_testkit_example_domain_service::{
     DomainService, DomainServiceClient, RecordKind, SECONDS_PER_YEAR,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 fn registry(ctx: &TestContext) -> (Address, DomainServiceClient<'_>) {
     let contract_id = ctx.env.register(DomainService, ());

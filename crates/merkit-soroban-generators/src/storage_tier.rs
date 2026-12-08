@@ -14,7 +14,7 @@
 use proptest::collection::vec;
 use proptest::prelude::*;
 use soroban_sdk::xdr::ContractDataDurability;
-use soroban_testkit_core::storage::StorageTier;
+use merkit_soroban_core::storage::StorageTier;
 
 use crate::ttl::{entry_ttl, EntryTtl, MAINNET_MAX_ENTRY_TTL};
 

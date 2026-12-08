@@ -12,8 +12,8 @@
 //! smallest input that still reproduces it.
 //!
 //! ```
-//! use soroban_testkit_generators::differential::DifferentialHarness;
-//! use soroban_testkit_generators::strategies::token_amount;
+//! use merkit_soroban_generators::differential::DifferentialHarness;
+//! use merkit_soroban_generators::strategies::token_amount;
 //!
 //! // The contract rounds a remainder up; the model truncates. They disagree by
 //! // exactly one unit for odd amounts.
@@ -35,8 +35,8 @@
 //! closure and a `fn` as the model:
 //!
 //! ```no_run
-//! # use soroban_testkit_generators::differential::DifferentialHarness;
-//! # use soroban_testkit_generators::strategies::token_amount;
+//! # use merkit_soroban_generators::differential::DifferentialHarness;
+//! # use merkit_soroban_generators::strategies::token_amount;
 //! # struct Client;
 //! # impl Client { fn calculate_fee(&self, amount: &i128) -> i128 { *amount } }
 //! # let client = Client;
@@ -281,7 +281,7 @@ impl From<()> for DiffValue {
 /// spec says the call should leave and the harness compares both.
 ///
 /// ```
-/// use soroban_testkit_generators::differential::{DiffValue, ExecutionTrace};
+/// use merkit_soroban_generators::differential::{DiffValue, ExecutionTrace};
 ///
 /// let trace = ExecutionTrace::new(1_500i128).with_state("fee_total", 1_500i128);
 /// assert_eq!(trace.result(), &DiffValue::Signed(1_500));

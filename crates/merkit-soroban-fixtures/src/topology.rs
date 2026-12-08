@@ -15,7 +15,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{contract, contractimpl, symbol_short, testutils::Address as _, Address, Env};
-//! use soroban_testkit_fixtures::topology::TopologyValidator;
+//! use merkit_soroban_fixtures::topology::TopologyValidator;
 //!
 //! #[contract]
 //! pub struct Pool;

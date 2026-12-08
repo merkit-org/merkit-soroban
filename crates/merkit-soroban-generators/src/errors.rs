@@ -270,7 +270,7 @@ mod tests {
     use proptest::test_runner::{TestError, TestRunner};
     use soroban_sdk::xdr::{ScError, ScErrorCode, ScErrorType, ScVal};
     use soroban_sdk::Error;
-    use soroban_testkit_core::error::DecodedError;
+    use merkit_soroban_core::error::DecodedError;
     use std::collections::HashSet;
 
     /// A recovery decision, the shape a contract's `match` on an error produces.

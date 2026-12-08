@@ -14,8 +14,8 @@
 //!
 //! ```rust
 //! use soroban_sdk::{contract, contractimpl, symbol_short, Env};
-//! use soroban_testkit_core::ttl::{TtlInspector, TtlStatus};
-//! use soroban_testkit_core::StorageTier;
+//! use merkit_soroban_core::ttl::{TtlInspector, TtlStatus};
+//! use merkit_soroban_core::StorageTier;
 //!
 //! #[contract]
 //! pub struct Nonces;

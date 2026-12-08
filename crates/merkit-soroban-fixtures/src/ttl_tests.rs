@@ -4,7 +4,7 @@ use soroban_sdk::testutils::Ledger as _;
 use soroban_sdk::{contract, contractimpl, symbol_short, Address, Env, Symbol};
 
 use crate::{TestContext, TtlInspector, TtlStatus};
-use soroban_testkit_core::StorageTier;
+use merkit_soroban_core::StorageTier;
 
 const KEY: Symbol = symbol_short!("key");
 

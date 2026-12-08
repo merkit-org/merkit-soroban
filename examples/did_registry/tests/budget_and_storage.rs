@@ -12,9 +12,9 @@ use std::vec::Vec as StdVec;
 
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::{Address, Env, String, Vec};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetSnapshot};
-use soroban_testkit_core::footprint::FootprintSnapshot;
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::footprint::FootprintSnapshot;
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_did_registry::{DidRegistry, DidRegistryClient, ServiceEndpoint};
 
 fn deployed() -> (Env, Address) {
@@ -73,7 +73,7 @@ fn a_registration_stays_inside_its_transaction_ceiling() {
     // contract registered natively is metered without the VM's own costs, so a
     // registration reads tens of thousands of instructions and a network would
     // bill more.
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &env,
         "register_did",
         { cpu_max: 20_000_000, mem_max: 20_000_000 },
@@ -92,7 +92,7 @@ fn a_registration_past_its_ceiling_fails_the_test_with_a_parseable_line() {
     let (env, contract) = deployed();
     let controller = Address::generate(&env);
 
-    soroban_testkit_core::budget_guard!(&env, "register_did", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&env, "register_did", { cpu_max: 1 }, || {
         client(&env, &contract).register_did(
             &controller,
             &text(&env, "did:stellar:alice"),
@@ -107,7 +107,7 @@ fn initialize_writes_only_instance_storage() {
     let (env, contract) = deployed();
 
     // The operator is configuration: it lives for as long as the instance does.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Instance);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Instance);
 
     let snapshot = StorageSnapshot::capture(&env, &contract);
     assert_eq!(snapshot.len(), 1);
@@ -142,7 +142,7 @@ fn the_first_registration_opens_one_persistent_entry() {
             .collect::<StdVec<StorageTier>>(),
         [StorageTier::Persistent]
     );
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "[did*", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "[did*", StorageTier::Persistent);
 }
 
 #[test]
@@ -231,7 +231,7 @@ fn a_credential_is_its_own_persistent_entry() {
     let added = before.diff(&after);
     assert_eq!(added.added().len(), 1);
     assert!(added.added()[0].key.starts_with("[cred"));
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "[cred*", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "[cred*", StorageTier::Persistent);
 
     let before_revocation = StorageSnapshot::capture(&env, &contract);
     client.revoke_credential(&issuer, &text(&env, "vc:alice:degree:1"));
@@ -335,7 +335,7 @@ fn a_key_in_the_wrong_tier_is_a_failure() {
 
     // The operator is instance storage: a test that expects it to survive like a
     // persistent document is wrong about the contract and says so.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Persistent);
 }
 
 #[test]

@@ -1,4 +1,4 @@
-extern crate self as soroban_testkit_fixtures;
+extern crate self as merkit_soroban_fixtures;
 
 pub mod archival;
 pub mod branching;
@@ -49,7 +49,7 @@ pub use protocol_registry::{
     ProtocolRegistryError, ProtocolRegistryHarness, ProtocolUpgradeLogEntry, ServiceRecord,
     ServiceRole, ServiceUpgradeRecord, UpgradeProxyContract, UpgradeProxyContractClient,
 };
-pub use soroban_testkit_fixtures_macros::mock_contract;
+pub use merkit_soroban_fixtures_macros::mock_contract;
 pub use storage_compaction::{StorageCompactionReport, StorageCompactor};
 pub use topology::{
     AddressReference, ContractNode, DanglingReference, DependencyLink, InactiveContract,
@@ -65,8 +65,8 @@ use soroban_env_host::HostError;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::xdr::ScAddress;
 use soroban_sdk::{Address, Env, IntoVal, TryFromVal as _, Val};
-pub use soroban_testkit_core::ttl::{RentThresholds, TtlExtension, TtlInspector, TtlStatus};
-use soroban_testkit_core::StorageTier;
+pub use merkit_soroban_core::ttl::{RentThresholds, TtlExtension, TtlInspector, TtlStatus};
+use merkit_soroban_core::StorageTier;
 
 pub use event_indexer::{
     EventIdentity, EventIndexerEmulator, EventIndexerError, EventPage, EventQuery, IndexedEvent,
@@ -215,7 +215,7 @@ impl TestContext {
     /// what the sweep did to their data.
     ///
     /// ```rust
-    /// use soroban_testkit_fixtures::builder::TestContextBuilder;
+    /// use merkit_soroban_fixtures::builder::TestContextBuilder;
     ///
     /// let mut ctx = TestContextBuilder::new().build();
     /// // With nothing stored, the sweep has nothing to archive.
@@ -252,8 +252,8 @@ impl TestContext {
     ///
     /// ```rust
     /// use soroban_sdk::{contract, contractimpl, symbol_short, Env, Val};
-    /// use soroban_testkit_fixtures::TestContext;
-    /// use soroban_testkit_fixtures::TtlInspector;
+    /// use merkit_soroban_fixtures::TestContext;
+    /// use merkit_soroban_fixtures::TtlInspector;
     ///
     /// #[contract]
     /// pub struct Nonces;
@@ -577,7 +577,7 @@ mod tests {
     use soroban_sdk::testutils::{Address as _, Events as _};
     use soroban_sdk::xdr::ScAddress;
     use soroban_sdk::{contract, contractimpl, symbol_short, Address, Env};
-    use soroban_testkit_core::storage::StorageSnapshot;
+    use merkit_soroban_core::storage::StorageSnapshot;
 
     #[test]
     fn user_accessor_returns_same_as_indexing_users() {

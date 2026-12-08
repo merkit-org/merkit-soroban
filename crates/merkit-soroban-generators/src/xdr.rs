@@ -17,7 +17,7 @@
 //!   use proptest::strategy::ValueTree;
 //!   use proptest::test_runner::TestRunner;
 //!   use soroban_sdk::Env;
-//!   use soroban_testkit_generators::xdr::{xdr_map, xdr_symbol, xdr_vec};
+//!   use merkit_soroban_generators::xdr::{xdr_map, xdr_symbol, xdr_vec};
 //!
 //!   let env = Env::default();
 //!   // Map<Symbol, Vec<Symbol>>, at most 4 entries of at most 3 symbols each.

@@ -347,7 +347,7 @@ where
 /// # Examples
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_balance_conserved;
+/// use merkit_soroban_assert::assert_balance_conserved;
 ///
 /// // Verify transfer between Alice and Bob:
 /// assert_balance_conserved!(

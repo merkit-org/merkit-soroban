@@ -244,7 +244,7 @@ impl AllocationReport {
 /// Measures the host memory each invocation spends, one function at a time.
 ///
 /// ```rust,no_run
-/// use soroban_testkit_core::memory::MemoryPressureAuditor;
+/// use merkit_soroban_core::memory::MemoryPressureAuditor;
 ///
 /// fn main() {
 ///     let env = soroban_sdk::Env::default();

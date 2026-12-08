@@ -5,7 +5,7 @@ mod common;
 
 use common::{Fixture, QUORUM_BPS, SUPPLY, TIMELOCK, VOTING_PERIOD, WEIGHTS};
 use governance::{Action, GovernanceError, ProposalStatus};
-use soroban_testkit_fixtures::NetworkProfile;
+use merkit_soroban_fixtures::NetworkProfile;
 
 #[test]
 fn initialize_stores_the_configuration() {

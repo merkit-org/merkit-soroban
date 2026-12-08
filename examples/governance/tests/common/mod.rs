@@ -3,8 +3,8 @@
 use governance::{Action, Governance, GovernanceClient, ProposalStatus};
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::{Address, Symbol};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::{NetworkProfile, TestContext};
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::{NetworkProfile, TestContext};
 
 /// 40% of the supply must vote for a proposal to be decided.
 pub const QUORUM_BPS: u32 = 4_000;

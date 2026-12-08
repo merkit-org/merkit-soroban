@@ -2,8 +2,8 @@ extern crate std;
 
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::Address;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
-use soroban_testkit_assert::{
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_assert::{
     assert_auth_matches, assert_auth_sub_invocation, assert_event_count_range,
     assert_event_topic_count,
 };
@@ -11,8 +11,8 @@ use soroban_testkit_example_dynamic_amm::{
     DynamicAmmContract, DynamicAmmContractClient, DEFAULT_BASE_FEE_BPS, DEFAULT_MAX_FEE_BPS,
     DEFAULT_MIN_FEE_BPS, DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 const ONE: i128 = 10_000_000;
 

@@ -1,8 +1,8 @@
 mod common;
 use common::Fixture;
-use soroban_testkit_core::budget::{BudgetGuard, BudgetSnapshot};
-use soroban_testkit_core::storage::StorageSnapshot;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_core::budget::{BudgetGuard, BudgetSnapshot};
+use merkit_soroban_core::storage::StorageSnapshot;
+use merkit_soroban_fixtures::TestContext;
 
 #[test]
 fn initialized_pool_is_visible_in_storage_snapshot() {
@@ -35,7 +35,7 @@ fn fixture_test_context_is_usable() {
 }
 #[test]
 fn assertion_crate_balance_report_is_conserved() {
-    let r = soroban_testkit_assert::balance::BalanceConservationReport {
+    let r = merkit_soroban_assert::balance::BalanceConservationReport {
         accounts: vec![],
         pre_total: 0,
         post_total: 0,

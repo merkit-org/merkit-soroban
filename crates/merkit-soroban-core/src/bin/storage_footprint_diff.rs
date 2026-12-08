@@ -2,12 +2,12 @@
 //!
 //! Compares two storage footprint artifacts, prints a Markdown report for a
 //! pull-request comment, and exits non-zero when a contract grew past the
-//! threshold. See `soroban_testkit_core::footprint`.
+//! threshold. See `merkit_soroban_core::footprint`.
 
 use std::io::Write as _;
 use std::process::ExitCode;
 
-use soroban_testkit_core::footprint::run_diff_cli;
+use merkit_soroban_core::footprint::run_diff_cli;
 
 fn main() -> ExitCode {
     let outcome = run_diff_cli(std::env::args().skip(1));

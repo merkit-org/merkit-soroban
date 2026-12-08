@@ -6,7 +6,7 @@
 //! its panic message by substring, glob or regular expression:
 //!
 //! ```rust
-//! use soroban_testkit_assert::assert_panic_msg;
+//! use merkit_soroban_assert::assert_panic_msg;
 //!
 //! fn withdraw(amount: u64) {
 //!     assert!(amount <= 100, "withdrawal of {amount} exceeds the limit of 100");
@@ -499,7 +499,7 @@ pub fn assert_panic_msg_with<F: FnOnce()>(pattern: &PanicPattern, f: F) -> Captu
 /// did not compile (reported before the invocation is run).
 ///
 /// ```rust
-/// use soroban_testkit_assert::assert_panic_msg;
+/// use merkit_soroban_assert::assert_panic_msg;
 ///
 /// let limit = 100;
 /// let captured = assert_panic_msg!(

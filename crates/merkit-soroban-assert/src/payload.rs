@@ -51,7 +51,7 @@ use crate::events::{data_label, event_data, event_topics, EventMatcher};
 /// the topic, path and expectation in one block.
 ///
 /// ```text
-/// use soroban_testkit_assert::payload::PayloadAssertion;
+/// use merkit_soroban_assert::payload::PayloadAssertion;
 ///
 /// PayloadAssertion::new(&env)
 ///     .with_topic("order")

@@ -5,7 +5,7 @@ use soroban_sdk::{
     contract, contractclient, contracterror, contractimpl, testutils::Address as _, Address, Env,
     Symbol,
 };
-use soroban_testkit_mock::mock_contract;
+use merkit_soroban_mock::mock_contract;
 
 // ── The issue's example shape: no `env` parameter ──────────────────────────
 

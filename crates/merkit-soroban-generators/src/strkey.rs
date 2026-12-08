@@ -19,7 +19,7 @@
 //!
 //! ```rust
 //! use proptest::prelude::*;
-//! use soroban_testkit_generators::strkey::{account_strkey, corrupted_strkey, Strkey};
+//! use merkit_soroban_generators::strkey::{account_strkey, corrupted_strkey, Strkey};
 //!
 //! proptest! {
 //!     fn a_parser_accepts_valid_and_rejects_corrupted(

@@ -6,8 +6,8 @@ use std::path::{Path, PathBuf};
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_vesting_escrow::{VestingEscrow, VestingEscrowClient};
 
 struct Proto {
@@ -85,7 +85,7 @@ fn create_stays_inside_its_transaction_ceiling() {
         .address();
     StellarAssetClient::new(&env2, &token_id2).mint(&admin2, &1_000_000);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &env2,
         "create_schedule",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -101,7 +101,7 @@ fn claim_stays_inside_its_transaction_ceiling() {
     let c = client(&proto);
     env.ledger().set_timestamp(1_700_000_025);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &proto.env,
         "claim",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -118,7 +118,7 @@ fn revoke_stays_inside_its_transaction_ceiling() {
     c.claim(&0);
     env.ledger().set_timestamp(1_700_000_025);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &proto.env,
         "revoke",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -159,7 +159,7 @@ fn schedule_lands_in_persistent_tier() {
     let proto = deploy();
     let env = &proto.env;
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &env,
         &proto.contract_id,
         "sched",

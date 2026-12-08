@@ -90,7 +90,7 @@ pub fn mock_contract(_attr: TokenStream, item: TokenStream) -> TokenStream {
 
         function.block = syn::parse_quote!({
             let args: &[soroban_sdk::Val] = &[#(#conversions),*];
-            ::soroban_testkit_fixtures::mock::dispatch(#env_value, #name, args)
+            ::merkit_soroban_fixtures::mock::dispatch(#env_value, #name, args)
         });
     }
 
@@ -106,7 +106,7 @@ pub fn mock_contract(_attr: TokenStream, item: TokenStream) -> TokenStream {
     quote! {
         #block
 
-        impl ::soroban_testkit_fixtures::mock::MockContractType for #self_ty {
+        impl ::merkit_soroban_fixtures::mock::MockContractType for #self_ty {
             fn register_mock(env: &soroban_sdk::Env) -> soroban_sdk::Address {
                 env.register(#self_ty, ())
             }

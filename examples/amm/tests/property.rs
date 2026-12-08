@@ -10,7 +10,7 @@ use soroban_sdk::{Address, Env};
 use soroban_testkit_example_amm::{
     integer_sqrt, optimal_deposit, quote_amount_out, shares_for_deposit, DEFAULT_FEE_BPS,
 };
-use soroban_testkit_generators::strategies::{account_address, token_amount};
+use merkit_soroban_generators::strategies::{account_address, token_amount};
 
 /// Reserves from 1 to 10^15: deep enough to exercise rounding on both ends,
 /// shallow enough that `reserve * reserve` cannot overflow an `i128`.

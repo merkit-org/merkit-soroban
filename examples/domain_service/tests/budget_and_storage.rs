@@ -12,8 +12,8 @@ use std::{string::String as StdString, vec::Vec};
 
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::{Address, Env, String};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetSnapshot};
-use soroban_testkit_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
 use soroban_testkit_example_domain_service::{DomainService, DomainServiceClient, RecordKind};
 
 const GRACE: u64 = 604_800;
@@ -45,7 +45,7 @@ fn a_registration_stays_inside_its_transaction_ceiling() {
     // contract registered natively is metered without the VM's own costs, so a
     // registration reads tens of thousands of instructions and a network would
     // bill more.
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &env,
         "register",
         { cpu_max: 20_000_000, mem_max: 20_000_000 },
@@ -60,7 +60,7 @@ fn a_registration_past_its_ceiling_fails_the_test_with_a_parseable_line() {
     let owner = Address::generate(&env);
     client(&env, &contract).deposit(&owner, &1_000);
 
-    soroban_testkit_core::budget_guard!(&env, "register", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&env, "register", { cpu_max: 1 }, || {
         client(&env, &contract).register(&owner, &name(&env, "alice"), &1)
     });
 }
@@ -71,10 +71,10 @@ fn initialize_writes_only_instance_storage() {
 
     // The operator, the treasury and the two pricing terms are configuration:
     // they live for as long as the contract instance does.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Instance);
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "treasury", StorageTier::Instance);
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "base_fee", StorageTier::Instance);
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Instance);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "treasury", StorageTier::Instance);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "base_fee", StorageTier::Instance);
+    merkit_soroban_core::assert_storage_tier!(
         &env,
         &contract,
         "grace_period",
@@ -97,7 +97,7 @@ fn the_first_registration_opens_persistent_storage() {
     let after = StorageSnapshot::capture(&env, &contract);
 
     before.assert_entry_added(&after, "domains");
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "domains", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "domains", StorageTier::Persistent);
 }
 
 #[test]
@@ -152,8 +152,8 @@ fn records_live_beside_the_registry_in_persistent_storage() {
 
     // Records are their own persistent key, and the instance keys the registry
     // was initialized with are untouched by either call.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "records", StorageTier::Persistent);
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "*s", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "records", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "*s", StorageTier::Persistent);
     assert_eq!(
         inspect_storage(&env, &contract)
             .iter()
@@ -181,7 +181,7 @@ fn a_deposit_opens_the_balance_entry_and_nothing_else() {
     let after = StorageSnapshot::capture(&env, &contract);
 
     before.assert_entry_added(&after, "balances");
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &env,
         &contract,
         "balances",
@@ -219,7 +219,7 @@ fn a_key_in_the_wrong_tier_is_a_failure() {
 
     // The registry is persistent, so a test that expects it to expire is wrong
     // about the contract and says so.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "domains", StorageTier::Temporary);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "domains", StorageTier::Temporary);
 }
 
 #[test]

@@ -4,7 +4,7 @@ use common::{Fixture, INITIAL_BALANCE, TIMELOCK};
 use guardian_treasury::TreasuryError;
 use proptest::prelude::*;
 use soroban_sdk::testutils::Ledger as _;
-use soroban_testkit_generators::strategies;
+use merkit_soroban_generators::strategies;
 
 fn withdrawal_amount() -> impl Strategy<Value = i128> {
     1i128..=INITIAL_BALANCE

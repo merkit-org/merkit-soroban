@@ -21,7 +21,7 @@ use std::fmt;
 use std::panic::{self, AssertUnwindSafe};
 
 use soroban_sdk::{symbol_short, Address, Env, IntoVal, TryFromVal, Val};
-use soroban_testkit_core::storage::{StorageDiff, StorageSnapshot};
+use merkit_soroban_core::storage::{StorageDiff, StorageSnapshot};
 
 /// Why a migration step was refused or failed.
 #[derive(Clone, Debug, PartialEq, Eq)]

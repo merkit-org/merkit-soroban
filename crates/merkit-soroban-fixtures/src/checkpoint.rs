@@ -11,7 +11,7 @@ use soroban_sdk::{
     Address, Env, FromVal,
 };
 
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 
 /// A checkpoint capturing the complete state of a test environment at a point in time.
 #[derive(Debug, Clone)]

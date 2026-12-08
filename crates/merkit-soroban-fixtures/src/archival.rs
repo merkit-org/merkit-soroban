@@ -74,7 +74,7 @@ impl ArchivalSweep {
 /// — so this simulator performs the sweep explicitly:
 ///
 /// ```rust
-/// use soroban_testkit_fixtures::archival::ArchivalSweepSimulator;
+/// use merkit_soroban_fixtures::archival::ArchivalSweepSimulator;
 ///
 /// # fn sweep(env: &soroban_sdk::Env) {
 /// let mut simulator = ArchivalSweepSimulator::new();
@@ -310,7 +310,7 @@ mod tests {
     use crate::builder::TestContextBuilder;
     use soroban_sdk::xdr::{LedgerKey, ScAddress};
     use soroban_sdk::{contract, contractimpl, symbol_short, Address, Env};
-    use soroban_testkit_core::storage::StorageSnapshot;
+    use merkit_soroban_core::storage::StorageSnapshot;
 
     #[contract]
     pub struct Registry;
@@ -611,7 +611,7 @@ mod tests {
         assert_eq!(simulator.len(), 1, "only the data entry was archived");
         assert_eq!(
             StorageSnapshot::capture(&env, &contract)
-                .in_tier(soroban_testkit_core::storage::StorageTier::Instance)
+                .in_tier(merkit_soroban_core::storage::StorageTier::Instance)
                 .len(),
             0,
             "the registry keeps nothing in instance storage"

@@ -8,7 +8,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{contract, contracterror, contractimpl, Env};
-//! use soroban_testkit_assert::assert_contract_error;
+//! use merkit_soroban_assert::assert_contract_error;
 //!
 //! #[contracterror]
 //! #[derive(Copy, Clone, Debug, Eq, PartialEq)]
@@ -46,7 +46,7 @@ use std::fmt::{self, Debug};
 
 use soroban_sdk::xdr::{ScErrorCode, ScErrorType};
 use soroban_sdk::{Error, InvokeError};
-use soroban_testkit_core::error::DecodedError;
+use merkit_soroban_core::error::DecodedError;
 
 /// The `Result` shape every generated `try_*` client method returns:
 /// `Ok(Ok(value))` on success, `Ok(Err(_))` when the value did not convert,
@@ -455,7 +455,7 @@ where
 ///
 /// ```rust
 /// # use soroban_sdk::{contracterror, Error, InvokeError};
-/// # use soroban_testkit_assert::assert_contract_error;
+/// # use merkit_soroban_assert::assert_contract_error;
 /// #[contracterror]
 /// #[derive(Copy, Clone, Debug, Eq, PartialEq)]
 /// #[repr(u32)]
@@ -490,7 +490,7 @@ macro_rules! assert_contract_error {
 ///
 /// ```rust
 /// # use soroban_sdk::{xdr::{ScErrorCode, ScErrorType}, Error, InvokeError};
-/// # use soroban_testkit_assert::assert_host_error;
+/// # use merkit_soroban_assert::assert_host_error;
 /// let outcome: Result<Result<u32, soroban_sdk::ConversionError>, Result<Error, InvokeError>> =
 ///     Err(Ok(Error::from_type_and_code(ScErrorType::Budget, ScErrorCode::ExceededLimit)));
 /// assert_host_error!(outcome, ScErrorType::Budget, ScErrorCode::ExceededLimit);
@@ -528,7 +528,7 @@ macro_rules! assert_host_error {
 ///
 /// ```rust
 /// # use soroban_sdk::{contract, contracterror, contractimpl, Env};
-/// # use soroban_testkit_assert::assert_contract_call_panics_with_error_code;
+/// # use merkit_soroban_assert::assert_contract_call_panics_with_error_code;
 /// #[contracterror]
 /// #[derive(Copy, Clone, Debug, Eq, PartialEq)]
 /// #[repr(u32)]

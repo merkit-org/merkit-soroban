@@ -14,8 +14,8 @@ use soroban_sdk::{
     token::StellarAssetClient,
     Address, Env,
 };
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_prediction_market::{
     MarketStatus, Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
@@ -93,7 +93,7 @@ impl MarketFixture {
 fn creating_a_market_stays_inside_its_transaction_ceiling() {
     let fixture = setup();
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "create",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -107,7 +107,7 @@ fn buying_shares_stays_inside_its_ceiling() {
     let client = fixture.client();
     let id = fixture.create(CLOSE_TIME);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "buy",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -126,7 +126,7 @@ fn redeeming_a_winning_position_stays_inside_its_ceiling() {
         .ledger()
         .set_timestamp(CLOSE_TIME + DISPUTE_DELAY);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fixture.env,
         "claim",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -144,7 +144,7 @@ fn redeeming_a_winning_position_stays_inside_its_ceiling() {
 fn a_call_past_its_ceiling_reports_a_parseable_line() {
     let fixture = setup();
 
-    soroban_testkit_core::budget_guard!(&fixture.env, "create", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&fixture.env, "create", { cpu_max: 1 }, || {
         fixture.create(CLOSE_TIME)
     });
 }
@@ -193,13 +193,13 @@ fn create_writes_the_counter_to_instance_and_the_market_to_persistent() {
     let id = fixture.create(CLOSE_TIME);
     assert_eq!(id, 1);
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &fixture.env,
         &fixture.contract,
         "next_id",
         StorageTier::Instance
     );
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &fixture.env,
         &fixture.contract,
         "markets",

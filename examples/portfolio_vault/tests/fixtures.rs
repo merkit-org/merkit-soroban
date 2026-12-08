@@ -3,7 +3,7 @@
 mod common;
 
 use common::{Fixture, ONE};
-use soroban_testkit_fixtures::TestContextBuilder;
+use merkit_soroban_fixtures::TestContextBuilder;
 
 #[test]
 fn deploys_vault_and_assets() {

@@ -6,7 +6,7 @@ mod common;
 
 use common::*;
 use soroban_testkit_example_cdp::{CdpEngine, CdpEngineClient, CdpError, LiquidationResult};
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::TestContext;
 
 #[test]
 fn initialize_wires_the_engine_to_its_token_oracle_and_collateral() {

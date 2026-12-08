@@ -17,7 +17,7 @@ use soroban_sdk::{
 use soroban_testkit_example_prediction_market::{
     MarketStatus, Outcome, PredictionMarketContract, PredictionMarketContractClient,
 };
-use soroban_testkit_generators::strategies::{contract_address, token_amount};
+use merkit_soroban_generators::strategies::{contract_address, token_amount};
 
 const CLOSE_TIME: u64 = 1_000;
 const DISPUTE_DELAY: u64 = 300;

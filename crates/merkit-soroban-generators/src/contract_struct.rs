@@ -13,7 +13,7 @@
 //! ```rust
 //! use proptest::prelude::*;
 //! use soroban_sdk::contracttype;
-//! use soroban_testkit_generators::{prop_contract_struct, strategies};
+//! use merkit_soroban_generators::{prop_contract_struct, strategies};
 //!
 //! #[contracttype]
 //! #[derive(Clone, Debug, PartialEq, Eq)]

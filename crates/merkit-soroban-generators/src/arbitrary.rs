@@ -22,7 +22,7 @@
 //!
 //! ```
 //! use arbitrary::{Arbitrary, Unstructured};
-//! use soroban_testkit_generators::arbitrary::{ArbitraryLedgerInfo, TokenAmount};
+//! use merkit_soroban_generators::arbitrary::{ArbitraryLedgerInfo, TokenAmount};
 //!
 //! let mut input = Unstructured::new(&[7u8; 128]);
 //! let amount = TokenAmount::arbitrary(&mut input).unwrap();

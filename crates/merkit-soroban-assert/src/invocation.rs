@@ -1,6 +1,6 @@
 //! Assertions for successful contract client invocations.
 
-use soroban_testkit_core::error::{unwrap_decoded, ClientOutcome};
+use merkit_soroban_core::error::{unwrap_decoded, ClientOutcome};
 
 /// Returns a successful `try_*` contract client result or panics with its decoded error.
 pub fn unwrap_client_call<T>(outcome: ClientOutcome<T>) -> T {
@@ -13,7 +13,7 @@ pub fn unwrap_client_call<T>(outcome: ClientOutcome<T>) -> T {
 /// be decoded instead of being reported as a nested-result `unwrap` failure.
 ///
 /// ```
-/// # use soroban_testkit_assert::assert_no_contract_error;
+/// # use merkit_soroban_assert::assert_no_contract_error;
 /// # let result = Ok::<_, Result<soroban_sdk::Error, soroban_sdk::InvokeError>>(
 /// #     Ok::<_, soroban_sdk::ConversionError>(7u32)
 /// # );
@@ -33,7 +33,7 @@ macro_rules! assert_no_contract_error {
 /// same decoded diagnostic as [`assert_no_contract_error!`].
 ///
 /// ```
-/// # use soroban_testkit_assert::assert_call_success_with_value;
+/// # use merkit_soroban_assert::assert_call_success_with_value;
 /// # let result = Ok::<_, Result<soroban_sdk::Error, soroban_sdk::InvokeError>>(
 /// #     Ok::<_, soroban_sdk::ConversionError>(7u32)
 /// # );
@@ -51,7 +51,7 @@ macro_rules! assert_call_success_with_value {
 mod tests {
     use soroban_sdk::xdr::{ScErrorCode, ScErrorType};
     use soroban_sdk::{contract, contractimpl, Env};
-    use soroban_testkit_core::error::ClientOutcome;
+    use merkit_soroban_core::error::ClientOutcome;
 
     #[contract]
     pub struct OutcomeContract;

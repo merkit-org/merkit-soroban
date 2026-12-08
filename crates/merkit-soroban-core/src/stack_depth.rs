@@ -19,7 +19,7 @@
 //! be exercised without actually running 100 nested calls.
 //!
 //! ```rust
-//! use soroban_testkit_core::StackDepthAuditor;
+//! use merkit_soroban_core::StackDepthAuditor;
 //!
 //! let mut auditor = StackDepthAuditor::new();
 //! auditor
@@ -34,7 +34,7 @@
 //! To read a chain that already ran, observe the environment afterwards:
 //!
 //! ```rust,no_run
-//! # use soroban_testkit_core::StackDepthAuditor;
+//! # use merkit_soroban_core::StackDepthAuditor;
 //! # let env = soroban_sdk::Env::default();
 //! let mut auditor = StackDepthAuditor::new();
 //! auditor.observe(&env); // after the top-level call returns

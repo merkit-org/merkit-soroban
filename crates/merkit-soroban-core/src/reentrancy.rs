@@ -38,7 +38,7 @@
 //! `emit_reentry_attempt` helpers emit exactly this shape.
 //!
 //! ```rust
-//! use soroban_testkit_core::{LockState, ReentrancyGuardAuditor};
+//! use merkit_soroban_core::{LockState, ReentrancyGuardAuditor};
 //!
 //! let mut auditor = ReentrancyGuardAuditor::new();
 //! auditor

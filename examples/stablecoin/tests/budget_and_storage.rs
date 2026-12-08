@@ -9,8 +9,8 @@
 use std::path::{Path, PathBuf};
 
 use soroban_sdk::{testutils::Address as _, Address, Env, Symbol};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
-use soroban_testkit_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
+use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
 use soroban_testkit_example_stablecoin::{
     PriceOracleContract, PriceOracleContractClient, StablecoinContract, StablecoinContractClient,
     DEFAULT_MCR_BPS, PRICE_SCALE,
@@ -100,7 +100,7 @@ fn mint_stays_inside_its_transaction_ceiling() {
     let xlm = Symbol::new(&proto.env, "XLM");
     stable(&proto).deposit_collateral(&borrower, &xlm, &3_000);
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &proto.env,
         "mint",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -112,7 +112,7 @@ fn mint_stays_inside_its_transaction_ceiling() {
 fn liquidation_stays_inside_its_transaction_ceiling() {
     let (proto, liquidator, borrower, xlm) = setup_liquidation();
 
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &proto.env,
         "liquidate",
         { cpu_max: 50_000_000, mem_max: 50_000_000 },
@@ -128,7 +128,7 @@ fn a_mint_past_its_ceiling_fails_with_parseable_budget_line() {
     let xlm = Symbol::new(&proto.env, "XLM");
     stable(&proto).deposit_collateral(&borrower, &xlm, &3_000);
 
-    soroban_testkit_core::budget_guard!(&proto.env, "mint", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&proto.env, "mint", { cpu_max: 1 }, || {
         stable(&proto).mint(&borrower, &xlm, &1_000)
     });
 }
@@ -224,25 +224,25 @@ fn committed_budget_baseline_loads_and_covers_mint_and_liquidate() {
 fn initialize_populates_only_instance_storage() {
     let proto = deploy_unregistered();
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "admin",
         StorageTier::Instance
     );
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "oracle",
         StorageTier::Instance
     );
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "mcr_bps",
         StorageTier::Instance
     );
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "supply",
@@ -268,13 +268,13 @@ fn depositing_and_minting_writes_persistent_vaults_and_balances() {
 
     before.assert_entry_added(&after, "vaults");
     before.assert_entry_added(&after, "balances");
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "vaults",
         StorageTier::Persistent
     );
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "balances",
@@ -287,7 +287,7 @@ fn stability_pool_keys_share_the_persistent_tier_under_prefix_pattern() {
     let (proto, liquidator, borrower, xlm) = setup_liquidation();
     stable(&proto).liquidate(&liquidator, &borrower, &xlm);
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "pool_*",
@@ -317,7 +317,7 @@ fn liquidation_and_redemption_record_ephemeral_caches_in_temporary_tier() {
     stable(&proto).mint(&holder, &wbtc, &1_000);
     stable(&proto).redeem(&holder, &holder, &wbtc, &100);
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "cache_*",
@@ -343,7 +343,7 @@ fn wrong_storage_tier_assertion_fails_with_diagnostic() {
     let xlm = Symbol::new(&proto.env, "XLM");
     stable(&proto).deposit_collateral(&borrower, &xlm, &1_500);
 
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &proto.env,
         &proto.stable_id,
         "vaults",

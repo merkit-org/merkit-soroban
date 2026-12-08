@@ -2,7 +2,7 @@
 
 use proptest::prelude::*;
 use soroban_sdk::{contract, contractimpl, Bytes, Env, Map, String, Symbol, TryFromVal, Val, Vec};
-use soroban_testkit_generators::xdr::{
+use merkit_soroban_generators::xdr::{
     xdr_bytes, xdr_map, xdr_string, xdr_symbol, xdr_val, xdr_vec, XdrBounds,
 };
 

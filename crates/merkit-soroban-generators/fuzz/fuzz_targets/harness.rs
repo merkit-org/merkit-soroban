@@ -1,5 +1,5 @@
 //! The property every `Arbitrary` implementation in
-//! `soroban_testkit_generators::arbitrary` must hold: whatever bytes the
+//! `merkit_soroban_generators::arbitrary` must hold: whatever bytes the
 //! fuzzer supplies, generation never panics and every value is valid.
 //!
 //! Shared by the libFuzzer target (`fuzz_targets/arbitrary_values.rs`) and the
@@ -8,7 +8,7 @@
 use arbitrary::{Arbitrary, Unstructured};
 use soroban_sdk::xdr::ScAddress;
 use soroban_sdk::Env;
-use soroban_testkit_generators::arbitrary::{
+use merkit_soroban_generators::arbitrary::{
     AddressBytes, AddressType, ArbitraryLedgerInfo, LedgerSequence, Timestamp, TokenAmount,
     LEDGER_SEQUENCE_MAX, LEDGER_SEQUENCE_MIN, PROTOCOL_VERSION, TIMESTAMP_MAX, TIMESTAMP_MIN,
     TOKEN_AMOUNT_MAX,

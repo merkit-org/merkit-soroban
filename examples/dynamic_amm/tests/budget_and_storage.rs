@@ -3,9 +3,9 @@ extern crate std;
 use soroban_sdk::testutils::Address as _;
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, Env};
-use soroban_testkit_assert::assert_storage_tier_count;
-use soroban_testkit_core::budget::BudgetSnapshot;
-use soroban_testkit_core::storage::StorageSnapshot;
+use merkit_soroban_assert::assert_storage_tier_count;
+use merkit_soroban_core::budget::BudgetSnapshot;
+use merkit_soroban_core::storage::StorageSnapshot;
 use soroban_testkit_example_dynamic_amm::{
     DynamicAmmContract, DynamicAmmContractClient, DEFAULT_BASE_FEE_BPS, DEFAULT_MAX_FEE_BPS,
     DEFAULT_MIN_FEE_BPS, DEFAULT_TWAP_WINDOW, DEFAULT_VOLATILITY_FACTOR,
@@ -101,7 +101,7 @@ fn budget_guard_bounds_swap_cpu_and_memory() {
     client.deposit(&fx.lp, &(100_000 * ONE), &(100_000 * ONE), &1);
 
     // Swap must execute well within Soroban transaction resource limits
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &fx.env,
         "dynamic_swap",
         { cpu_max: 5_000_000, mem_max: 5_000_000 },

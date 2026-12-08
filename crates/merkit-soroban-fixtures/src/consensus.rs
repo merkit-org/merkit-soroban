@@ -17,7 +17,7 @@
 //! ```rust
 //! use soroban_sdk::testutils::Ledger;
 //! use soroban_sdk::Env;
-//! use soroban_testkit_fixtures::ConsensusSimulator;
+//! use merkit_soroban_fixtures::ConsensusSimulator;
 //!
 //! let env = Env::default();
 //! env.ledger().set_timestamp(1_700_000_000);

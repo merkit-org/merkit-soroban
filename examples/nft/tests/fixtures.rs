@@ -4,8 +4,8 @@ use soroban_sdk::testutils::Ledger as _;
 use soroban_sdk::token::StellarAssetClient;
 use soroban_sdk::{Address, String, Vec};
 use soroban_testkit_example_nft::{NftContract, NftContractClient};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 const ONE: i128 = 10_000_000;
 

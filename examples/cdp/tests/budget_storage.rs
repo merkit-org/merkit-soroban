@@ -6,10 +6,10 @@
 mod common;
 
 use common::*;
-use soroban_testkit_assert::assert_storage_tier_count;
-use soroban_testkit_core::budget::{BudgetGuard, BudgetSnapshot};
-use soroban_testkit_core::storage::StorageSnapshot;
-use soroban_testkit_core::StorageFragmentationAnalyzer;
+use merkit_soroban_assert::assert_storage_tier_count;
+use merkit_soroban_core::budget::{BudgetGuard, BudgetSnapshot};
+use merkit_soroban_core::storage::StorageSnapshot;
+use merkit_soroban_core::StorageFragmentationAnalyzer;
 
 /// Generous ceilings for one liquidation: three contracts, a token transfer,
 /// a burn, and the oracle read. They catch a regression of an order of

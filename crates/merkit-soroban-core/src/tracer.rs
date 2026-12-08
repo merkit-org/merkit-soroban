@@ -8,7 +8,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{contract, contractimpl, Address, Env, IntoVal, Symbol};
-//! use soroban_testkit_core::tracer::CallTracer;
+//! use merkit_soroban_core::tracer::CallTracer;
 //!
 //! #[contract]
 //! pub struct Leaf;

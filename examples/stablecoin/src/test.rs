@@ -5,8 +5,8 @@ extern crate std;
 // clock drives algorithmic redemption fee decay, and how `reset` clears
 // protocol state while keeping every actor address intact.
 use soroban_sdk::{Address, Symbol};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 use crate::{
     PriceOracleContract, PriceOracleContractClient, StablecoinContract, StablecoinContractClient,

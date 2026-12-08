@@ -3,8 +3,8 @@
 mod common;
 
 use common::{Fixture, ONE};
-use soroban_testkit_core::budget::BudgetSnapshot;
-use soroban_testkit_core::storage::StorageSnapshot;
+use merkit_soroban_core::budget::BudgetSnapshot;
+use merkit_soroban_core::storage::StorageSnapshot;
 
 #[test]
 fn deposit_budget_is_bounded() {

@@ -15,7 +15,7 @@ use proptest::prelude::*;
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::{Address, Env, String, Vec};
 use soroban_testkit_example_did_registry::{DidRegistry, DidRegistryClient, ServiceEndpoint};
-use soroban_testkit_generators::strategies::{account_address, address, contract_address};
+use merkit_soroban_generators::strategies::{account_address, address, contract_address};
 
 /// A registry with mocked auth, so a case has to think only about the addresses
 /// and documents it generates.

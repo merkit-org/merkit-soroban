@@ -9,7 +9,7 @@
 //! no instrumentation of the contracts is needed:
 //!
 //! ```rust
-//! use soroban_testkit_core::DependencyGraph;
+//! use merkit_soroban_core::DependencyGraph;
 //! # use soroban_sdk::Env;
 //!
 //! # fn example(env: &Env) {

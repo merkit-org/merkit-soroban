@@ -4,7 +4,7 @@ use soroban_sdk::{
     xdr::{ScBytes, ScVal},
     Address, Env, Map, Symbol, Val,
 };
-use soroban_testkit_assert::{
+use merkit_soroban_assert::{
     assert_snapshot_matches, snapshot_json, snapshot_path, SnapshotOptions,
 };
 use std::{

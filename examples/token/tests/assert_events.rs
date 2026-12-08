@@ -3,12 +3,12 @@
 // on the authorizations it requires — nothing about budgets or generated inputs.
 use soroban_sdk::testutils::{MockAuth, MockAuthInvoke};
 use soroban_sdk::{Address, IntoVal};
-use soroban_testkit_assert::assert_auth_matches;
-use soroban_testkit_assert::auth::AuthMatcher;
-use soroban_testkit_assert::events::{EventLog, EventMatcher};
+use merkit_soroban_assert::assert_auth_matches;
+use merkit_soroban_assert::auth::AuthMatcher;
+use merkit_soroban_assert::events::{EventLog, EventMatcher};
 use soroban_testkit_example_token::{TokenContract, TokenContractClient};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 fn token(ctx: &TestContext) -> (Address, TokenContractClient<'_>) {
     let contract_id = ctx.env.register(TokenContract, ());

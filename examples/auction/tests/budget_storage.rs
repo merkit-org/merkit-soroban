@@ -13,10 +13,10 @@ mod common;
 use std::path::{Path, PathBuf};
 
 use common::*;
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetGuard, BudgetSnapshot};
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_auction::MAX_BATCH_BIDS;
-use soroban_testkit_fixtures::NetworkProfile;
+use merkit_soroban_fixtures::NetworkProfile;
 
 /// Testnet's per-transaction ceilings: 100M instructions and 40 MiB.
 const TX_CPU: u64 = 100_000_000;
@@ -178,38 +178,38 @@ fn settlement_costs_stay_within_the_committed_baseline() {
 fn every_entry_point_stays_inside_a_transaction() {
     let mut house = House::new(2);
 
-    let dutch = soroban_testkit_core::budget_guard!(
+    let dutch = merkit_soroban_core::budget_guard!(
         &house.ctx.env,
         "create_dutch",
         { cpu_max: TX_CPU, mem_max: TX_MEM },
         || house.dutch()
     );
-    let batch = soroban_testkit_core::budget_guard!(
+    let batch = merkit_soroban_core::budget_guard!(
         &house.ctx.env,
         "create_batch",
         { cpu_max: TX_CPU, mem_max: TX_MEM },
         || house.batch()
     );
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &house.ctx.env,
         "bid_batch",
         { cpu_max: TX_CPU, mem_max: TX_MEM },
         || house.client().bid_batch(&batch, &house.bidder(0), &10, &20)
     );
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &house.ctx.env,
         "bid_dutch",
         { cpu_max: TX_CPU, mem_max: TX_MEM },
         || house.client().bid_dutch(&dutch, &house.bidder(1), &START_PRICE)
     );
     house.close_window();
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &house.ctx.env,
         "settle",
         { cpu_max: TX_CPU, mem_max: TX_MEM },
         || house.client().settle(&batch)
     );
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &house.ctx.env,
         "claim",
         { cpu_max: TX_CPU, mem_max: TX_MEM },

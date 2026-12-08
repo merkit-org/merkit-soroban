@@ -4,8 +4,8 @@ extern crate std;
 // the builder shapes it, and what a document looks like once it is stored. The
 // other three files in this package each take one of the remaining crates.
 use soroban_sdk::{Address, String, Vec};
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 use crate::{DidRegistry, DidRegistryClient, ServiceEndpoint};
 

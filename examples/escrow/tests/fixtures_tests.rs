@@ -5,8 +5,8 @@ use soroban_sdk::{
 use soroban_testkit_example_escrow::{
     EscrowContract, EscrowContractClient, EscrowError, EscrowStatus,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 struct EscrowFixture {
     ctx: TestContext,

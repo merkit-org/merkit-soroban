@@ -378,8 +378,8 @@ pub fn assert_storage_tier(
 /// # Example
 ///
 /// ```rust,no_run
-/// use soroban_testkit_core::assert_storage_tier;
-/// use soroban_testkit_core::storage::StorageTier;
+/// use merkit_soroban_core::assert_storage_tier;
+/// use merkit_soroban_core::storage::StorageTier;
 ///
 /// # fn example(env: &soroban_sdk::Env, contract: &soroban_sdk::Address) {
 /// assert_storage_tier!(env, contract, "admin", StorageTier::Instance);

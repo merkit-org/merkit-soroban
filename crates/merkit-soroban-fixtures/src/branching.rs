@@ -7,8 +7,8 @@
 //!
 //! ```rust
 //! use soroban_sdk::{contract, contractimpl, Env};
-//! use soroban_testkit_fixtures::branching::BranchingContext;
-//! use soroban_testkit_fixtures::builder::TestContextBuilder;
+//! use merkit_soroban_fixtures::branching::BranchingContext;
+//! use merkit_soroban_fixtures::builder::TestContextBuilder;
 //!
 //! #[contract]
 //! pub struct Pool;

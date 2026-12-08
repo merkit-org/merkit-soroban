@@ -11,7 +11,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{testutils::Ledger as _, Env, Symbol};
-//! use soroban_testkit_fixtures::OracleHarness;
+//! use merkit_soroban_fixtures::OracleHarness;
 //!
 //! let env = Env::default();
 //! env.ledger().set_timestamp(1_700_000_000);
@@ -70,7 +70,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{testutils::Ledger as _, Env, Symbol};
-//! use soroban_testkit_fixtures::{OracleError, OracleHarness};
+//! use merkit_soroban_fixtures::{OracleError, OracleHarness};
 //!
 //! let env = Env::default();
 //! env.ledger().set_timestamp(1_700_000_000);

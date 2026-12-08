@@ -95,7 +95,7 @@ pub fn tree_depth(invocation: &AuthorizedInvocation) -> usize {
 /// highlighting missing or mismatched branches with `[MISSING]`.
 ///
 /// ```rust,ignore
-/// use soroban_testkit_assert::assert_auth_tree;
+/// use merkit_soroban_assert::assert_auth_tree;
 ///
 /// assert_auth_tree!(env, {
 ///     invoker: user,

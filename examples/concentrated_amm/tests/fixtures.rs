@@ -2,10 +2,10 @@ extern crate std;
 
 use soroban_sdk::{testutils::Address as _, Address};
 use soroban_testkit_example_concentrated_amm::*;
-use soroban_testkit_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
 
 fn setup() -> (
-    soroban_testkit_fixtures::TestContext,
+    merkit_soroban_fixtures::TestContext,
     Address,
     ConcentratedAmmClient<'static>,
 ) {

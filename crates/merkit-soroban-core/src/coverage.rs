@@ -12,7 +12,7 @@
 //! # Quick Start
 //!
 //! ```rust
-//! use soroban_testkit_core::{CoverageAuditor, client_definition};
+//! use merkit_soroban_core::{CoverageAuditor, client_definition};
 //!
 //! let mut auditor = CoverageAuditor::new();
 //! let def = client_definition!("Vault", [init, deposit, withdraw, emergency_stop]);
@@ -174,7 +174,7 @@ impl ClientDefinition {
 /// Macro for cleanly defining a [`ClientDefinition`].
 ///
 /// ```rust
-/// use soroban_testkit_core::client_definition;
+/// use merkit_soroban_core::client_definition;
 ///
 /// let def = client_definition!("TokenContract", [initialize, transfer, balance, burn]);
 /// assert_eq!(def.contract_name, "TokenContract");

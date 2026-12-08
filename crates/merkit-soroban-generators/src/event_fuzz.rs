@@ -7,10 +7,10 @@
 //! truncated bytes and flipped signs).
 //!
 //! ```
-//! use soroban_testkit_generators::event_fuzz::{valid_transfer_event, EventFuzzHarness};
+//! use merkit_soroban_generators::event_fuzz::{valid_transfer_event, EventFuzzHarness};
 //!
 //! let harness = EventFuzzHarness::new(valid_transfer_event());
-//! let event = harness.mutate(soroban_testkit_generators::event_fuzz::MutationOperator::DropField, 7);
+//! let event = harness.mutate(merkit_soroban_generators::event_fuzz::MutationOperator::DropField, 7);
 //! assert_ne!(&event, harness.base_event());
 //! ```
 

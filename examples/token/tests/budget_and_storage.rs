@@ -11,8 +11,8 @@ extern crate std;
 use std::{string::String, vec::Vec};
 
 use soroban_sdk::{testutils::Address as _, Address, Env};
-use soroban_testkit_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
-use soroban_testkit_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::{BudgetBaseline, BudgetMetric, BudgetSnapshot};
+use merkit_soroban_core::storage::{inspect_storage, StorageSnapshot, StorageTier};
 use soroban_testkit_example_token::{TokenContract, TokenContractClient};
 
 fn deployed() -> (Env, Address) {
@@ -36,7 +36,7 @@ fn mint_stays_inside_its_transaction_ceiling() {
     // contract registered natively is metered without the VM's own costs, so the
     // mint below reads tens of thousands of instructions and a network would
     // bill more.
-    soroban_testkit_core::budget_guard!(
+    merkit_soroban_core::budget_guard!(
         &env,
         "mint",
         { cpu_max: 20_000_000, mem_max: 20_000_000 },
@@ -50,7 +50,7 @@ fn a_call_past_its_ceiling_fails_the_test_with_a_parseable_line() {
     let (env, contract) = deployed();
     let holder = Address::generate(&env);
 
-    soroban_testkit_core::budget_guard!(&env, "mint", { cpu_max: 1 }, || {
+    merkit_soroban_core::budget_guard!(&env, "mint", { cpu_max: 1 }, || {
         client(&env, &contract).mint(&holder, &1_000)
     });
 }
@@ -155,8 +155,8 @@ fn a_baseline_survives_the_file_ci_commits() {
 fn initialize_writes_only_instance_storage() {
     let (env, contract) = deployed();
 
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Instance);
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "supply", StorageTier::Instance);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "admin", StorageTier::Instance);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "supply", StorageTier::Instance);
 
     let snapshot = StorageSnapshot::capture(&env, &contract);
     assert_eq!(snapshot.len(), 2);
@@ -173,7 +173,7 @@ fn the_first_mint_opens_persistent_storage() {
     let after = StorageSnapshot::capture(&env, &contract);
 
     before.assert_entry_added(&after, "balances");
-    soroban_testkit_core::assert_storage_tier!(
+    merkit_soroban_core::assert_storage_tier!(
         &env,
         &contract,
         "balances",
@@ -193,7 +193,7 @@ fn balances_and_allowances_share_a_tier_and_a_pattern() {
 
     // Both maps carry the holder-facing names a token is queried by, and both
     // end in the same letters, so one suffix pattern covers the pair.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "*es", StorageTier::Persistent);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "*es", StorageTier::Persistent);
 
     let snapshot = StorageSnapshot::capture(&env, &contract);
     assert_eq!(
@@ -266,5 +266,5 @@ fn a_key_in_the_wrong_tier_is_a_failure() {
 
     // The balances map is persistent, so a test that expects it to expire is
     // wrong about the contract and says so.
-    soroban_testkit_core::assert_storage_tier!(&env, &contract, "balances", StorageTier::Temporary);
+    merkit_soroban_core::assert_storage_tier!(&env, &contract, "balances", StorageTier::Temporary);
 }

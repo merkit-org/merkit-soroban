@@ -10,7 +10,7 @@ use proptest::prelude::*;
 use soroban_testkit_example_insurance::{
     premium_for, ClaimStatus, BPS_DENOMINATOR, SECONDS_PER_YEAR,
 };
-use soroban_testkit_generators::strategies::token_amount;
+use merkit_soroban_generators::strategies::token_amount;
 
 /// Capital between one stroop and 50,000 units.
 fn capital() -> impl Strategy<Value = i128> {

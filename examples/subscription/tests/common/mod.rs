@@ -5,9 +5,9 @@ use soroban_sdk::{Address, Env};
 use soroban_testkit_example_subscription::{
     Subscription, SubscriptionContract, SubscriptionContractClient, SubscriptionError,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
-use soroban_testkit_generators::strategies::AddressBytes;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
+use merkit_soroban_generators::strategies::AddressBytes;
 
 pub const FEE: i128 = 500;
 pub const INTERVAL: u64 = 86_400;
@@ -59,7 +59,7 @@ impl Fixture {
 
     /// A subscription with generated parties and no token setup.
     ///
-    /// `soroban_testkit_generators` addresses are arbitrary 32-byte principals
+    /// `merkit_soroban_generators` addresses are arbitrary 32-byte principals
     /// rather than ledger accounts, so the Stellar asset contract cannot mint to
     /// them. This constructor is for the parts of the flow that never move
     /// tokens: recording, reading and canceling.

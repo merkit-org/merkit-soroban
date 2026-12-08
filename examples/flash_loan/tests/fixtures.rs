@@ -10,8 +10,8 @@ use soroban_sdk::{vec, Address};
 use soroban_testkit_example_flash_loan::{
     FlashLoanError, FlashLoanProvider, FlashLoanProviderClient, MAX_FEE_BPS,
 };
-use soroban_testkit_fixtures::builder::TestContextBuilder;
-use soroban_testkit_fixtures::TestContext;
+use merkit_soroban_fixtures::builder::TestContextBuilder;
+use merkit_soroban_fixtures::TestContext;
 
 #[test]
 fn a_market_built_on_a_test_context_offers_its_liquidity() {

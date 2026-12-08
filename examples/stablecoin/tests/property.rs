@@ -14,7 +14,7 @@ use soroban_testkit_example_stablecoin::{
     Vault, BASE_REDEMPTION_FEE_BPS, BPS_SCALE, DEFAULT_MCR_BPS, FEE_DECAY_WINDOW_SECS,
     MAX_REDEMPTION_FEE_BPS, PRICE_SCALE,
 };
-use soroban_testkit_generators::strategies::{
+use merkit_soroban_generators::strategies::{
     account_address, address, contract_address, ledger_sequence, timestamp, token_amount,
 };
 

@@ -7,7 +7,7 @@
 //!
 //! ```rust
 //! use soroban_sdk::{contract, contractimpl, testutils::Address as _, Address, BytesN, Env};
-//! use soroban_testkit_fixtures::deterministic_deployer::DeterministicDeployer;
+//! use merkit_soroban_fixtures::deterministic_deployer::DeterministicDeployer;
 //!
 //! #[contract]
 //! pub struct Child;

@@ -8,7 +8,7 @@
 //! use soroban_sdk::{
 //!     contract, contractimpl, symbol_short, Env, Val, Vec,
 //! };
-//! use soroban_testkit_fixtures::GasExhaustionHarness;
+//! use merkit_soroban_fixtures::GasExhaustionHarness;
 //!
 //! mod counter {
 //!     use soroban_sdk::{contract, contractimpl, symbol_short, Env};
@@ -42,7 +42,7 @@ use soroban_sdk::{
     xdr::{ScErrorCode, ScErrorType},
     Address, ConversionError, Env, Error, InvokeError, Symbol, Val, Vec,
 };
-use soroban_testkit_core::budget::BudgetSnapshot;
+use merkit_soroban_core::budget::BudgetSnapshot;
 use std::panic::{catch_unwind, AssertUnwindSafe};
 
 /// CPU and memory limits applied to one contract invocation.
@@ -308,7 +308,7 @@ mod tests {
         contract, contracterror, contractimpl, symbol_short, xdr::ScErrorType, Bytes, Env, IntoVal,
         Val,
     };
-    use soroban_testkit_core::storage::StorageSnapshot;
+    use merkit_soroban_core::storage::StorageSnapshot;
 
     #[contracterror]
     #[derive(Clone, Copy, Debug, Eq, PartialEq)]

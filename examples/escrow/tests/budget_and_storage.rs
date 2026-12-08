@@ -1,8 +1,8 @@
 extern crate std;
 
 use soroban_sdk::{testutils::Address as _, token::StellarAssetClient, Address, Env, Symbol};
-use soroban_testkit_core::budget::BudgetSnapshot;
-use soroban_testkit_core::storage::{StorageSnapshot, StorageTier};
+use merkit_soroban_core::budget::BudgetSnapshot;
+use merkit_soroban_core::storage::{StorageSnapshot, StorageTier};
 use soroban_testkit_example_escrow::{EscrowContract, EscrowContractClient, EscrowStatus};
 
 struct CoreFixture {
